@@ -1,29 +1,32 @@
 import { Link } from "react-router-dom";
 import { Stethoscope, Lightbulb } from "lucide-react";
 import Heart3D from "@/components/Heart3D";
-
-const FEATURE_CARDS = [
-  {
-    title: "AI-Driven Insights",
-    description: "Leverages millions of data points to enhance diagnostic precision.",
-    cardPos: "left-[2%] md:left-[4%] top-[16%] md:top-[18%]",
-    lineEnd: "22%",
-  },
-  {
-    title: "Anomaly Detection",
-    description: "Identifies irregular patterns in medical scans within seconds.",
-    cardPos: "right-[2%] md:right-[4%] top-[6%] md:top-[8%]",
-    lineEnd: "18%",
-  },
-  {
-    title: "Predictive Analysis",
-    description: "Forecasts potential cardiovascular risks before symptoms appear.",
-    cardPos: "right-[2%] md:right-[4%] bottom-[12%] md:bottom-[14%]",
-    lineEnd: "75%",
-  },
-];
+import { useLanguage } from "@/hooks/useLanguage";
 
 export default function HeroPage() {
+  const { t } = useLanguage();
+
+  const FEATURE_CARDS = [
+    {
+      title: t.aiDrivenInsights,
+      description: t.aiDrivenInsightsDesc,
+      cardPos: "left-[2%] md:left-[4%] top-[16%] md:top-[18%]",
+      lineEnd: "22%",
+    },
+    {
+      title: t.anomalyDetection,
+      description: t.anomalyDetectionDesc,
+      cardPos: "right-[2%] md:right-[4%] top-[6%] md:top-[8%]",
+      lineEnd: "18%",
+    },
+    {
+      title: t.predictiveAnalysis,
+      description: t.predictiveAnalysisDesc,
+      cardPos: "right-[2%] md:right-[4%] bottom-[12%] md:bottom-[14%]",
+      lineEnd: "75%",
+    },
+  ];
+
   return (
     <div className="flex-1 relative px-6 md:px-10 pb-8 md:pb-12 min-h-[88vh]">
       {/* Heart layer - full bleed; nodes/lines on the heart */}
@@ -61,7 +64,7 @@ export default function HeroPage() {
       {FEATURE_CARDS.map((card) => (
         <div
           key={card.title}
-          className={`absolute ${card.cardPos} w-[260px] md:w-[300px] p-5 rounded-2xl border border-white/40 bg-white/20 backdrop-blur-xl shadow-xl`}
+          className={`absolute ${card.cardPos} w-[260px] md:w-[300px] p-5 rounded-2xl border border-white/40 bg-white/20 backdrop-blur-xl shadow-xl z-10`}
         >
           <h3 className="font-bold text-slate-800 text-base md:text-lg mb-2">{card.title}</h3>
           <p className="text-slate-600 text-sm leading-relaxed">{card.description}</p>
@@ -71,11 +74,12 @@ export default function HeroPage() {
       {/* Headline + tagline + CTA */}
       <div className="relative z-20 pt-[380px] md:pt-[420px] lg:pt-[460px]">
         <h1 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-tight drop-shadow-lg">
-          <span className="block">AI-Powered</span>
-          <span className="block mt-1">Diagnostic System</span>
+          {t.aiDiagnosticSystem.split(' ').map((word, i) => (
+            <span key={i} className="block mt-1">{word}</span>
+          ))}
         </h1>
         <p className="text-white/95 text-base md:text-lg mt-4 max-w-lg">
-          Revolutionizing medical diagnostics through AI and data science.
+          {t.revolutionizingDiagnostics}
         </p>
 
         {/* Page navigation cards */}
@@ -88,7 +92,7 @@ export default function HeroPage() {
             }}
           >
             <Stethoscope className="w-5 h-5 flex-shrink-0" />
-            Start Triage
+            {t.startTriage}
           </Link>
           <Link
             to="/explain"
@@ -98,7 +102,7 @@ export default function HeroPage() {
             }}
           >
             <Lightbulb className="w-5 h-5 flex-shrink-0" />
-            AI Explainability
+            {t.explain}
           </Link>
         </div>
       </div>

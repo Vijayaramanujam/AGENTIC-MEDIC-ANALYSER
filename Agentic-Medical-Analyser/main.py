@@ -1,14 +1,16 @@
 import os
 import math
 import requests
-import google.generativeai as genai
-from dotenv import load_dotenv
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
 # -------------------------------
-# Initialize App
+# Initialize FastAPI App
+# -------------------------------
+
+# -------------------------------
+# Initialize FastAPI App
 # -------------------------------
 
 app = FastAPI()
@@ -21,26 +23,12 @@ app.add_middleware(
 )
 
 # -------------------------------
-# Load Gemini
-# -------------------------------
-
-load_dotenv()
-genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
-model = genai.GenerativeModel("gemini-2.5-flash")
-
-# -------------------------------
 # Schemas
 # -------------------------------
 
 class LocationRequest(BaseModel):
     latitude: float
     longitude: float
-
-class ChatRequest(BaseModel):
-    message: str
-
-class ChatResponse(BaseModel):
-    response: str
 
 # -------------------------------
 # Utility: Haversine Distance
@@ -108,27 +96,3 @@ def nearest_hospital(location: LocationRequest):
         "maps_url": f"https://www.google.com/maps/dir/?api=1&destination={nearest['lat']},{nearest['lon']}&travelmode=driving"
     }
 
-# -------------------------------
-# Gemini Chat Endpoint
-# -------------------------------
-
-@app.post("/chat", response_model=ChatResponse)
-async def chat(request: ChatRequest):
-
-    prompt = f"""
-    Answer using:
-
-    - Very short bullet points
-    - Maximum 5 points
-    - Each point 1 sentence only
-    - No paragraphs
-    - No introduction or conclusion
-    - Direct answer only
-
-    Question:
-    {request.message}
-    """
-
-    response = model.generate_content(prompt)
-
-    return {"response": response.text}

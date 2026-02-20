@@ -1,0 +1,101 @@
+Patient_ID,Age,Gender,Symptoms,Blood Pressure,Heart Rate,Temperature,Pre-Existing Conditions,Risk_Level
+PT-0,79,Other,Dizziness,122/95,82,38.8,None,High
+PT-1,61,Other,Cough,145/92,87,36.2,None,Medium
+PT-2,40,Other,Cough,128/70,86,39.2,Hypertension,Medium
+PT-3,23,Other,Chest Pain,114/80,81,38.5,None,High
+PT-4,32,Male,Fever,131/71,94,39.3,Diabetes,High
+PT-5,25,Other,Cough,158/80,70,38.5,Hypertension,High
+PT-6,77,Other,Fever,154/100,108,38.3,Asthma,Low
+PT-7,33,Other,Chest Pain,136/80,79,36.1,Diabetes,Low
+PT-8,75,Other,Dizziness,132/94,63,39.3,None,Medium
+PT-9,87,Male,Fever,137/97,97,39.1,Hypertension,High
+PT-10,51,Other,Cough,145/84,85,39.3,None,High
+PT-11,58,Other,Chest Pain,148/93,78,36.4,Asthma,Low
+PT-12,52,Other,Chest Pain,144/96,67,37.0,None,Medium
+PT-13,68,Female,Fever,148/90,102,39.0,Hypertension,Low
+PT-14,20,Male,Dizziness,159/72,103,38.1,Asthma,Medium
+PT-15,85,Female,Dizziness,157/91,101,37.6,Asthma,Medium
+PT-16,66,Other,Cough,149/94,69,37.0,None,Medium
+PT-17,66,Other,Cough,156/73,78,39.4,None,High
+PT-18,75,Female,Chest Pain,158/97,72,36.3,Diabetes,Medium
+PT-19,40,Other,Chest Pain,143/73,110,39.3,None,High
+PT-20,56,Male,Cough,114/73,72,39.4,Asthma,High
+PT-21,19,Male,Cough,124/82,83,39.4,Asthma,Low
+PT-22,70,Female,Cough,117/74,77,38.9,Hypertension,High
+PT-23,32,Female,Dizziness,110/70,110,36.5,Diabetes,Medium
+PT-24,24,Male,Cough,142/94,106,36.3,Diabetes,High
+PT-25,20,Female,Chest Pain,113/79,66,39.0,None,Low
+PT-26,69,Male,Cough,152/87,70,39.0,Hypertension,Medium
+PT-27,67,Other,Fever,111/78,81,37.2,None,High
+PT-28,70,Female,Fever,146/79,72,38.1,Diabetes,Low
+PT-29,26,Male,Chest Pain,131/79,66,36.9,Diabetes,Medium
+PT-30,53,Male,Fever,129/89,104,37.9,Hypertension,Medium
+PT-31,21,Male,Cough,119/92,63,36.1,None,Medium
+PT-32,26,Other,Chest Pain,143/85,100,36.5,Asthma,Low
+PT-33,44,Other,Cough,128/81,109,37.9,Asthma,Low
+PT-34,72,Female,Fever,116/78,102,36.2,Hypertension,High
+PT-35,44,Female,Dizziness,139/74,103,36.9,Diabetes,Low
+PT-36,45,Other,Cough,150/77,96,36.3,Asthma,Medium
+PT-37,20,Male,Dizziness,136/79,74,37.5,Diabetes,High
+PT-38,28,Other,Chest Pain,122/98,73,38.2,Asthma,Medium
+PT-39,42,Male,Cough,138/98,86,36.7,None,High
+PT-40,26,Male,Chest Pain,158/98,73,37.0,Diabetes,High
+PT-41,56,Other,Cough,139/95,63,38.2,Asthma,Medium
+PT-42,36,Male,Fever,152/88,78,38.3,None,Low
+PT-43,63,Male,Chest Pain,149/94,82,36.3,Diabetes,High
+PT-44,75,Female,Chest Pain,111/72,62,36.4,Diabetes,High
+PT-45,88,Male,Fever,121/93,82,38.9,Asthma,High
+PT-46,27,Female,Dizziness,157/98,61,39.1,Asthma,Low
+PT-47,57,Other,Chest Pain,144/86,94,38.4,None,High
+PT-48,76,Male,Chest Pain,120/90,72,36.6,Hypertension,High
+PT-49,42,Female,Dizziness,115/71,103,37.1,None,Low
+PT-50,42,Female,Cough,155/78,71,37.9,None,Medium
+PT-51,53,Female,Cough,117/76,85,39.3,Diabetes,High
+PT-52,82,Other,Cough,153/88,94,36.9,Diabetes,Low
+PT-53,68,Other,Cough,111/91,101,37.0,None,Medium
+PT-54,86,Male,Cough,121/92,94,36.9,Asthma,Low
+PT-55,21,Female,Dizziness,112/74,82,38.6,Hypertension,Medium
+PT-56,22,Female,Dizziness,134/78,77,36.7,Hypertension,High
+PT-57,50,Other,Cough,159/75,62,36.9,None,Medium
+PT-58,87,Other,Chest Pain,146/71,93,39.5,None,Medium
+PT-59,36,Female,Cough,125/70,102,39.1,Diabetes,High
+PT-60,61,Female,Fever,136/96,94,38.4,None,Low
+PT-61,72,Male,Chest Pain,139/74,96,36.5,Diabetes,High
+PT-62,88,Male,Chest Pain,138/79,82,36.9,Hypertension,Medium
+PT-63,84,Other,Chest Pain,137/92,65,38.8,Diabetes,Low
+PT-64,90,Other,Cough,144/92,94,37.1,Hypertension,Medium
+PT-65,62,Female,Fever,113/90,97,36.1,None,Low
+PT-66,28,Female,Dizziness,160/98,62,37.9,None,Medium
+PT-67,49,Female,Cough,152/74,74,36.2,Hypertension,Medium
+PT-68,51,Other,Fever,132/89,75,36.6,None,High
+PT-69,18,Other,Dizziness,125/79,69,38.0,Hypertension,Low
+PT-70,73,Other,Cough,143/80,104,36.1,None,Low
+PT-71,87,Male,Dizziness,125/83,74,39.4,Hypertension,High
+PT-72,26,Male,Dizziness,117/70,89,37.6,None,Low
+PT-73,60,Male,Chest Pain,135/84,60,37.7,Hypertension,High
+PT-74,71,Female,Cough,110/78,79,36.6,Asthma,Low
+PT-75,51,Other,Chest Pain,136/83,89,38.5,Diabetes,High
+PT-76,53,Other,Dizziness,126/88,101,37.7,Diabetes,Low
+PT-77,69,Male,Dizziness,113/77,94,37.9,Hypertension,Low
+PT-78,54,Female,Dizziness,151/84,69,36.2,None,Low
+PT-79,81,Other,Fever,140/82,87,37.1,Diabetes,High
+PT-80,33,Female,Chest Pain,141/87,106,37.2,None,High
+PT-81,55,Other,Fever,139/80,84,37.0,Diabetes,Low
+PT-82,63,Male,Chest Pain,128/76,100,36.6,Diabetes,Medium
+PT-83,73,Female,Fever,144/88,107,38.2,Diabetes,Medium
+PT-84,50,Male,Cough,121/76,82,38.4,None,Low
+PT-85,72,Male,Chest Pain,112/84,61,38.9,Asthma,Low
+PT-86,42,Female,Chest Pain,125/94,70,39.3,None,Medium
+PT-87,81,Female,Cough,143/88,79,38.4,Hypertension,Medium
+PT-88,20,Female,Fever,146/100,99,37.6,Hypertension,Medium
+PT-89,41,Male,Chest Pain,128/92,105,37.2,None,High
+PT-90,52,Female,Fever,134/90,99,36.9,Asthma,High
+PT-91,35,Other,Dizziness,158/86,110,37.7,Diabetes,Medium
+PT-92,49,Male,Chest Pain,128/78,103,38.1,Asthma,Low
+PT-93,79,Female,Chest Pain,132/91,63,38.6,Diabetes,Medium
+PT-94,65,Male,Cough,121/74,62,38.1,Asthma,High
+PT-95,62,Male,Dizziness,125/71,87,36.3,Diabetes,Low
+PT-96,79,Male,Fever,128/76,67,37.4,Diabetes,Medium
+PT-97,19,Other,Dizziness,150/79,103,36.6,None,Low
+PT-98,88,Female,Fever,130/95,103,36.7,Hypertension,High
+PT-99,72,Male,Dizziness,128/70,84,36.5,None,Low

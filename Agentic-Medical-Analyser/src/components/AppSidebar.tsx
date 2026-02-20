@@ -2,19 +2,13 @@ import { useRef, useEffect } from 'react';
 import { cn } from '@/lib/utils';
 import { Link, useLocation } from 'react-router-dom';
 import gsap from 'gsap';
-import { 
-  Activity, ClipboardList, LayoutDashboard, MapPin, MessageCircle, Heart, FileText
+import {
+  Activity, ClipboardList, LayoutDashboard, MapPin, MessageCircle, Heart, FileText, Brain, Languages
 } from 'lucide-react';
+import { useLanguage } from '@/hooks/useLanguage';
+import { Language } from '@/lib/translations';
 
-const navItems = [
-  { path: '/', label: 'Dashboard', icon: LayoutDashboard },
-  { path: '/intake', label: 'Patient Intake', icon: ClipboardList },
-  { path: '/results', label: 'Triage Results', icon: Activity },
-  { path: '/hospitals', label: 'Nearby Hospitals', icon: MapPin },
-  { path: '/chat', label: 'AI Assistant', icon: MessageCircle },
-];
-
-function NavItem({ item, isActive }: { item: typeof navItems[0]; isActive: boolean }) {
+function NavItem({ item, isActive }: { item: { path: string; label: string; icon: any }; isActive: boolean }) {
   const ref = useRef<HTMLAnchorElement>(null);
   const Icon = item.icon;
 
@@ -62,6 +56,16 @@ export function AppSidebar() {
   const location = useLocation();
   const sidebarRef = useRef<HTMLElement>(null);
   const logoRef = useRef<HTMLDivElement>(null);
+  const { language, setLanguage, t } = useLanguage();
+
+  const navItems = [
+    { path: '/', label: t.dashboard, icon: LayoutDashboard },
+    { path: '/intake', label: t.intake, icon: ClipboardList },
+    { path: '/results', label: t.results, icon: Activity },
+    { path: '/hospitals', label: t.hospitals, icon: MapPin },
+    { path: '/chat', label: t.assistant, icon: MessageCircle },
+    { path: '/explain', label: t.explain, icon: Brain },
+  ];
 
   // Sidebar slide-in + logo pulse
   useEffect(() => {
@@ -117,6 +121,30 @@ export function AppSidebar() {
           <p className="text-xs text-muted-foreground leading-relaxed">
             Upload patient data or use the AI assistant for instant triage guidance.
           </p>
+        </div>
+      </div>
+      <div className="mt-auto px-4 pb-4 space-y-4">
+        <div className="pt-4 border-t border-border">
+          <div className="flex items-center gap-2 mb-3 px-2">
+            <Languages className="h-4 w-4 text-muted-foreground" />
+            <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Language</span>
+          </div>
+          <div className="grid grid-cols-3 gap-1">
+            {(['English', 'Hindi', 'Tamil'] as Language[]).map((lang) => (
+              <button
+                key={lang}
+                onClick={() => setLanguage(lang)}
+                className={cn(
+                  "px-2 py-1.5 rounded-lg text-[10px] font-bold transition-all border",
+                  language === lang
+                    ? "bg-primary text-primary-foreground border-primary shadow-sm"
+                    : "bg-muted/50 text-muted-foreground border-transparent hover:bg-muted"
+                )}
+              >
+                {lang === 'English' ? 'EN' : lang === 'Hindi' ? 'HI' : 'TA'}
+              </button>
+            ))}
+          </div>
         </div>
       </div>
     </aside>

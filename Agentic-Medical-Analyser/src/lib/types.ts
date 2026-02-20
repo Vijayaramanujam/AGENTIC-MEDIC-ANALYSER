@@ -41,6 +41,8 @@ export interface TriageResult {
   contributingFactors: ContributingFactor[];
   recommendations: string[];
   waitTimePriority: number; // 1 = most urgent
+  topDepartments?: Array<{ Department: string; "Final Confidence (%)": number }>;
+  similarCases?: Array<{ Symptom: string; Department: string; Distance: number }>;
 }
 
 export interface ContributingFactor {

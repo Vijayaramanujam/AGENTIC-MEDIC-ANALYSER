@@ -4,6 +4,8 @@ import { PatientForm } from '@/components/PatientForm';
 import { PatientData, TriageResult, Department } from '@/lib/types';
 import { classifyPatient } from '@/lib/triage-engine';
 import { triage as apiTriage, predict as apiPredict } from '@/lib/api';
+import { useLanguage } from '@/hooks/useLanguage';
+import { translations } from '@/lib/translations';
 
 // Map backend department names to frontend Department type
 function mapDepartment(backendDept: string): Department {
@@ -26,6 +28,7 @@ export default function IntakePage() {
   const navigate = useNavigate();
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const { language, t } = useLanguage();
 
   const handleSubmit = async (data: PatientData) => {
     setLoading(true);
@@ -66,6 +69,8 @@ export default function IntakePage() {
         riskLevel,
         department,
         confidenceScore,
+        topDepartments: predictRes["Top 3 Recommendations"] ?? [],
+        similarCases: predictRes["Similar Past Cases"] ?? [],
         recommendations: predictRes.Emergency
           ? [predictRes.Message || "Seek immediate care", ...localResult.recommendations]
           : localResult.recommendations,
@@ -82,7 +87,7 @@ export default function IntakePage() {
       navigate("/results");
     } catch (err) {
       console.error("Backend unavailable, using local triage:", err);
-      setError("Backend unreachable. Using local AI assessment.");
+      setError(`Backend reachable? No. (${err instanceof Error ? err.message : 'Unknown error'}). Using local AI assessment fallback.`);
       const result = classifyPatient(data);
       sessionStorage.setItem("triageResult", JSON.stringify(result));
       sessionStorage.setItem(
@@ -101,9 +106,9 @@ export default function IntakePage() {
   return (
     <div className="py-4">
       <div className="mb-8">
-        <h1 className="font-display text-2xl font-bold text-foreground">Patient Intake</h1>
+        <h1 className="font-display text-2xl font-bold text-foreground">{t.intake}</h1>
         <p className="text-sm text-muted-foreground mt-1">
-          Enter patient details for AI-powered triage assessment
+          {translations[language === 'Hindi' ? 'Hindi' : language === 'Tamil' ? 'Tamil' : 'English'].explainInstruction.replace('the model reached its conclusion', 'triage assessment')}
         </p>
         {error && (
           <p className="mt-2 text-sm text-amber-600 bg-amber-50 dark:bg-amber-900/20 px-3 py-2 rounded-lg">

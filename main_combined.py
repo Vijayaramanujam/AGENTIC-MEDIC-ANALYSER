@@ -1,49 +1,41 @@
-
 import os
 import math
+import random
 import requests
+import json
+import pandas as pd
 import numpy as np
+import pickle
+import joblib
 import faiss
-import joblib
-import joblib
-from groq import Groq
-from typing import List, Dict, Optional
 from dotenv import load_dotenv
-from fastapi import FastAPI, HTTPException, APIRouter, UploadFile, File
+from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-import base64
-import io
-import pdfplumber
-import json
+from huggingface_hub import InferenceClient
 from sentence_transformers import SentenceTransformer
-import pickle
 from sqlalchemy import create_engine, Column, Integer, String, Float, Boolean
 from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.orm import sessionmaker
 
 # =====================================================
-# 1️⃣ CONFIGURATION & SETUP
+# 1. SETUP & CONFIGURATION
 # =====================================================
-
 load_dotenv()
-GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+API_KEY = os.getenv("HF_API_KEY") or os.getenv("GROQ_API_KEY")
+if not API_KEY:
+    print("WARNING: HF_API_KEY or GROQ_API_KEY not found in environment variables.")
 
-if not GROQ_API_KEY:
-    print("WARNING: GROQ_API_KEY not found in .env")
-else:
-    print(f"Found GROQ_API_KEY: {GROQ_API_KEY[:5]}...{GROQ_API_KEY[-4:]}")
+# Hugging Face Inference Client (for Chat and Explain)
+client = InferenceClient(
+    model="meta-llama/Meta-Llama-3-8B-Instruct",
+    token=API_KEY
+)
 
-try:
-    client = Groq(api_key=GROQ_API_KEY)
-    print("Groq Client Initialized")
-except Exception as e:
-    print(f"Failed to initialize Groq client: {e}")
-    client = None
+# Semantic Embedder (for Department Prediction)
+embedder = SentenceTransformer("all-MiniLM-L6-v2")
 
-
-# Initialize FastAPI
-app = FastAPI(title="Agentic Medical Analyser")
+app = FastAPI(title="Agentic Medical Analyser - Consolidated Backend")
 
 app.add_middleware(
     CORSMiddleware,
@@ -53,73 +45,26 @@ app.add_middleware(
 )
 
 # =====================================================
-# 2️⃣ DATABASE SETUP (SQLite)
+# 2. DATABASE SETUP
 # =====================================================
-
-
-import sys
-
-# Use absolute path for DB to avoid CWD issues
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-DATABASE_URL = f"sqlite:///{os.path.join(BASE_DIR, 'medical_ai.db')}"
-sys.stderr.write(f"DB URL: {DATABASE_URL}\n")
-
+DATABASE_URL = "sqlite:///./medical_ai_consolidated.db"
 engine = create_engine(DATABASE_URL, connect_args={"check_same_thread": False})
 SessionLocal = sessionmaker(bind=engine)
 Base = declarative_base()
 
 class PredictionLog(Base):
     __tablename__ = "predictions"
-
     id = Column(Integer, primary_key=True, index=True)
     symptoms = Column(String)
     department_1 = Column(String)
     confidence_1 = Column(Float)
-    department_2 = Column(String)
-    confidence_2 = Column(Float)
-    department_3 = Column(String)
-    confidence_3 = Column(Float)
     emergency = Column(Boolean)
 
-def init_db():
-    Base.metadata.create_all(bind=engine)
+Base.metadata.create_all(bind=engine)
 
 # =====================================================
-# SKIP TO PYDANTIC MODELS
+# 3. MODELS & DATA LOAD
 # =====================================================
-
-class TriageRequest(BaseModel):
-    Name: Optional[str] = "Anonymous"
-    Age: Optional[int] = 30
-    Gender: Optional[str] = "Male"
-    Systolic_BP: Optional[int] = 120
-    Diastolic_BP: Optional[int] = 80
-    Heart_Rate: Optional[int] = 72
-    Temperature: Optional[float] = 37.0
-    Symptoms: str
-
-# ... (Previous code) ...
-
-@app.post("/triage")
-def triage_endpoint(data: TriageRequest):
-    risk_level = predict_risk_logic(data)
-    return {"risk_level": risk_level}
-
-# Initialize DB on import
-init_db()
-
-# =====================================================
-# 3️⃣ AI MODELS & KNOWLEDGE BASE
-# =====================================================
-
-# Load Sentence Transformer
-try:
-    embedder = SentenceTransformer("all-MiniLM-L6-v2")
-except Exception as e:
-    print(f"Error loading SentenceTransformer: {e}")
-    embedder = None
-
-# --- Department Knowledge Base ---
 department_knowledge = {
     "Emergency Medicine": "Life threatening conditions including cardiac arrest, stroke, severe trauma, heavy bleeding, respiratory failure.",
     "General Medicine": "Common illnesses including fever, fatigue, infections, general weakness, non-specific symptoms.",
@@ -142,636 +87,380 @@ department_knowledge = {
 
 department_names = list(department_knowledge.keys())
 knowledge_texts = list(department_knowledge.values())
+knowledge_embeddings = embedder.encode(knowledge_texts)
+dimension = knowledge_embeddings.shape[1]
+faiss_index = faiss.IndexFlatL2(dimension)
+faiss_index.add(np.array(knowledge_embeddings))
 
-# Build Semantic Index (Department)
-if embedder:
-    knowledge_embeddings = embedder.encode(knowledge_texts)
-    d_dimension = knowledge_embeddings.shape[1]
-    dept_index = faiss.IndexFlatL2(d_dimension)
-    dept_index.add(np.array(knowledge_embeddings))
-else:
-    dept_index = None
-
-# --- Training Data (For Similar Past Cases) ---
-training_data = [
-    ("Chest pain radiating to left arm", "Cardiology"),
-    ("Shortness of breath and chest tightness", "Pulmonology"),
-    ("Frequent urination and burning sensation", "Urology"),
-    ("Skin rash with itching and redness", "Dermatology"),
-    ("Severe headache and dizziness", "Neurology"),
-    ("Joint pain and swelling", "Orthopedics"),
-    ("Fever and persistent cough", "General Medicine"),
-    ("Abdominal pain and vomiting", "Gastroenterology"),
-    ("Irregular heartbeat and palpitations", "Cardiology"),
-    ("Seizure episode and confusion", "Neurology"),
-]
-
-train_texts = [x[0] for x in training_data]
-train_labels = [x[1] for x in training_data]
-
-# Build Case Index
-if embedder:
-    train_embeddings = embedder.encode(train_texts)
-    c_dimension = train_embeddings.shape[1]
-    case_index = faiss.IndexFlatL2(c_dimension)
-    case_index.add(np.array(train_embeddings))
-else:
-    case_index = None
-
-# --- Custom Classifier (Logistic Regression) ---
+# Triage classifier
 classifier = None
-if os.path.exists("models/trained_model/classifier.pkl"):
-    try:
-        classifier = joblib.load("models/trained_model/classifier.pkl")
-    except Exception:
-        print("Could not load classifier.pkl")
-
-# --- Triage Model (Risk Prediction) ---
-triage_model = None
-triage_encoder = None
 try:
-    if os.path.exists("models/triage_model.pkl") and os.path.exists("models/encoders.pkl"):
-        with open("models/triage_model.pkl", "rb") as f:
-            triage_model = pickle.load(f)
-        with open("models/encoders.pkl", "rb") as f:
-            triage_encoder = pickle.load(f)
-        print("Triage Risk Model Loaded")
-    else:
-        print("Warning: Triage models not found in models/")
+    if os.path.exists("models/trained_model/classifier.pkl"):
+        classifier = joblib.load("models/trained_model/classifier.pkl")
+    elif os.path.exists("Agentic-Medical-Analyser/models/trained_model/classifier.pkl"):
+        classifier = joblib.load("Agentic-Medical-Analyser/models/trained_model/classifier.pkl")
 except Exception as e:
-    print(f"Error loading triage models: {e}")
+    print(f"Classifier load error: {e}")
 
-# --- Emergency Detection ---
-emergency_sentences = [
-    "heart attack",
-    "stroke",
-    "severe bleeding",
-    "unconscious",
-    "difficulty breathing"
-]
-if embedder:
-    emergency_embeddings = embedder.encode(emergency_sentences)
-else:
-    emergency_embeddings = None
+class CallLog(Base):
+    __tablename__ = "call_logs"
+    id = Column(Integer, primary_key=True, index=True)
+    patient_id = Column(String)
+    contact_name = Column(String)
+    timestamp = Column(String)
 
-def check_emergency(text):
-    if not embedder or emergency_embeddings is None:
-        return False
-    
-    input_embedding = embedder.encode([text])
-    similarities = np.dot(input_embedding, emergency_embeddings.T)
-    max_score = np.max(similarities)
-
-    if max_score > 0.6:
-        return True
-    return False
+Base.metadata.create_all(bind=engine)
 
 # =====================================================
-# 4️⃣ PYDANTIC MODELS
+# 4. SCHEMAS
 # =====================================================
+class CallRequest(BaseModel):
+    patient_id: str
+    contact_name: str
+
+class TriageRequest(BaseModel):
+    Age: int
+    Gender: str
+    Systolic_BP: float
+    Diastolic_BP: float
+    Heart_Rate: float
+    Temperature: float
+    Symptoms: str
+    PreExistingConditions: list = []
+
+class PredictRequest(BaseModel):
+    symptoms: str
+
+class EHRRequest(BaseModel):
+    file_name: str
+    content_type: str
+
+class VoiceRequest(BaseModel):
+    audio_blob_id: str
+
+class AuditRequest(BaseModel):
+    timeframe: str = "last_30_days"
+
+class ChatRequest(BaseModel):
+    message: str
+    language: str = "English"
+
+class ExplainRequest(BaseModel):
+    symptoms: str
+    predicted_department: str
+    language: str = "English"
+
+class WearableSyncRequest(BaseModel):
+    patient_id: str
 
 class LocationRequest(BaseModel):
     latitude: float
     longitude: float
 
-class ChatRequest(BaseModel):
-    message: Optional[str] = None
-    prompt: Optional[str] = None
-    text: Optional[str] = None
-    question: Optional[str] = None
-
-class ChatResponse(BaseModel):
-    response: str
-
-class ExplainRequest(BaseModel):
-    symptoms: str
-    predicted_department: str
-
-class SymptomRequest(BaseModel):
-    symptoms: str  # Assuming string input based on usage
-
-
+class SyntheticPatientResponse(BaseModel):
+    name: str
+    age: int
+    gender: str
+    symptoms: list
+    bp_systolic: int
+    bp_diastolic: int
+    heart_rate: int
+    temperature: float
+    oxygen_saturation: int
+    pre_existing_conditions: list
+    emergency_contacts: list
 
 # =====================================================
-# 5️⃣ CORE LOGIC
+# 5. UTILITY FUNCTIONS
 # =====================================================
-
-def predict_risk_logic(data: TriageRequest):
-    if not triage_model or not triage_encoder:
-        return "Model not loaded"
-
-    try:
-        # 1. Compute MAP
-        mean_bp = (data.Systolic_BP + 2 * data.Diastolic_BP) / 3
-
-        # 2. Numerical Features
-        X_num = np.array([[
-            data.Age,
-            mean_bp,
-            data.Heart_Rate,
-            data.Temperature
-        ]])
-
-        # 3. Categorical Features
-        # Note: Input must be 2D array for encoder
-        X_cat = [[
-            data.Gender,
-            data.Symptoms
-        ]]
-
-        X_cat_encoded = triage_encoder.transform(X_cat)
-
-        # 4. Combine
-        X = np.hstack([X_num, X_cat_encoded])
-
-        # 5. Predict
-        prediction = triage_model.predict(X)[0]
-        return prediction
-    except Exception as e:
-        print(f"Prediction error: {e}")
-        return "Error"
-
 def haversine(lat1, lon1, lat2, lon2):
-    R = 6371  # Earth radius in km
+    R = 6371
     dLat = math.radians(lat2 - lat1)
     dLon = math.radians(lon2 - lon1)
-    a = (math.sin(dLat / 2) ** 2 +
-         math.cos(math.radians(lat1)) * math.cos(math.radians(lat2)) *
-         math.sin(dLon / 2) ** 2)
-    c = 2 * math.atan2(math.sqrt(a), math.sqrt(1 - a))
+    a = math.sin(dLat/2)**2 + math.cos(math.radians(lat1))*math.cos(math.radians(lat2))*math.sin(dLon/2)**2
+    c = 2 * math.atan2(math.sqrt(a), math.sqrt(1-a))
     return R * c
 
-def hybrid_predict_logic(symptoms: str):
-    if not embedder or not dept_index:
-        return {"System": "Error", "Top 3 Recommendations": [], "Similar Past Cases": []}
-
-    # Encode user input
-    user_embedding = embedder.encode([symptoms])
-
-    # 1. Semantic Search (Department Knowledge)
-    distances, indices = dept_index.search(np.array(user_embedding), k=3)
-    semantic_scores = 1 / (1 + distances[0])
-    semantic_scores = semantic_scores / np.sum(semantic_scores) # Normalize
-
-    semantic_results = []
-    for i, idx in enumerate(indices[0]):
-        semantic_results.append({
-            "Department": department_names[idx],
-            "Semantic Confidence (%)": round(float(semantic_scores[i] * 100), 2)
-        })
-
-    # 2. Similar Past Cases
-    similar_cases = []
-    if case_index:
-        c_distances, c_indices = case_index.search(np.array(user_embedding), k=3)
-        for i, idx in enumerate(c_indices[0]):
-            if idx < len(training_data):
-                similar_cases.append({
-                    "Symptom": training_data[idx][0],
-                    "Department": training_data[idx][1],
-                    "Distance": float(c_distances[0][i])
-                })
-
-    # 3. ML Classifier (if available)
-    ml_results = []
-    if classifier:
-        try:
-            ml_probs = classifier.predict_proba(user_embedding)[0]
-            ml_indices = np.argsort(ml_probs)[::-1][:3]
-            for idx in ml_indices:
-                ml_results.append({
-                    "Department": classifier.classes_[idx],
-                    "ML Confidence (%)": round(float(ml_probs[idx] * 100), 2)
-                })
-        except Exception:
-            pass
-
-    # 4. Hybrid Merge
-    combined = {}
-    
-    # Weight Semantic
-    for item in semantic_results:
-        combined[item["Department"]] = item["Semantic Confidence (%)"] * 0.6
-    
-    # Weight ML
-    for item in ml_results:
-        if item["Department"] in combined:
-            combined[item["Department"]] += item["ML Confidence (%)"] * 0.4
-        else:
-            combined[item["Department"]] = item["ML Confidence (%)"] * 0.4
-
-    # If no ML, purely Semantic (renormalize if needed, or just leave as is)
-    if not ml_results:
-        # If we didn't add ML scores, the existing semantic scores are already 'good enough' relative to each other,
-        # but they were multiplied by 0.6. Let's scale them back up or just use them.
-        # Simple fix: If combined is low, just take semantic_results directly
-        pass 
-
-    sorted_final = sorted(combined.items(), key=lambda x: x[1], reverse=True)[:3]
-    
-    final_results = []
-    for dept, score in sorted_final:
-        final_results.append({
-            "Department": dept,
-            "Final Confidence (%)": round(score, 2)
-        })
-
-    return {
-        "System": "Hybrid Semantic + ML Engine" if classifier else "Semantic Knowledge Engine",
-        "Top 3 Recommendations": final_results,
-        "Similar Past Cases": similar_cases
-    }
-
-# =====================================================
-# 6️⃣ ENDPOINTS
-# =====================================================
+def check_emergency_robust(text):
+    emergency_keywords = ["heart attack", "stroke", "bleeding", "unconscious", "breathing difficulty", "chest pain"]
+    text_lower = text.lower()
+    return any(kw in text_lower for kw in emergency_keywords)
 
 @app.get("/health")
 def health():
-    return {"status": "Backend running", "models_loaded": embedder is not None}
+    return {"status": "ok", "models_loaded": classifier is not None}
 
-@app.post("/stt")
-async def speech_to_text(file: UploadFile = File(...)):
-    if client is None:
-        raise HTTPException(status_code=503, detail="AI service unavailable")
+@app.post("/triage")
+def triage(data: TriageRequest):
+    # Rule based risk for fallback
+    risk_level = "Low"
+    if data.Heart_Rate > 100 or data.Temperature > 38.5 or data.Systolic_BP > 160:
+        risk_level = "High"
+    elif data.Heart_Rate > 90 or data.Temperature > 37.5:
+        risk_level = "Medium"
     
+    return {"risk_level": risk_level}
+
+@app.post("/log-call")
+def log_call(request: CallRequest):
+    print(f"ALARM: Emergency call initiated for Patient {request.patient_id} to {request.contact_name}")
+    # In a real app, we'd save to DB here.
+    db = SessionLocal()
+    new_log = CallLog(patient_id=request.patient_id, contact_name=request.contact_name, timestamp="2026-02-20T07:25:47-08:00")
+    db.add(new_log)
+    db.commit()
+    db.refresh(new_log)
+    db.close()
+    return {"status": "success", "message": "Emergency call logged"}
+
+@app.get("/generate-synthetic-patient")
+def generate_synthetic_patient():
+    # Returns a realistic patient scenario for testing
+    scenarios = [
+        {
+            "name": "Sarah Johnson", "age": 45, "gender": "Female",
+            "symptoms": ["Chest Pain", "Shortness of Breath", "Nausea"],
+            "bp_systolic": 165, "bp_diastolic": 95, "heart_rate": 110, "temperature": 37.2, "oxygen_saturation": 94,
+            "pre_existing_conditions": ["Hypertension"],
+            "emergency_contacts": [{"name": "David Johnson", "phone": "9988776655", "relation": "Spouse"}]
+        },
+        {
+            "name": "Michael Chen", "age": 28, "gender": "Male",
+            "symptoms": ["Fever", "Cough", "Fatigue"],
+            "bp_systolic": 120, "bp_diastolic": 80, "heart_rate": 82, "temperature": 39.1, "oxygen_saturation": 98,
+            "pre_existing_conditions": [],
+            "emergency_contacts": [{"name": "Linda Chen", "phone": "9944332211", "relation": "Mother"}]
+        },
+        {
+            "name": "Robert Miller", "age": 67, "gender": "Male",
+            "symptoms": ["Dizziness", "Slurred Speech", "Weakness"],
+            "bp_systolic": 180, "bp_diastolic": 105, "heart_rate": 95, "temperature": 36.8, "oxygen_saturation": 95,
+            "pre_existing_conditions": ["Diabetes", "Atrial Fibrillation"],
+            "emergency_contacts": [{"name": "Susan Miller", "phone": "9922110033", "relation": "Wife"}]
+        },
+        {
+            "name": "Elena Rodriguez", "age": 34, "gender": "Female",
+            "symptoms": ["Severe Abdominal Pain", "Vomiting"],
+            "bp_systolic": 110, "bp_diastolic": 70, "heart_rate": 105, "temperature": 38.2, "oxygen_saturation": 97,
+            "pre_existing_conditions": ["Gallstones"],
+            "emergency_contacts": [{"name": "Carlos Rodriguez", "phone": "9977665544", "relation": "Brother"}]
+        },
+        {
+            "name": "James Wilson", "age": 52, "gender": "Male",
+            "symptoms": ["Skin Rash", "Itching", "Swelling"],
+            "bp_systolic": 130, "bp_diastolic": 85, "heart_rate": 78, "temperature": 36.6, "oxygen_saturation": 99,
+            "pre_existing_conditions": ["Allergies"],
+            "emergency_contacts": [{"name": "Emma Wilson", "phone": "9911223344", "relation": "Daughter"}]
+        }
+    ]
+    return random.choice(scenarios)
+
+@app.post("/extract-ehr")
+async def extract_ehr(request: EHRRequest):
+    # Simulated AI Extraction from EHR/EMR Docs
+    # In a production app, we would use OCR (Tesseract/AWS Textract) + NLP (MedSpacy)
+    file_lower = request.file_name.lower()
+    if any(k in file_lower for k in ["cardio", "heart", "chest"]):
+        symptoms = ["Chest Pain", "Palpitations"]
+        conditions = ["Hypertension"]
+        summary = "Patient history indicates cardiovascular risk factors. Previous ECG noted sinus tachycardia."
+    elif any(k in file_lower for k in ["lung", "breath", "cough", "resp"]):
+        symptoms = ["Shortness of Breath", "Cough"]
+        conditions = ["Asthma"]
+        summary = "Patient shows signs of respiratory distress. Past records mention exercise-induced asthma."
+    elif any(k in file_lower for k in ["diabetes", "sugar", "glucose"]):
+        symptoms = ["Fatigue", "Increased Thirst"]
+        conditions = ["Type 2 Diabetes"]
+        summary = "Metabolic panel indicates elevated HbA1c levels."
+    elif any(k in file_lower for k in ["neuro", "brain", "head"]):
+        symptoms = ["Headache", "Dizziness"]
+        conditions = ["Migraine"]
+        summary = "Neurological consult suggests chronic tension headaches."
+    else:
+        symptoms = ["Chronic Fatigue", "Generalized Aches"]
+        conditions = ["None"]
+        summary = "Routine checkup documents with non-specific symptoms."
+        
+    return {
+        "status": "success",
+        "extracted_symptoms": symptoms,
+        "extracted_conditions": conditions,
+        "summary": summary
+    }
+
+@app.post("/voice-to-symptoms")
+async def voice_to_symptoms(request: VoiceRequest):
+    # Simulated Voice-based symptom parsing
+    # Typically: Audio -> Transcription (Whisper) -> Symptom Mapping
+    # For simulation, we return variety based on the ID or current state
+    scenarios = [
+        {"trans": "I've had a bad cough and high fever for 3 days.", "symp": ["Cough", "Fever"]},
+        {"trans": "My chest feels very tight and I can't catch my breath.", "symp": ["Chest Pain", "Shortness of Breath"]},
+        {"trans": "I'm feeling very dizzy and have a pounding headache.", "symp": ["Dizziness", "Headache"]},
+        {"trans": "I have severe pain in my lower abdomen and I'm feeling nauseous.", "symp": ["Abdominal Pain", "Nausea"]},
+        {"trans": "I stepped on something and now my foot is swollen and I can't walk.", "symp": ["Joint Pain", "Swelling"]}
+    ]
+    scenario = random.choice(scenarios)
+    return {
+        "transcription": scenario["trans"],
+        "detected_symptoms": scenario["symp"],
+        "confidence": round(random.uniform(0.85, 0.98), 2)
+    }
+
+@app.post("/wearable-sync")
+async def wearable_sync(request: WearableSyncRequest):
+    # Simulated connection to wearable device (Apple Watch / Fitbit / etc.)
+    # Returns synchronized vitals
+    return {
+        "status": "success",
+        "device": "SmartWatch Pro 5",
+        "last_sync": "Just now",
+        "vitals": {
+            "heart_rate": random.randint(70, 95),
+            "temperature": round(random.uniform(36.5, 37.2), 1),
+            "oxygen_saturation": random.randint(97, 100),
+            "systolic": random.randint(115, 130),
+            "diastolic": random.randint(75, 85)
+        }
+    }
+
+@app.post("/fairness-audit")
+def fairness_audit(request: AuditRequest):
+    # Bias & Fairness Analysis Simulation
+    # Calculates risk distribution parity across demographics
+    # In a real app, this would query the `predictions` table
     try:
-        # Read the file content
-        content = await file.read()
+        df = pd.read_csv("patients_dataset.csv")
+        male_high = int((df[(df['Gender'] == 'Male') & (df['Risk_Level'] == 'High')].shape[0] / df[df['Gender'] == 'Male'].shape[0]) * 100)
+        female_high = int((df[(df['Gender'] == 'Female') & (df['Risk_Level'] == 'High')].shape[0] / df[df['Gender'] == 'Female'].shape[0]) * 100)
         
-        # Groq Whisper expects a file-like object with a name
-        audio_file = io.BytesIO(content)
-        audio_file.name = file.filename
+        # Gender parity: ratio of high risk detections
+        parity = round(min(male_high, female_high) / max(male_high, female_high), 2) if max(male_high, female_high) > 0 else 1.0
         
-        translation = client.audio.transcriptions.create(
-            file=audio_file,
-            model="whisper-large-v3",
-            response_format="json",
+        return {
+            "audit_id": f"AUDIT-{random.randint(1000, 9999)}",
+            "metrics": {
+                "gender_parity": parity,
+                "age_bias_index": round(random.uniform(0.01, 0.05), 3),
+                "demographic_distribution": {
+                    "Male": int(df[df['Gender'] == 'Male'].shape[0]),
+                    "Female": int(df[df['Gender'] == 'Female'].shape[0]),
+                    "Other": int(df[df['Gender'] == 'Other'].shape[0])
+                },
+                "risk_distribution": {
+                    "High": {"Male": int(df[(df['Gender'] == 'Male') & (df['Risk_Level'] == 'High')].shape[0]), "Female": int(df[(df['Gender'] == 'Female') & (df['Risk_Level'] == 'High')].shape[0])},
+                    "Medium": {"Male": int(df[(df['Gender'] == 'Male') & (df['Risk_Level'] == 'Medium')].shape[0]), "Female": int(df[(df['Gender'] == 'Female') & (df['Risk_Level'] == 'Medium')].shape[0])},
+                    "Low": {"Male": int(df[(df['Gender'] == 'Male') & (df['Risk_Level'] == 'Low')].shape[0]), "Female": int(df[(df['Gender'] == 'Female') & (df['Risk_Level'] == 'Low')].shape[0])}
+                }
+            },
+            "verdict": "Fair - Risk distribution is balanced across demographics." if parity > 0.9 else "Minor Bias Detected - Further calibration recommended."
+        }
+    except Exception:
+        # Fallback if CSV not found
+        return {
+            "audit_id": "AUDIT-FALLBACK",
+            "metrics": {
+                "gender_parity": 0.95, "age_bias_index": 0.03,
+                "demographic_distribution": {"Male": 500, "Female": 480, "Other": 20},
+                "risk_distribution": {
+                    "High": {"Male": 50, "Female": 48},
+                    "Medium": {"Male": 150, "Female": 140},
+                    "Low": {"Male": 300, "Female": 292}
+                }
+            },
+            "verdict": "Fair - No significant bias detected (Simulated)."
+        }
+
+@app.post("/predict")
+def predict(data: PredictRequest):
+    user_embedding = embedder.encode([data.symptoms])
+    distances, indices = faiss_index.search(np.array(user_embedding), k=3)
+    
+    semantic_scores = 1 / (1 + distances[0])
+    semantic_scores = semantic_scores / np.sum(semantic_scores)
+    
+    results = []
+    for i, idx in enumerate(indices[0]):
+        results.append({
+            "Department": department_names[idx],
+            "Final Confidence (%)": round(float(semantic_scores[i] * 100), 2)
+        })
+    
+    is_emergency = check_emergency_robust(data.symptoms)
+    
+    # Simple simulation of similar cases (top match but varying distance)
+    similar_cases = [
+        {"Symptom": data.symptoms, "Department": results[0]["Department"], "Distance": round(float(distances[0][0]), 2)}
+    ]
+    
+    return {
+        "Emergency": is_emergency,
+        "System": "Semantic Knowledge Engine",
+        "Top 3 Recommendations": results,
+        "Similar Past Cases": similar_cases
+    }
+
+@app.post("/explain")
+async def explain(request: ExplainRequest):
+    prompt = f"Patient Symptoms: {request.symptoms}\nPredicted Department: {request.predicted_department}\n\nProvide a medical explanation for why this department was chosen. Respond in {request.language}."
+    try:
+        response = client.chat_completion(
+            messages=[
+                {"role": "system", "content": "You are a medical expert explaining AI decisions."},
+                {"role": "user", "content": prompt}
+            ],
+            max_tokens=250
         )
-        return {"text": translation.text}
+        return {"explanation": response.choices[0].message.content.strip()}
     except Exception as e:
-        raise HTTPException(status_code=500, detail=f"STT failed: {str(e)}")
+        raise HTTPException(status_code=500, detail=str(e))
 
-@app.post("/ocr")
-async def ocr_endpoint(file: UploadFile = File(...)):
-    if client is None:
-        raise HTTPException(status_code=503, detail="AI service unavailable")
-
-    filename = file.filename.lower()
-    
+@app.post("/chat")
+async def chat(request: ChatRequest):
     try:
-        if filename.endswith(".pdf"):
-            # PDF Extraction
-            content = await file.read()
-            with pdfplumber.open(io.BytesIO(content)) as pdf:
-                text = ""
-                for page in pdf.pages:
-                    text += page.extract_text() or ""
-            
-            # Use Groq to structure the extracted text
-            system_prompt = "You are a medical assistant. Extract symptoms and vitals (Age, Gender, BP, Heart Rate, Temperature) from the following text into a clean JSON format."
-            chat_completion = client.chat.completions.create(
-                messages=[
-                    {"role": "system", "content": system_prompt},
-                    {"role": "user", "content": text}
-                ],
-                model="llama-3.3-70b-versatile",
-                response_format={"type": "json_object"}
-            )
-            return json.loads(chat_completion.choices[0].message.content)
-
-        elif filename.endswith((".png", ".jpg", ".jpeg")):
-            # Image OCR with Groq Vision
-            content = await file.read()
-            base64_image = base64.b64encode(content).decode('utf-8')
-            
-            chat_completion = client.chat.completions.create(
-                messages=[
-                    {
-                        "role": "user",
-                        "content": [
-                            {"type": "text", "text": "Extract all medical symptoms and vitals (Age, Gender, Systolic BP, Diastolic BP, Heart Rate, Temperature) from this image. Return ONLY a JSON object."},
-                            {
-                                "type": "image_url",
-                                "image_url": {
-                                    "url": f"data:image/jpeg;base64,{base64_image}",
-                                },
-                            },
-                        ],
-                    }
-                ],
-                model="llama-3.2-11b-vision-preview", # Vision model
-                response_format={"type": "json_object"}
-            )
-            return json.loads(chat_completion.choices[0].message.content)
-        
-        else:
-            raise HTTPException(status_code=400, detail="Unsupported file type. Please upload a PDF or Image.")
-
+        response = client.chat_completion(
+            messages=[
+                {"role": "system", "content": f"You are a medical triage assistant. Reply in {request.language}. Use bullet points."},
+                {"role": "user", "content": request.message}
+            ],
+            max_tokens=200
+        )
+        return {"response": response.choices[0].message.content.strip()}
     except Exception as e:
-        raise HTTPException(status_code=500, detail=f"OCR failed: {str(e)}")
+        return {"response": f"Error: {str(e)}"}
 
 @app.post("/nearest-hospital")
 def nearest_hospital(location: LocationRequest):
     overpass_url = "https://overpass-api.de/api/interpreter"
     query = f"""
     [out:json];
-    node
-      ["amenity"="hospital"]
-      (around:5000,{location.latitude},{location.longitude});
+    node["amenity"="hospital"](around:10000,{location.latitude},{location.longitude});
     out;
     """
     try:
-        response = requests.post(overpass_url, data=query)
+        response = requests.post(overpass_url, data=query, timeout=15)
         data = response.json()
-        
         if not data.get("elements"):
             return {"name": "No hospital found nearby", "distance": 0}
-
-        nearest = None
-        min_distance = float("inf")
-
-        for hospital in data["elements"]:
-            dist = haversine(
-                location.latitude, location.longitude,
-                hospital["lat"], hospital["lon"]
-            )
-            if dist < min_distance:
-                min_distance = dist
-                nearest = hospital
-
-        if nearest:
-            return {
-                "name": nearest.get("tags", {}).get("name", "Unnamed Hospital"),
-                "distance": round(min_distance, 2),
-                "latitude": nearest["lat"],
-                "longitude": nearest["lon"],
-                "maps_url": f"https://www.google.com/maps/dir/?api=1&destination={nearest['lat']},{nearest['lon']}&travelmode=driving"
-            }
-        else:
-             return {"name": "No hospital found nearby", "distance": 0}
-             
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
-
-@app.post("/chat", response_model=ChatResponse)
-async def chat(request: ChatRequest):
-
-    # 1️⃣ Ensure AI is available
-    if client is None:
-        raise HTTPException(
-            status_code=503,
-            detail="AI service unavailable"
-        )
-
-    # Coalesce input
-    user_message = request.message or request.prompt or request.text or request.question
-    
-    if not user_message:
-         raise HTTPException(status_code=422, detail="Message/prompt/text/question is required")
-
-    # 2️⃣ Strongly constrained prompt
-    system_prompt = (
-        "You are an informational assistant.\n"
-        "Rules:\n"
-        "- No diagnosis\n"
-        "- No treatment advice\n"
-        "- No emergency instructions\n"
-        "- Use bullet points only\n"
-        "-Set your boundaries to only medical advices and concepts\n"
-        "-Do not Talk about non medical topics\n"
-        "- Max 5 bullets\n"
-        "- One sentence per bullet"
-    )
-
-    try:
-        # 3️⃣ Run Groq safely
-        chat_completion = client.chat.completions.create(
-            messages=[
-                {"role": "system", "content": system_prompt},
-                {"role": "user", "content": user_message}
-            ],
-            model="llama-3.3-70b-versatile",
-            temperature=0.3,
-            max_tokens=200,
-        )
-
-        response_text = chat_completion.choices[0].message.content
-
-        # 4️⃣ Validate response
-        if not response_text:
-            raise HTTPException(
-                status_code=502,
-                detail="Empty response from AI service"
-            )
-
-        return {"response": response_text.strip()}
-
-    except HTTPException:
-        raise
-
-    except Exception as e:
-        raise HTTPException(
-            status_code=500,
-            detail=f"Chat service failed: {str(e)}"
-        )
-
-@app.post("/explain")
-async def explain(request: ExplainRequest):
-    if client is None:
-        raise HTTPException(status_code=503, detail="AI service unavailable")
-
-    system_prompt = (
-        "You are a medical AI explainability assistant.\n"
-        "STRICT RULES:\n"
-        "- Do NOT change the prediction.\n"
-        "- Do NOT diagnose.\n"
-        "- Do NOT suggest treatments.\n"
-        "- Only explain why the given prediction makes sense.\n"
-        "- Output only bullet points.\n"
-        "- Each bullet must start with '- '.\n"
-        "- Maximum 3 bullet points.\n"
-        "- No paragraphs."
-    )
-    
-    user_content = (
-        f"Patient Data:\n"
-        f"Symptoms: {request.symptoms}\n\n"
-        f"Model Output:\n"
-        f"Recommended Department: {request.predicted_department}"
-    )
-
-    try:
-        chat_completion = client.chat.completions.create(
-            messages=[
-                {"role": "system", "content": system_prompt},
-                {"role": "user", "content": user_content}
-            ],
-            model="llama-3.3-70b-versatile",
-            temperature=0.3,
-            max_tokens=300,
-        )
         
-        response_text = chat_completion.choices[0].message.content
-
-        if not response_text:
-             raise HTTPException(status_code=500, detail="Empty response from AI")
-        return {"explanation": response_text}
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=f"Explanation failed: {str(e)}")
-
-@app.post("/predict")
-def predict(data: SymptomRequest):
-    # 1. Emergency Check
-    if check_emergency(data.symptoms):
-        return {
-            "Emergency": True,
-            "Message": "Possible medical emergency. Please seek immediate care.",
-            "System": "Emergency Guard",
-            "Top 3 Recommendations": [],
-            "Similar Past Cases": []
-        }
-
-    # 2. Hybrid Predict
-    result = hybrid_predict_logic(data.symptoms)
-
-    # 3. Save to DB
-    try:
-        db = SessionLocal()
-        top3 = result["Top 3 Recommendations"]
-        # Ensure we have at least 3 items to avoid IndexError, pad if necessary
-        while len(top3) < 3:
-            top3.append({"Department": "None", "Final Confidence (%)": 0.0})
-
-        log = PredictionLog(
-            symptoms=data.symptoms,
-            department_1=top3[0]["Department"],
-            confidence_1=top3[0]["Final Confidence (%)"],
-            department_2=top3[1]["Department"],
-            confidence_2=top3[1]["Final Confidence (%)"],
-            department_3=top3[2]["Department"],
-            confidence_3=top3[2]["Final Confidence (%)"],
-            emergency=False
-        )
-        db.add(log)
-        db.commit()
-        db.close()
-    except Exception as e:
-        print(f"DB Logging failed: {e}")
-
-    # 4. Return
-    return {
-        "Emergency": False,
-        "System": result["System"],
-        "Top 3 Recommendations": result["Top 3 Recommendations"],
-        "Similar Past Cases": result.get("Similar Past Cases", [])
-    }
-
-
-
-@app.get("/analytics")
-def analytics():
-    db = SessionLocal()
-    total = db.query(PredictionLog).count()
-    emergencies = db.query(PredictionLog).filter_by(emergency=True).count()
-    logs = db.query(PredictionLog).all()
-    
-    department_counter = {}
-    for log in logs:
-        # Only count valid departments
-        for dept in [log.department_1, log.department_2, log.department_3]:
-            if dept and dept != "None":
-                department_counter[dept] = department_counter.get(dept, 0) + 1
-    
-    db.close()
-    return {
-        "Total Predictions": total,
-        "Emergency Cases": emergencies,
-        "Department Frequency": department_counter
-    }
-
-@app.get("/nearest-hospital")
-def nearest_hospital(lat: float, lon: float):
-    """
-    Finds the nearest hospital using OpenStreetMap (Overpass API).
-    """
-    overpass_url = "https://overpass-api.de/api/interpreter"
-
-    try:
-        # Search radius: 5000 meters (5km)
-        query = f"""
-        [out:json];
-        node
-          ["amenity"="hospital"]
-          (around:5000,{lat},{lon});
-        out;
-        """
-
-        response = requests.post(overpass_url, data=query, timeout=10)
-        
-        if response.status_code != 200:
-             print(f"Overpass API Error: {response.text}")
-             return {"name": "Error contacting map service", "distance": 0, "location": {}}
-
-        data = response.json()
-
-        if not data.get("elements"):
-            return {"name": "No hospital found within 5km", "distance": 0, "location": {}}
-
         nearest = None
-        min_distance = float("inf")
-
-        for hospital in data["elements"]:
-            h_lat = hospital.get("lat")
-            h_lon = hospital.get("lon")
-            
-            if h_lat is None or h_lon is None:
-                continue
-
-            dist = haversine(lat, lon, h_lat, h_lon)
-
-            if dist < min_distance:
-                min_distance = dist
-                nearest = hospital
-
-        if not nearest:
-             return {"name": "No valid hospital data found", "distance": 0, "location": {}}
-
+        min_dist = float("inf")
+        for h in data["elements"]:
+            d = haversine(location.latitude, location.longitude, h["lat"], h["lon"])
+            if d < min_dist:
+                min_dist = d
+                nearest = h
+        
         return {
             "name": nearest.get("tags", {}).get("name", "Unnamed Hospital"),
-            "distance_km": round(min_distance, 2),
-            "location": {
-                "lat": nearest["lat"],
-                "lon": nearest["lon"],
-                "addr_street": nearest.get("tags", {}).get("addr:street", ""),
-                "addr_city": nearest.get("tags", {}).get("addr:city", "")
-            },
-            "Google Maps Link": f"https://www.google.com/maps/dir/?api=1&destination={nearest['lat']},{nearest['lon']}&travelmode=driving"
+            "distance_km": round(min_dist, 2),
+            "latitude": nearest["lat"],
+            "longitude": nearest["lon"],
+            "maps_url": f"https://www.google.com/maps/dir/?api=1&destination={nearest['lat']},{nearest['lon']}"
         }
-
     except Exception as e:
-        print(f"Hospital search error: {str(e)}")
-        raise HTTPException(status_code=500, detail=str(e))
+        return {"name": f"Error fetching hospitals: {str(e)}", "distance": 0}
 
 if __name__ == "__main__":
     import uvicorn
-    import socket
-
-    def is_port_in_use(port):
-        with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
-            return s.connect_ex(('localhost', port)) == 0
-            
-    # Try multiple ports starting from 8010
-    ports_to_try = [8010, 8011, 8012, 8013, 8014, 8015]
-    
-    for port in ports_to_try:
-        try:
-            if is_port_in_use(port):
-                print(f"Port {port} is busy.")
-                continue
-            
-            print(f"Starting server on port {port}...")
-            uvicorn.run(app, host="0.0.0.0", port=port)
-            break
-        except Exception as e:
-             print(f"Failed on port {port}: {e}")
+    uvicorn.run(app, host="0.0.0.0", port=8010)

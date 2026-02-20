@@ -1,2001 +1,1001 @@
-Age,Gender,Systolic_BP,Diastolic_BP,Heart_Rate,Temperature,Symptoms,Risk_Level,Department
-23,Female,123,71,107,102.0,High Fever,Medium,General Medicine
-56,Female,122,82,110,104.8,Shivering,Medium,General Medicine
-29,Male,116,76,83,98.5,Joint Pain,Low,General Medicine
-29,Male,119,81,75,98.0,Dizziness,Low,General Medicine
-43,Male,164,110,118,98.9,Chest Pain,High,Cardiology
-60,Female,111,79,105,98.1,Difficulty Breathing,Medium,Pulmonology
-36,Male,116,80,112,98.3,Difficulty Breathing,Medium,Pulmonology
-24,Male,122,85,70,98.5,Dizziness,Low,General Medicine
-39,Female,129,80,60,98.2,Cough,Low,General Medicine
-90,Male,118,83,61,98.1,Dizziness,Low,General Medicine
-42,Female,122,80,83,98.2,Joint Pain,Low,General Medicine
-76,Male,121,70,66,98.4,Cough,Low,General Medicine
-79,Male,125,74,71,98.8,Dizziness,Low,General Medicine
-70,Female,211,71,79,98.7,Severe Headache,High,Neurology
-50,Female,117,83,84,98.3,Mild Headache,Low,General Medicine
-37,Male,171,100,121,98.7,Chest Pain,High,Cardiology
-33,Male,128,77,130,104.7,High Fever,Medium,General Medicine
-81,Female,110,72,69,98.5,Joint Pain,Low,General Medicine
-26,Female,121,84,62,98.8,Dizziness,Low,General Medicine
-41,Male,114,70,89,98.6,Joint Pain,Low,General Medicine
-42,Male,111,78,129,104.4,Shivering,Medium,General Medicine
-42,Female,195,105,122,98.4,Chest Pain,High,Cardiology
-73,Male,115,79,77,98.9,Mild Headache,Low,General Medicine
-66,Female,125,77,84,98.3,Joint Pain,Low,General Medicine
-68,Male,113,79,99,98.1,Difficulty Breathing,Medium,Pulmonology
-90,Male,172,113,121,98.7,Palpitations,High,Cardiology
-42,Male,114,82,86,98.0,Skin Rash,Low,General Medicine
-90,Female,113,75,95,98.9,Difficulty Breathing,Medium,Pulmonology
-22,Female,117,83,79,98.7,Joint Pain,Low,General Medicine
-54,Female,190,114,126,98.6,Chest Pain,High,Cardiology
-83,Female,112,79,64,98.4,Dizziness,Low,General Medicine
-65,Female,122,74,78,98.5,Mild Headache,Low,General Medicine
-62,Male,175,76,67,98.5,Severe Headache,High,Neurology
-23,Female,124,76,69,99.0,Skin Rash,Low,General Medicine
-54,Female,122,85,118,101.2,Body Pain,Medium,General Medicine
-39,Male,127,76,84,98.8,Cough,Low,General Medicine
-42,Male,171,110,147,98.7,Shortness of Breath,High,Cardiology
-84,Male,173,84,83,98.1,Slurred Speech,High,Neurology
-38,Male,126,84,79,98.1,Skin Rash,Low,General Medicine
-84,Female,121,80,64,98.3,Cough,Low,General Medicine
-55,Male,218,74,65,98.8,Slurred Speech,High,Neurology
-64,Male,171,72,90,98.8,Severe Headache,High,Neurology
-31,Male,186,105,124,98.9,Palpitations,High,Cardiology
-55,Female,126,71,72,98.2,Mild Headache,Low,General Medicine
-52,Male,125,78,86,98.9,Cough,Low,General Medicine
-47,Female,116,77,111,103.1,High Fever,Medium,General Medicine
-69,Male,114,72,83,98.2,Mild Headache,Low,General Medicine
-87,Female,115,76,66,98.2,Skin Rash,Low,General Medicine
-89,Male,110,78,121,104.3,Shivering,Medium,General Medicine
-80,Female,110,85,79,98.2,Cough,Low,General Medicine
-52,Male,116,71,67,98.8,Cough,Low,General Medicine
-88,Female,167,116,133,98.1,Palpitations,High,Cardiology
-74,Female,180,118,119,98.3,Shortness of Breath,High,Cardiology
-53,Male,126,72,86,98.6,Mild Headache,Low,General Medicine
-66,Male,202,71,66,98.9,Severe Headache,High,Neurology
-73,Male,125,85,120,103.5,Body Pain,Medium,General Medicine
-74,Male,127,80,113,98.6,Difficulty Breathing,Medium,Pulmonology
-89,Female,174,85,76,98.3,Slurred Speech,High,Neurology
-19,Male,114,76,83,98.8,Dizziness,Low,General Medicine
-73,Female,111,78,115,103.1,Body Pain,Medium,General Medicine
-86,Male,130,78,125,104.5,Shivering,Medium,General Medicine
-25,Female,115,84,89,98.6,Mild Headache,Low,General Medicine
-42,Male,188,120,128,98.0,Palpitations,High,Cardiology
-53,Male,130,73,61,98.0,Mild Headache,Low,General Medicine
-68,Male,201,74,75,98.1,Slurred Speech,High,Neurology
-71,Male,115,70,110,98.0,Difficulty Breathing,Medium,Pulmonology
-87,Female,175,110,158,98.0,Palpitations,High,Cardiology
-76,Male,196,80,74,98.9,Numbness,High,Neurology
-90,Male,214,80,65,98.6,Severe Headache,High,Neurology
-82,Female,113,75,70,98.1,Mild Headache,Low,General Medicine
-41,Female,116,72,65,98.9,Joint Pain,Low,General Medicine
-54,Female,213,79,88,98.3,Severe Headache,High,Neurology
-41,Male,127,71,86,98.9,Skin Rash,Low,General Medicine
-50,Male,125,72,62,98.2,Dizziness,Low,General Medicine
-42,Male,129,84,65,99.0,Skin Rash,Low,General Medicine
-62,Female,124,84,69,98.8,Skin Rash,Low,General Medicine
-74,Female,113,74,75,98.7,Mild Headache,Low,General Medicine
-50,Male,121,72,60,98.3,Joint Pain,Low,General Medicine
-44,Male,126,74,71,98.2,Dizziness,Low,General Medicine
-51,Female,120,70,76,98.9,Joint Pain,Low,General Medicine
-19,Female,119,82,84,99.0,Cough,Low,General Medicine
-77,Female,189,112,152,98.2,Chest Pain,High,Cardiology
-48,Male,113,79,75,99.0,Mild Headache,Low,General Medicine
-57,Female,209,72,81,98.2,Severe Headache,High,Neurology
-54,Male,113,79,112,102.6,High Fever,Medium,General Medicine
-86,Male,116,78,123,103.5,Body Pain,Medium,General Medicine
-41,Male,110,71,77,98.7,Mild Headache,Low,General Medicine
-83,Male,113,76,74,98.2,Dizziness,Low,General Medicine
-21,Female,118,83,66,99.0,Mild Headache,Low,General Medicine
-25,Male,124,79,77,98.4,Joint Pain,Low,General Medicine
-74,Female,110,84,68,98.5,Cough,Low,General Medicine
-46,Female,128,84,109,98.0,Difficulty Breathing,Medium,Pulmonology
-52,Female,119,73,64,98.6,Dizziness,Low,General Medicine
-28,Male,118,78,75,98.8,Skin Rash,Low,General Medicine
-50,Male,110,81,69,98.3,Mild Headache,Low,General Medicine
-85,Female,130,83,81,98.4,Mild Headache,Low,General Medicine
-30,Male,116,82,127,104.7,Body Pain,Medium,General Medicine
-74,Male,111,85,127,104.0,High Fever,Medium,General Medicine
-40,Female,120,84,130,103.3,High Fever,Medium,General Medicine
-23,Female,121,72,107,98.2,Difficulty Breathing,Medium,Pulmonology
-75,Female,116,76,121,103.8,Shivering,Medium,General Medicine
-82,Male,125,72,82,98.8,Joint Pain,Low,General Medicine
-77,Male,113,83,122,103.6,Body Pain,Medium,General Medicine
-40,Female,127,80,67,98.2,Mild Headache,Low,General Medicine
-43,Male,191,103,147,98.4,Shortness of Breath,High,Cardiology
-81,Female,200,118,133,98.2,Chest Pain,High,Cardiology
-65,Male,182,105,130,98.2,Palpitations,High,Cardiology
-41,Female,185,105,143,98.5,Shortness of Breath,High,Cardiology
-75,Male,126,81,63,98.8,Skin Rash,Low,General Medicine
-66,Female,129,82,88,98.9,Cough,Low,General Medicine
-66,Male,120,75,68,98.1,Skin Rash,Low,General Medicine
-89,Female,177,115,152,98.5,Chest Pain,High,Cardiology
-75,Female,125,77,75,98.1,Mild Headache,Low,General Medicine
-30,Female,175,105,138,98.1,Palpitations,High,Cardiology
-86,Male,127,83,70,98.7,Cough,Low,General Medicine
-84,Male,129,74,73,98.4,Cough,Low,General Medicine
-21,Female,130,76,74,98.3,Joint Pain,Low,General Medicine
-52,Female,209,84,66,98.3,Numbness,High,Neurology
-83,Female,187,80,62,98.8,Numbness,High,Neurology
-89,Female,125,76,88,98.2,Dizziness,Low,General Medicine
-68,Female,110,82,105,103.0,Shivering,Medium,General Medicine
-45,Female,171,101,130,98.7,Palpitations,High,Cardiology
-22,Male,122,75,98,98.8,Difficulty Breathing,Medium,Pulmonology
-38,Male,127,70,60,98.3,Skin Rash,Low,General Medicine
-82,Female,119,76,60,99.0,Mild Headache,Low,General Medicine
-28,Female,124,79,73,98.5,Skin Rash,Low,General Medicine
-40,Female,173,114,160,98.8,Palpitations,High,Cardiology
-46,Female,115,75,63,98.6,Mild Headache,Low,General Medicine
-18,Male,117,79,90,98.3,Cough,Low,General Medicine
-32,Female,130,84,62,98.1,Dizziness,Low,General Medicine
-62,Female,120,77,130,102.5,Shivering,Medium,General Medicine
-68,Female,111,75,80,98.4,Mild Headache,Low,General Medicine
-89,Female,126,84,100,102.4,Shivering,Medium,General Medicine
-70,Female,110,74,113,103.6,High Fever,Medium,General Medicine
-29,Male,114,71,67,98.2,Joint Pain,Low,General Medicine
-36,Male,116,74,85,98.4,Dizziness,Low,General Medicine
-64,Male,116,81,75,98.5,Joint Pain,Low,General Medicine
-63,Female,191,110,137,98.3,Palpitations,High,Cardiology
-78,Female,130,81,75,98.4,Mild Headache,Low,General Medicine
-50,Female,130,77,77,99.0,Cough,Low,General Medicine
-88,Female,126,73,71,98.4,Mild Headache,Low,General Medicine
-76,Male,117,82,65,98.8,Skin Rash,Low,General Medicine
-62,Female,129,85,64,98.8,Joint Pain,Low,General Medicine
-45,Male,116,75,65,98.7,Mild Headache,Low,General Medicine
-48,Female,115,81,109,102.5,Body Pain,Medium,General Medicine
-57,Male,113,77,66,98.1,Cough,Low,General Medicine
-36,Male,110,72,117,102.3,Body Pain,Medium,General Medicine
-63,Female,123,79,88,98.6,Joint Pain,Low,General Medicine
-47,Male,129,75,125,104.6,Shivering,Medium,General Medicine
-76,Male,113,80,114,102.2,Shivering,Medium,General Medicine
-45,Female,164,100,151,98.9,Shortness of Breath,High,Cardiology
-60,Female,119,82,87,98.7,Joint Pain,Low,General Medicine
-67,Female,182,110,137,98.2,Chest Pain,High,Cardiology
-33,Male,123,79,126,104.2,Body Pain,Medium,General Medicine
-21,Male,124,82,67,98.5,Mild Headache,Low,General Medicine
-48,Male,193,115,121,98.6,Palpitations,High,Cardiology
-81,Male,119,72,130,102.6,Shivering,Medium,General Medicine
-61,Female,129,83,62,98.9,Cough,Low,General Medicine
-25,Female,118,85,60,98.4,Joint Pain,Low,General Medicine
-66,Male,129,84,101,98.5,Difficulty Breathing,Medium,Pulmonology
-51,Male,125,76,111,98.3,Difficulty Breathing,Medium,Pulmonology
-83,Female,112,79,100,98.2,Difficulty Breathing,Medium,Pulmonology
-45,Female,126,85,121,104.8,Body Pain,Medium,General Medicine
-45,Male,171,118,147,98.9,Shortness of Breath,High,Cardiology
-75,Female,110,82,88,98.6,Mild Headache,Low,General Medicine
-34,Male,185,103,125,98.2,Chest Pain,High,Cardiology
-71,Male,174,107,118,98.6,Chest Pain,High,Cardiology
-59,Female,115,72,102,101.9,Shivering,Medium,General Medicine
-41,Female,113,73,63,98.1,Mild Headache,Low,General Medicine
-39,Male,117,78,103,98.7,Difficulty Breathing,Medium,Pulmonology
-37,Male,126,82,112,104.9,Shivering,Medium,General Medicine
-62,Male,119,85,64,98.8,Joint Pain,Low,General Medicine
-57,Female,211,84,66,98.7,Severe Headache,High,Neurology
-70,Male,113,71,111,102.2,Shivering,Medium,General Medicine
-50,Female,122,79,78,98.6,Cough,Low,General Medicine
-40,Female,120,80,77,98.4,Mild Headache,Low,General Medicine
-50,Male,188,106,149,98.2,Palpitations,High,Cardiology
-46,Female,128,82,68,98.7,Mild Headache,Low,General Medicine
-58,Male,128,84,127,102.2,High Fever,Medium,General Medicine
-18,Male,129,73,61,98.2,Skin Rash,Low,General Medicine
-55,Female,123,75,95,98.1,Difficulty Breathing,Medium,Pulmonology
-22,Male,110,73,70,98.4,Dizziness,Low,General Medicine
-40,Male,128,84,109,101.7,Body Pain,Medium,General Medicine
-20,Male,195,109,148,98.5,Shortness of Breath,High,Cardiology
-74,Female,117,78,62,98.3,Cough,Low,General Medicine
-18,Male,125,82,78,98.0,Joint Pain,Low,General Medicine
-62,Female,122,73,106,98.0,Difficulty Breathing,Medium,Pulmonology
-61,Male,126,81,83,98.8,Dizziness,Low,General Medicine
-59,Male,171,111,146,98.9,Shortness of Breath,High,Cardiology
-56,Female,117,81,119,102.2,Body Pain,Medium,General Medicine
-80,Male,130,85,84,98.6,Dizziness,Low,General Medicine
-50,Female,193,113,111,98.4,Shortness of Breath,High,Cardiology
-79,Male,117,74,68,98.4,Skin Rash,Low,General Medicine
-41,Female,123,70,76,99.0,Dizziness,Low,General Medicine
-88,Male,112,82,67,98.0,Skin Rash,Low,General Medicine
-30,Male,127,82,89,98.7,Cough,Low,General Medicine
-76,Female,128,79,79,98.7,Skin Rash,Low,General Medicine
-47,Female,117,80,70,98.6,Cough,Low,General Medicine
-88,Male,111,73,70,98.5,Dizziness,Low,General Medicine
-31,Male,127,83,76,98.7,Cough,Low,General Medicine
-80,Male,129,77,113,101.9,Shivering,Medium,General Medicine
-39,Female,111,75,117,103.4,Shivering,Medium,General Medicine
-39,Female,126,73,68,98.2,Mild Headache,Low,General Medicine
-36,Female,117,78,73,98.7,Skin Rash,Low,General Medicine
-52,Female,177,73,76,98.8,Slurred Speech,High,Neurology
-71,Male,160,100,157,98.7,Chest Pain,High,Cardiology
-78,Female,115,73,77,98.3,Cough,Low,General Medicine
-45,Female,114,83,68,98.7,Dizziness,Low,General Medicine
-61,Female,114,72,77,98.4,Dizziness,Low,General Medicine
-69,Female,193,109,130,99.0,Palpitations,High,Cardiology
-56,Male,118,84,86,98.8,Skin Rash,Low,General Medicine
-83,Male,125,73,65,98.4,Mild Headache,Low,General Medicine
-18,Male,125,77,90,98.4,Dizziness,Low,General Medicine
-54,Male,113,70,73,98.5,Joint Pain,Low,General Medicine
-51,Female,126,70,100,98.4,Difficulty Breathing,Medium,Pulmonology
-52,Male,191,108,131,98.0,Palpitations,High,Cardiology
-33,Male,128,76,101,98.6,Difficulty Breathing,Medium,Pulmonology
-57,Female,115,71,104,104.5,High Fever,Medium,General Medicine
-76,Male,129,75,63,98.7,Mild Headache,Low,General Medicine
-86,Male,124,82,105,102.6,Body Pain,Medium,General Medicine
-19,Female,115,76,114,101.4,Body Pain,Medium,General Medicine
-61,Female,117,78,75,98.4,Mild Headache,Low,General Medicine
-60,Female,118,73,129,104.5,High Fever,Medium,General Medicine
-47,Male,186,109,153,98.7,Shortness of Breath,High,Cardiology
-25,Female,119,70,114,98.5,Difficulty Breathing,Medium,Pulmonology
-59,Male,129,80,84,98.6,Dizziness,Low,General Medicine
-88,Male,175,74,60,98.7,Slurred Speech,High,Neurology
-66,Female,120,72,84,98.8,Joint Pain,Low,General Medicine
-27,Male,115,78,104,103.0,High Fever,Medium,General Medicine
-38,Female,119,85,80,98.6,Joint Pain,Low,General Medicine
-53,Male,119,75,75,98.1,Cough,Low,General Medicine
-68,Male,112,82,102,98.8,Difficulty Breathing,Medium,Pulmonology
-65,Male,113,81,61,98.9,Cough,Low,General Medicine
-63,Male,114,84,107,98.9,Difficulty Breathing,Medium,Pulmonology
-67,Male,113,84,86,98.9,Skin Rash,Low,General Medicine
-79,Male,123,72,85,98.1,Dizziness,Low,General Medicine
-20,Female,116,83,105,98.7,Difficulty Breathing,Medium,Pulmonology
-87,Female,123,70,88,98.2,Joint Pain,Low,General Medicine
-29,Male,117,76,104,98.1,Difficulty Breathing,Medium,Pulmonology
-82,Male,122,79,122,104.9,Body Pain,Medium,General Medicine
-32,Female,124,77,108,98.5,Difficulty Breathing,Medium,Pulmonology
-67,Female,114,84,111,98.2,Difficulty Breathing,Medium,Pulmonology
-84,Male,130,83,65,98.1,Mild Headache,Low,General Medicine
-57,Female,121,77,104,98.1,Difficulty Breathing,Medium,Pulmonology
-86,Male,110,85,65,98.9,Skin Rash,Low,General Medicine
-55,Female,117,85,117,102.6,Shivering,Medium,General Medicine
-26,Female,119,72,76,98.5,Joint Pain,Low,General Medicine
-57,Female,129,79,80,98.4,Skin Rash,Low,General Medicine
-59,Male,197,81,88,98.5,Slurred Speech,High,Neurology
-40,Male,117,71,80,98.4,Joint Pain,Low,General Medicine
-64,Male,215,74,67,98.5,Slurred Speech,High,Neurology
-88,Male,120,80,105,103.5,High Fever,Medium,General Medicine
-73,Male,130,75,89,98.1,Skin Rash,Low,General Medicine
-67,Female,128,73,71,98.5,Skin Rash,Low,General Medicine
-61,Female,130,70,87,98.3,Cough,Low,General Medicine
-67,Male,114,73,64,98.1,Mild Headache,Low,General Medicine
-59,Female,197,73,63,98.2,Numbness,High,Neurology
-44,Male,122,70,102,98.4,Difficulty Breathing,Medium,Pulmonology
-83,Female,117,77,82,98.1,Mild Headache,Low,General Medicine
-29,Male,160,116,115,98.8,Chest Pain,High,Cardiology
-75,Female,127,83,100,102.3,Shivering,Medium,General Medicine
-77,Male,122,84,121,102.5,Body Pain,Medium,General Medicine
-71,Female,128,70,87,98.5,Joint Pain,Low,General Medicine
-39,Male,126,74,69,99.0,Dizziness,Low,General Medicine
-86,Male,119,72,67,98.1,Dizziness,Low,General Medicine
-20,Male,115,76,73,98.8,Cough,Low,General Medicine
-29,Female,160,112,119,98.2,Chest Pain,High,Cardiology
-22,Female,126,84,101,101.5,Body Pain,Medium,General Medicine
-23,Female,116,82,73,98.1,Cough,Low,General Medicine
-58,Female,177,79,88,98.0,Numbness,High,Neurology
-87,Female,112,72,113,98.3,Difficulty Breathing,Medium,Pulmonology
-58,Female,191,78,87,98.5,Severe Headache,High,Neurology
-22,Male,179,110,121,98.4,Chest Pain,High,Cardiology
-66,Male,114,82,63,98.6,Dizziness,Low,General Medicine
-53,Female,130,71,128,102.8,Body Pain,Medium,General Medicine
-43,Male,198,114,112,98.9,Palpitations,High,Cardiology
-87,Male,125,82,67,98.0,Cough,Low,General Medicine
-56,Female,118,76,88,98.8,Skin Rash,Low,General Medicine
-57,Male,119,77,105,103.8,High Fever,Medium,General Medicine
-23,Female,122,71,104,104.5,Shivering,Medium,General Medicine
-18,Female,115,81,109,98.9,Difficulty Breathing,Medium,Pulmonology
-26,Male,118,85,64,98.1,Skin Rash,Low,General Medicine
-50,Female,181,111,143,98.1,Chest Pain,High,Cardiology
-86,Female,118,70,105,102.4,High Fever,Medium,General Medicine
-61,Male,167,118,150,99.0,Palpitations,High,Cardiology
-57,Female,129,83,90,98.7,Dizziness,Low,General Medicine
-62,Male,118,84,89,98.6,Joint Pain,Low,General Medicine
-85,Female,122,71,122,104.7,Shivering,Medium,General Medicine
-18,Female,121,74,106,104.0,Shivering,Medium,General Medicine
-61,Male,161,119,149,98.3,Chest Pain,High,Cardiology
-37,Female,124,75,112,98.3,Difficulty Breathing,Medium,Pulmonology
-61,Male,121,70,82,98.6,Joint Pain,Low,General Medicine
-38,Male,124,78,105,104.4,Shivering,Medium,General Medicine
-55,Female,115,70,109,98.9,Difficulty Breathing,Medium,Pulmonology
-72,Male,115,83,75,98.1,Cough,Low,General Medicine
-90,Male,183,79,90,98.0,Numbness,High,Neurology
-54,Male,126,71,90,98.4,Mild Headache,Low,General Medicine
-19,Male,114,82,70,98.9,Joint Pain,Low,General Medicine
-46,Male,176,102,147,98.5,Chest Pain,High,Cardiology
-34,Female,123,74,61,98.4,Joint Pain,Low,General Medicine
-80,Female,114,81,85,98.0,Joint Pain,Low,General Medicine
-77,Male,168,117,119,98.0,Chest Pain,High,Cardiology
-66,Female,120,75,127,103.5,High Fever,Medium,General Medicine
-67,Female,118,79,60,98.6,Skin Rash,Low,General Medicine
-36,Male,125,71,73,98.6,Joint Pain,Low,General Medicine
-77,Female,196,101,126,98.2,Chest Pain,High,Cardiology
-83,Female,194,102,152,98.7,Palpitations,High,Cardiology
-74,Female,123,84,104,101.9,High Fever,Medium,General Medicine
-88,Female,195,79,88,98.9,Severe Headache,High,Neurology
-50,Male,123,76,87,98.6,Skin Rash,Low,General Medicine
-61,Female,117,70,78,98.7,Dizziness,Low,General Medicine
-79,Female,169,118,145,98.1,Chest Pain,High,Cardiology
-69,Female,115,74,88,98.5,Dizziness,Low,General Medicine
-25,Male,184,108,129,98.1,Chest Pain,High,Cardiology
-64,Female,125,80,127,101.7,Shivering,Medium,General Medicine
-48,Female,128,81,99,98.2,Difficulty Breathing,Medium,Pulmonology
-50,Female,130,77,74,98.9,Joint Pain,Low,General Medicine
-56,Female,119,80,80,99.0,Skin Rash,Low,General Medicine
-63,Female,193,108,148,98.8,Palpitations,High,Cardiology
-20,Male,161,107,140,98.9,Shortness of Breath,High,Cardiology
-60,Male,126,84,78,98.4,Skin Rash,Low,General Medicine
-39,Male,115,70,101,104.0,Shivering,Medium,General Medicine
-52,Male,180,103,133,98.5,Chest Pain,High,Cardiology
-67,Male,126,70,65,98.9,Cough,Low,General Medicine
-25,Male,117,76,63,99.0,Skin Rash,Low,General Medicine
-84,Female,122,74,66,98.3,Joint Pain,Low,General Medicine
-54,Female,119,79,71,98.0,Mild Headache,Low,General Medicine
-68,Male,118,77,84,98.1,Joint Pain,Low,General Medicine
-32,Female,167,102,137,98.8,Shortness of Breath,High,Cardiology
-44,Male,113,76,102,101.9,Body Pain,Medium,General Medicine
-51,Female,125,84,106,98.4,Difficulty Breathing,Medium,Pulmonology
-20,Male,186,113,141,98.7,Chest Pain,High,Cardiology
-44,Female,112,85,72,98.6,Dizziness,Low,General Medicine
-42,Male,194,116,110,98.5,Shortness of Breath,High,Cardiology
-66,Female,121,70,101,98.1,Difficulty Breathing,Medium,Pulmonology
-31,Female,119,74,80,98.6,Cough,Low,General Medicine
-77,Male,114,84,89,98.5,Joint Pain,Low,General Medicine
-80,Female,122,83,72,98.9,Skin Rash,Low,General Medicine
-72,Female,130,82,87,98.2,Skin Rash,Low,General Medicine
-66,Male,220,79,82,98.0,Numbness,High,Neurology
-41,Male,127,76,60,98.4,Joint Pain,Low,General Medicine
-73,Male,127,81,81,98.2,Skin Rash,Low,General Medicine
-36,Male,129,79,61,98.4,Cough,Low,General Medicine
-59,Female,122,85,95,98.2,Difficulty Breathing,Medium,Pulmonology
-53,Male,127,71,120,104.7,Shivering,Medium,General Medicine
-51,Female,122,79,77,98.9,Skin Rash,Low,General Medicine
-62,Female,115,74,70,98.1,Skin Rash,Low,General Medicine
-74,Female,124,77,82,98.2,Skin Rash,Low,General Medicine
-33,Female,119,72,88,98.2,Skin Rash,Low,General Medicine
-39,Female,117,79,66,98.7,Dizziness,Low,General Medicine
-31,Male,120,79,67,98.3,Mild Headache,Low,General Medicine
-39,Male,129,77,130,102.0,High Fever,Medium,General Medicine
-69,Male,118,78,82,98.1,Mild Headache,Low,General Medicine
-74,Female,129,85,118,104.1,Shivering,Medium,General Medicine
-19,Male,118,84,71,98.0,Cough,Low,General Medicine
-70,Female,186,100,135,98.9,Palpitations,High,Cardiology
-41,Female,129,70,76,98.2,Joint Pain,Low,General Medicine
-65,Female,188,115,138,98.2,Palpitations,High,Cardiology
-82,Male,129,74,127,104.4,High Fever,Medium,General Medicine
-42,Male,177,108,122,98.9,Chest Pain,High,Cardiology
-84,Male,128,75,96,98.4,Difficulty Breathing,Medium,Pulmonology
-66,Male,114,84,105,98.6,Difficulty Breathing,Medium,Pulmonology
-56,Female,125,76,72,98.4,Cough,Low,General Medicine
-33,Female,117,77,98,99.0,Difficulty Breathing,Medium,Pulmonology
-18,Male,124,78,111,102.8,Body Pain,Medium,General Medicine
-73,Female,112,74,72,98.6,Joint Pain,Low,General Medicine
-34,Female,117,82,113,101.3,High Fever,Medium,General Medicine
-25,Male,124,78,61,98.3,Dizziness,Low,General Medicine
-21,Female,128,83,99,98.3,Difficulty Breathing,Medium,Pulmonology
-63,Female,123,71,80,98.1,Dizziness,Low,General Medicine
-81,Male,130,71,108,98.1,Difficulty Breathing,Medium,Pulmonology
-59,Male,113,84,118,104.5,High Fever,Medium,General Medicine
-26,Female,110,80,66,98.1,Cough,Low,General Medicine
-90,Female,114,73,130,103.7,Body Pain,Medium,General Medicine
-84,Male,118,78,106,103.8,High Fever,Medium,General Medicine
-46,Female,113,72,62,98.6,Dizziness,Low,General Medicine
-33,Male,121,82,71,98.6,Cough,Low,General Medicine
-28,Female,126,79,118,102.1,Shivering,Medium,General Medicine
-80,Female,121,85,84,98.1,Dizziness,Low,General Medicine
-66,Male,113,78,61,98.9,Joint Pain,Low,General Medicine
-21,Male,121,85,87,98.6,Mild Headache,Low,General Medicine
-27,Male,113,82,72,98.4,Cough,Low,General Medicine
-89,Female,124,76,79,98.5,Dizziness,Low,General Medicine
-73,Female,117,83,88,98.2,Joint Pain,Low,General Medicine
-82,Female,110,75,123,101.0,Shivering,Medium,General Medicine
-74,Female,122,71,63,98.7,Cough,Low,General Medicine
-52,Male,205,72,65,98.7,Severe Headache,High,Neurology
-31,Male,123,84,125,104.1,Body Pain,Medium,General Medicine
-39,Male,117,76,70,98.7,Cough,Low,General Medicine
-34,Female,179,114,126,98.1,Shortness of Breath,High,Cardiology
-66,Female,163,103,142,98.9,Palpitations,High,Cardiology
-32,Female,181,106,149,98.4,Chest Pain,High,Cardiology
-68,Female,111,84,77,98.4,Skin Rash,Low,General Medicine
-85,Male,121,81,65,98.7,Dizziness,Low,General Medicine
-20,Female,128,71,67,98.5,Joint Pain,Low,General Medicine
-55,Female,119,85,75,98.8,Skin Rash,Low,General Medicine
-77,Male,199,116,137,98.5,Palpitations,High,Cardiology
-65,Female,126,84,100,101.3,Body Pain,Medium,General Medicine
-22,Female,115,78,102,98.5,Difficulty Breathing,Medium,Pulmonology
-55,Male,126,74,67,98.9,Cough,Low,General Medicine
-37,Female,111,73,74,98.5,Mild Headache,Low,General Medicine
-21,Male,168,106,140,98.6,Chest Pain,High,Cardiology
-52,Male,125,82,72,98.3,Joint Pain,Low,General Medicine
-35,Male,119,80,71,98.6,Skin Rash,Low,General Medicine
-76,Male,125,76,66,98.6,Joint Pain,Low,General Medicine
-81,Female,113,82,85,98.7,Skin Rash,Low,General Medicine
-53,Male,129,70,78,98.3,Cough,Low,General Medicine
-75,Female,121,78,69,98.3,Dizziness,Low,General Medicine
-40,Female,118,73,67,98.4,Dizziness,Low,General Medicine
-89,Male,210,80,86,98.8,Numbness,High,Neurology
-51,Male,111,82,78,98.2,Skin Rash,Low,General Medicine
-39,Male,110,82,80,98.6,Cough,Low,General Medicine
-53,Female,182,100,140,98.7,Palpitations,High,Cardiology
-44,Male,120,79,113,101.7,High Fever,Medium,General Medicine
-50,Female,113,70,88,98.9,Mild Headache,Low,General Medicine
-33,Female,162,106,142,98.7,Chest Pain,High,Cardiology
-62,Female,194,83,73,98.3,Slurred Speech,High,Neurology
-42,Female,124,79,122,103.4,Body Pain,Medium,General Medicine
-55,Male,123,72,81,98.6,Dizziness,Low,General Medicine
-72,Female,127,76,106,103.1,Body Pain,Medium,General Medicine
-81,Male,202,84,61,98.8,Slurred Speech,High,Neurology
-27,Female,181,110,158,98.5,Shortness of Breath,High,Cardiology
-21,Female,119,84,78,98.3,Cough,Low,General Medicine
-62,Female,111,84,105,98.6,Difficulty Breathing,Medium,Pulmonology
-81,Female,181,72,72,98.6,Severe Headache,High,Neurology
-55,Female,126,83,61,98.9,Mild Headache,Low,General Medicine
-64,Male,126,80,85,98.6,Joint Pain,Low,General Medicine
-48,Male,113,75,72,98.5,Skin Rash,Low,General Medicine
-53,Female,128,72,85,98.9,Mild Headache,Low,General Medicine
-81,Male,173,78,64,98.1,Numbness,High,Neurology
-71,Female,113,77,112,99.0,Difficulty Breathing,Medium,Pulmonology
-40,Male,125,70,69,98.3,Mild Headache,Low,General Medicine
-85,Female,123,72,73,98.8,Dizziness,Low,General Medicine
-81,Male,187,103,154,98.9,Shortness of Breath,High,Cardiology
-72,Male,177,82,83,98.4,Severe Headache,High,Neurology
-44,Male,118,83,90,98.9,Mild Headache,Low,General Medicine
-38,Female,127,82,85,98.2,Joint Pain,Low,General Medicine
-54,Male,166,102,122,98.8,Palpitations,High,Cardiology
-47,Male,129,73,68,99.0,Joint Pain,Low,General Medicine
-78,Male,128,71,113,105.0,Body Pain,Medium,General Medicine
-74,Male,125,72,65,98.6,Joint Pain,Low,General Medicine
-31,Female,129,79,111,101.4,High Fever,Medium,General Medicine
-89,Female,123,81,90,98.9,Dizziness,Low,General Medicine
-38,Male,176,108,136,98.9,Palpitations,High,Cardiology
-89,Female,169,120,114,98.1,Palpitations,High,Cardiology
-49,Male,179,106,159,98.3,Shortness of Breath,High,Cardiology
-35,Male,117,71,120,103.4,Shivering,Medium,General Medicine
-63,Female,195,100,133,98.6,Chest Pain,High,Cardiology
-86,Male,124,85,61,98.9,Mild Headache,Low,General Medicine
-25,Male,111,80,101,104.1,Shivering,Medium,General Medicine
-74,Male,128,75,99,98.3,Difficulty Breathing,Medium,Pulmonology
-68,Female,184,113,135,98.3,Chest Pain,High,Cardiology
-66,Female,116,71,79,98.2,Cough,Low,General Medicine
-25,Male,122,73,90,98.9,Skin Rash,Low,General Medicine
-60,Female,113,85,66,98.8,Skin Rash,Low,General Medicine
-51,Female,199,81,79,99.0,Slurred Speech,High,Neurology
-20,Male,111,72,119,101.1,High Fever,Medium,General Medicine
-76,Male,112,83,77,98.3,Mild Headache,Low,General Medicine
-63,Female,118,72,87,98.6,Joint Pain,Low,General Medicine
-51,Female,125,82,78,98.4,Dizziness,Low,General Medicine
-23,Male,128,75,73,98.7,Skin Rash,Low,General Medicine
-40,Female,129,75,81,98.5,Joint Pain,Low,General Medicine
-21,Male,123,70,73,98.4,Mild Headache,Low,General Medicine
-29,Female,187,105,143,98.3,Chest Pain,High,Cardiology
-85,Male,163,119,156,98.3,Chest Pain,High,Cardiology
-62,Male,195,104,149,98.9,Shortness of Breath,High,Cardiology
-67,Male,196,85,60,98.3,Slurred Speech,High,Neurology
-51,Male,125,76,128,102.6,Shivering,Medium,General Medicine
-75,Male,123,70,73,98.6,Cough,Low,General Medicine
-77,Male,110,82,64,99.0,Skin Rash,Low,General Medicine
-26,Female,114,71,113,102.7,Shivering,Medium,General Medicine
-89,Male,122,77,69,98.3,Cough,Low,General Medicine
-82,Male,120,81,116,103.2,High Fever,Medium,General Medicine
-54,Male,124,85,115,102.7,Shivering,Medium,General Medicine
-84,Female,110,79,87,98.9,Cough,Low,General Medicine
-49,Female,117,84,85,98.8,Dizziness,Low,General Medicine
-76,Male,195,78,85,98.7,Severe Headache,High,Neurology
-88,Male,181,107,119,98.8,Palpitations,High,Cardiology
-19,Male,122,77,115,102.3,Body Pain,Medium,General Medicine
-29,Female,180,112,128,98.4,Palpitations,High,Cardiology
-63,Female,127,83,67,98.4,Joint Pain,Low,General Medicine
-26,Female,119,81,79,99.0,Joint Pain,Low,General Medicine
-46,Male,118,73,109,103.6,Body Pain,Medium,General Medicine
-53,Male,119,73,129,103.9,Shivering,Medium,General Medicine
-41,Male,116,75,86,98.1,Dizziness,Low,General Medicine
-26,Female,119,81,83,98.9,Skin Rash,Low,General Medicine
-81,Male,114,83,65,98.3,Dizziness,Low,General Medicine
-88,Female,114,84,79,98.6,Joint Pain,Low,General Medicine
-25,Female,123,76,89,98.2,Dizziness,Low,General Medicine
-52,Female,117,75,83,99.0,Skin Rash,Low,General Medicine
-41,Male,129,79,80,98.9,Dizziness,Low,General Medicine
-84,Male,120,71,68,98.6,Joint Pain,Low,General Medicine
-18,Male,117,72,67,98.8,Mild Headache,Low,General Medicine
-50,Male,130,82,64,98.4,Mild Headache,Low,General Medicine
-70,Female,193,101,122,99.0,Palpitations,High,Cardiology
-46,Male,126,73,81,98.7,Skin Rash,Low,General Medicine
-46,Female,129,78,97,98.9,Difficulty Breathing,Medium,Pulmonology
-49,Female,110,74,68,98.2,Skin Rash,Low,General Medicine
-56,Female,128,79,78,98.7,Dizziness,Low,General Medicine
-71,Male,118,75,69,98.9,Skin Rash,Low,General Medicine
-65,Female,125,83,90,98.0,Cough,Low,General Medicine
-21,Male,122,74,123,103.7,High Fever,Medium,General Medicine
-56,Male,126,73,85,98.4,Mild Headache,Low,General Medicine
-90,Male,121,71,65,98.1,Cough,Low,General Medicine
-83,Female,124,79,63,98.3,Cough,Low,General Medicine
-72,Female,125,71,80,98.8,Joint Pain,Low,General Medicine
-34,Male,116,78,118,103.2,Body Pain,Medium,General Medicine
-20,Male,121,74,73,98.7,Dizziness,Low,General Medicine
-71,Female,189,85,65,98.3,Severe Headache,High,Neurology
-59,Male,218,77,81,98.8,Severe Headache,High,Neurology
-48,Male,128,82,82,99.0,Skin Rash,Low,General Medicine
-32,Female,192,113,152,98.6,Shortness of Breath,High,Cardiology
-81,Male,124,77,120,104.8,Shivering,Medium,General Medicine
-73,Male,117,74,76,98.5,Dizziness,Low,General Medicine
-86,Female,123,76,71,98.5,Skin Rash,Low,General Medicine
-40,Male,117,81,76,98.2,Skin Rash,Low,General Medicine
-70,Male,193,106,124,98.3,Chest Pain,High,Cardiology
-21,Male,116,77,127,103.0,Body Pain,Medium,General Medicine
-90,Female,117,85,90,98.7,Cough,Low,General Medicine
-52,Female,127,80,61,99.0,Cough,Low,General Medicine
-58,Male,166,119,158,98.8,Shortness of Breath,High,Cardiology
-60,Female,119,74,60,98.8,Skin Rash,Low,General Medicine
-50,Female,209,80,81,98.3,Numbness,High,Neurology
-56,Female,124,77,88,98.6,Joint Pain,Low,General Medicine
-59,Female,125,73,83,98.6,Dizziness,Low,General Medicine
-72,Male,123,85,72,98.4,Skin Rash,Low,General Medicine
-67,Female,183,115,134,98.4,Palpitations,High,Cardiology
-34,Male,127,85,98,98.9,Difficulty Breathing,Medium,Pulmonology
-60,Male,116,83,72,98.2,Cough,Low,General Medicine
-47,Male,112,73,85,98.6,Dizziness,Low,General Medicine
-40,Male,192,109,124,98.9,Shortness of Breath,High,Cardiology
-60,Male,184,83,81,98.2,Slurred Speech,High,Neurology
-26,Female,118,71,114,98.7,Difficulty Breathing,Medium,Pulmonology
-61,Male,129,83,89,98.8,Joint Pain,Low,General Medicine
-68,Female,123,73,88,98.6,Skin Rash,Low,General Medicine
-28,Male,117,71,70,98.9,Joint Pain,Low,General Medicine
-68,Female,112,75,106,101.2,Shivering,Medium,General Medicine
-77,Male,125,79,115,98.6,Difficulty Breathing,Medium,Pulmonology
-85,Female,125,77,110,98.5,Difficulty Breathing,Medium,Pulmonology
-69,Male,127,85,103,104.3,High Fever,Medium,General Medicine
-64,Male,114,75,117,104.9,High Fever,Medium,General Medicine
-52,Female,187,83,62,98.3,Slurred Speech,High,Neurology
-56,Female,118,71,101,104.2,Shivering,Medium,General Medicine
-33,Female,169,112,128,98.5,Shortness of Breath,High,Cardiology
-89,Male,114,79,72,98.7,Dizziness,Low,General Medicine
-65,Female,177,119,129,98.8,Palpitations,High,Cardiology
-90,Male,198,73,89,98.5,Severe Headache,High,Neurology
-73,Female,122,76,87,98.3,Dizziness,Low,General Medicine
-24,Male,120,70,65,98.6,Mild Headache,Low,General Medicine
-85,Male,192,75,82,98.3,Slurred Speech,High,Neurology
-59,Male,130,72,112,102.7,High Fever,Medium,General Medicine
-85,Female,115,77,82,98.7,Cough,Low,General Medicine
-73,Male,175,110,144,98.1,Chest Pain,High,Cardiology
-87,Male,189,100,115,98.7,Palpitations,High,Cardiology
-24,Male,123,77,95,98.3,Difficulty Breathing,Medium,Pulmonology
-46,Female,122,75,65,98.2,Cough,Low,General Medicine
-85,Male,170,113,126,98.8,Shortness of Breath,High,Cardiology
-47,Male,118,82,67,98.2,Joint Pain,Low,General Medicine
-32,Male,119,80,68,98.0,Joint Pain,Low,General Medicine
-67,Female,112,81,121,103.9,Body Pain,Medium,General Medicine
-30,Male,177,106,136,99.0,Shortness of Breath,High,Cardiology
-23,Female,122,73,72,98.4,Joint Pain,Low,General Medicine
-62,Male,115,77,76,98.4,Mild Headache,Low,General Medicine
-58,Male,219,70,71,98.8,Numbness,High,Neurology
-61,Male,124,74,119,103.0,High Fever,Medium,General Medicine
-83,Female,111,72,114,98.2,Difficulty Breathing,Medium,Pulmonology
-30,Female,110,81,65,98.4,Dizziness,Low,General Medicine
-66,Female,113,70,77,98.9,Cough,Low,General Medicine
-87,Female,124,75,65,98.2,Cough,Low,General Medicine
-19,Female,121,84,115,104.8,High Fever,Medium,General Medicine
-58,Female,128,72,72,98.1,Dizziness,Low,General Medicine
-28,Male,128,77,102,98.0,Difficulty Breathing,Medium,Pulmonology
-46,Female,162,108,115,98.9,Palpitations,High,Cardiology
-75,Male,174,72,71,98.1,Numbness,High,Neurology
-52,Female,193,100,145,98.6,Palpitations,High,Cardiology
-77,Female,130,78,70,98.7,Cough,Low,General Medicine
-76,Female,202,72,73,98.0,Severe Headache,High,Neurology
-48,Male,113,75,61,98.6,Dizziness,Low,General Medicine
-86,Male,121,75,113,98.8,Difficulty Breathing,Medium,Pulmonology
-78,Male,117,84,85,98.8,Dizziness,Low,General Medicine
-76,Female,123,80,102,103.9,Body Pain,Medium,General Medicine
-79,Female,212,74,61,98.5,Numbness,High,Neurology
-22,Male,126,80,90,98.1,Skin Rash,Low,General Medicine
-81,Female,126,77,112,104.8,Body Pain,Medium,General Medicine
-52,Male,129,80,82,98.1,Mild Headache,Low,General Medicine
-45,Female,125,75,82,98.8,Joint Pain,Low,General Medicine
-51,Female,111,73,114,98.0,Difficulty Breathing,Medium,Pulmonology
-81,Male,198,114,139,98.9,Shortness of Breath,High,Cardiology
-69,Male,186,84,70,98.6,Numbness,High,Neurology
-56,Female,122,82,99,98.5,Difficulty Breathing,Medium,Pulmonology
-82,Male,111,70,85,98.0,Skin Rash,Low,General Medicine
-82,Male,117,78,69,98.9,Mild Headache,Low,General Medicine
-68,Female,128,71,74,98.2,Joint Pain,Low,General Medicine
-70,Female,208,77,62,98.7,Numbness,High,Neurology
-23,Female,123,71,111,101.3,High Fever,Medium,General Medicine
-53,Female,185,116,150,98.1,Chest Pain,High,Cardiology
-36,Female,114,75,82,98.5,Dizziness,Low,General Medicine
-37,Male,127,82,123,103.8,Shivering,Medium,General Medicine
-37,Female,123,85,68,98.3,Mild Headache,Low,General Medicine
-79,Female,115,82,99,98.4,Difficulty Breathing,Medium,Pulmonology
-68,Female,172,85,63,98.6,Slurred Speech,High,Neurology
-19,Male,125,71,62,98.5,Dizziness,Low,General Medicine
-53,Male,116,74,102,104.1,Body Pain,Medium,General Medicine
-88,Female,189,84,82,98.8,Severe Headache,High,Neurology
-25,Male,116,70,116,101.8,Body Pain,Medium,General Medicine
-58,Female,216,72,77,98.0,Slurred Speech,High,Neurology
-55,Male,166,120,118,98.9,Chest Pain,High,Cardiology
-32,Male,121,75,61,98.2,Cough,Low,General Medicine
-81,Female,123,74,89,98.8,Mild Headache,Low,General Medicine
-21,Female,113,75,65,98.7,Cough,Low,General Medicine
-55,Female,175,83,82,99.0,Slurred Speech,High,Neurology
-86,Male,116,77,74,98.9,Dizziness,Low,General Medicine
-78,Male,126,73,63,98.7,Cough,Low,General Medicine
-26,Female,113,73,101,99.0,Difficulty Breathing,Medium,Pulmonology
-19,Female,127,83,101,99.0,Difficulty Breathing,Medium,Pulmonology
-32,Male,119,84,72,98.2,Cough,Low,General Medicine
-69,Male,126,84,118,102.3,Body Pain,Medium,General Medicine
-61,Female,114,78,70,98.6,Joint Pain,Low,General Medicine
-55,Male,110,79,64,98.9,Joint Pain,Low,General Medicine
-77,Female,128,75,74,98.6,Joint Pain,Low,General Medicine
-63,Female,127,74,70,98.2,Joint Pain,Low,General Medicine
-37,Female,123,85,68,98.6,Dizziness,Low,General Medicine
-24,Female,122,72,88,98.7,Dizziness,Low,General Medicine
-56,Female,110,83,64,98.5,Joint Pain,Low,General Medicine
-69,Male,164,117,156,98.3,Shortness of Breath,High,Cardiology
-72,Male,190,83,74,98.1,Numbness,High,Neurology
-52,Female,174,112,135,98.5,Palpitations,High,Cardiology
-87,Male,116,75,99,98.2,Difficulty Breathing,Medium,Pulmonology
-87,Female,206,82,70,99.0,Severe Headache,High,Neurology
-73,Male,199,71,90,98.7,Numbness,High,Neurology
-84,Female,114,85,106,101.5,Body Pain,Medium,General Medicine
-28,Male,123,80,66,98.5,Cough,Low,General Medicine
-76,Male,112,70,86,98.5,Joint Pain,Low,General Medicine
-58,Female,172,112,132,98.9,Chest Pain,High,Cardiology
-87,Male,114,79,63,98.8,Joint Pain,Low,General Medicine
-31,Female,114,73,76,98.1,Cough,Low,General Medicine
-65,Female,186,77,62,98.7,Severe Headache,High,Neurology
-63,Male,197,82,67,98.7,Numbness,High,Neurology
-74,Male,128,76,129,103.4,Shivering,Medium,General Medicine
-42,Male,123,82,61,98.1,Skin Rash,Low,General Medicine
-84,Male,116,74,95,98.8,Difficulty Breathing,Medium,Pulmonology
-65,Female,206,78,61,98.9,Numbness,High,Neurology
-22,Female,123,78,97,98.1,Difficulty Breathing,Medium,Pulmonology
-38,Male,127,73,111,98.8,Difficulty Breathing,Medium,Pulmonology
-46,Male,111,78,76,98.9,Joint Pain,Low,General Medicine
-41,Female,111,79,68,98.6,Mild Headache,Low,General Medicine
-33,Male,112,79,125,104.6,Shivering,Medium,General Medicine
-88,Female,195,83,80,98.6,Numbness,High,Neurology
-64,Male,123,81,102,98.5,Difficulty Breathing,Medium,Pulmonology
-67,Male,119,79,97,98.5,Difficulty Breathing,Medium,Pulmonology
-51,Male,114,80,76,98.5,Dizziness,Low,General Medicine
-19,Male,121,83,73,98.5,Joint Pain,Low,General Medicine
-86,Male,129,85,87,98.2,Cough,Low,General Medicine
-54,Female,115,82,100,98.2,Difficulty Breathing,Medium,Pulmonology
-30,Female,111,73,82,98.6,Cough,Low,General Medicine
-43,Female,130,72,90,98.6,Mild Headache,Low,General Medicine
-60,Male,173,100,150,98.5,Chest Pain,High,Cardiology
-81,Male,128,71,121,101.8,Body Pain,Medium,General Medicine
-51,Male,120,76,73,98.7,Mild Headache,Low,General Medicine
-63,Female,179,84,80,98.8,Slurred Speech,High,Neurology
-72,Male,115,80,72,98.7,Skin Rash,Low,General Medicine
-34,Female,169,101,152,98.4,Chest Pain,High,Cardiology
-28,Male,126,79,102,103.1,High Fever,Medium,General Medicine
-39,Female,122,75,88,98.6,Cough,Low,General Medicine
-40,Male,125,78,108,103.4,Shivering,Medium,General Medicine
-62,Male,119,78,107,103.7,Shivering,Medium,General Medicine
-71,Female,129,80,99,98.8,Difficulty Breathing,Medium,Pulmonology
-90,Female,114,78,107,98.5,Difficulty Breathing,Medium,Pulmonology
-55,Female,130,75,109,98.4,Difficulty Breathing,Medium,Pulmonology
-43,Female,127,84,83,98.2,Dizziness,Low,General Medicine
-63,Female,207,82,72,98.7,Slurred Speech,High,Neurology
-74,Female,115,74,90,98.2,Cough,Low,General Medicine
-38,Male,116,83,106,98.9,Difficulty Breathing,Medium,Pulmonology
-88,Male,114,71,102,101.6,Shivering,Medium,General Medicine
-83,Female,196,104,134,98.8,Chest Pain,High,Cardiology
-71,Female,121,72,71,98.3,Skin Rash,Low,General Medicine
-64,Male,122,77,72,98.2,Joint Pain,Low,General Medicine
-89,Male,112,71,68,98.8,Skin Rash,Low,General Medicine
-28,Female,129,82,103,102.3,High Fever,Medium,General Medicine
-72,Male,128,73,63,98.9,Dizziness,Low,General Medicine
-85,Male,124,75,81,98.5,Cough,Low,General Medicine
-41,Male,123,73,109,98.9,Difficulty Breathing,Medium,Pulmonology
-84,Female,177,119,132,98.1,Shortness of Breath,High,Cardiology
-78,Female,126,76,89,99.0,Cough,Low,General Medicine
-76,Male,120,71,85,98.4,Skin Rash,Low,General Medicine
-52,Female,126,77,61,98.4,Cough,Low,General Medicine
-25,Female,119,71,82,98.6,Cough,Low,General Medicine
-49,Male,171,105,129,98.1,Palpitations,High,Cardiology
-70,Female,111,70,66,98.2,Dizziness,Low,General Medicine
-55,Female,130,72,74,98.6,Skin Rash,Low,General Medicine
-60,Male,116,76,68,98.6,Cough,Low,General Medicine
-26,Male,114,78,70,98.4,Skin Rash,Low,General Medicine
-71,Female,110,81,108,102.3,Shivering,Medium,General Medicine
-59,Female,178,110,114,98.6,Palpitations,High,Cardiology
-42,Male,114,70,84,99.0,Joint Pain,Low,General Medicine
-50,Female,121,75,65,98.1,Cough,Low,General Medicine
-68,Male,114,84,108,101.3,Body Pain,Medium,General Medicine
-31,Male,164,101,149,98.1,Shortness of Breath,High,Cardiology
-76,Male,112,74,60,98.0,Joint Pain,Low,General Medicine
-53,Female,180,71,67,98.4,Slurred Speech,High,Neurology
-41,Male,112,71,82,98.4,Skin Rash,Low,General Medicine
-62,Female,119,70,88,98.2,Joint Pain,Low,General Medicine
-65,Male,127,80,83,98.5,Dizziness,Low,General Medicine
-22,Male,183,102,131,98.1,Chest Pain,High,Cardiology
-77,Female,194,70,86,98.8,Severe Headache,High,Neurology
-58,Male,129,82,102,98.6,Difficulty Breathing,Medium,Pulmonology
-48,Male,198,101,152,98.5,Palpitations,High,Cardiology
-51,Male,116,74,109,102.6,Shivering,Medium,General Medicine
-50,Female,128,78,106,98.3,Difficulty Breathing,Medium,Pulmonology
-64,Female,125,75,88,98.6,Dizziness,Low,General Medicine
-20,Female,119,81,85,98.7,Joint Pain,Low,General Medicine
-61,Female,129,75,109,98.1,Difficulty Breathing,Medium,Pulmonology
-24,Male,122,74,117,101.3,Shivering,Medium,General Medicine
-77,Male,126,84,114,98.1,Difficulty Breathing,Medium,Pulmonology
-88,Female,172,81,89,98.9,Slurred Speech,High,Neurology
-80,Female,130,85,118,101.5,Body Pain,Medium,General Medicine
-53,Male,130,82,61,99.0,Dizziness,Low,General Medicine
-42,Female,116,73,77,98.2,Joint Pain,Low,General Medicine
-57,Male,177,75,81,98.2,Slurred Speech,High,Neurology
-70,Male,110,84,61,98.7,Dizziness,Low,General Medicine
-18,Male,120,70,107,104.9,Body Pain,Medium,General Medicine
-25,Female,129,74,66,98.9,Mild Headache,Low,General Medicine
-72,Male,112,84,77,98.1,Skin Rash,Low,General Medicine
-65,Female,110,81,82,98.6,Skin Rash,Low,General Medicine
-75,Male,129,80,119,104.5,Body Pain,Medium,General Medicine
-53,Female,214,70,84,98.8,Slurred Speech,High,Neurology
-86,Female,162,112,140,98.7,Palpitations,High,Cardiology
-40,Female,123,82,130,103.8,Body Pain,Medium,General Medicine
-65,Male,186,114,113,98.6,Palpitations,High,Cardiology
-23,Female,130,82,111,98.6,Difficulty Breathing,Medium,Pulmonology
-88,Male,115,81,63,98.3,Joint Pain,Low,General Medicine
-71,Female,118,77,61,98.9,Skin Rash,Low,General Medicine
-64,Male,115,72,117,103.6,Body Pain,Medium,General Medicine
-84,Female,162,109,136,98.3,Chest Pain,High,Cardiology
-52,Male,112,77,82,98.5,Mild Headache,Low,General Medicine
-73,Male,114,70,74,98.6,Mild Headache,Low,General Medicine
-42,Male,128,72,109,103.9,High Fever,Medium,General Medicine
-76,Female,116,83,70,98.6,Dizziness,Low,General Medicine
-82,Female,127,79,115,98.0,Difficulty Breathing,Medium,Pulmonology
-41,Female,114,75,89,98.1,Cough,Low,General Medicine
-32,Female,128,77,104,98.4,Difficulty Breathing,Medium,Pulmonology
-60,Male,125,70,87,98.1,Joint Pain,Low,General Medicine
-60,Female,110,72,83,98.1,Skin Rash,Low,General Medicine
-77,Female,165,107,119,98.4,Palpitations,High,Cardiology
-44,Female,120,78,106,104.8,High Fever,Medium,General Medicine
-38,Female,128,75,109,103.4,High Fever,Medium,General Medicine
-83,Female,117,74,77,98.5,Dizziness,Low,General Medicine
-48,Female,119,85,65,98.4,Joint Pain,Low,General Medicine
-55,Male,113,79,84,98.4,Mild Headache,Low,General Medicine
-79,Female,124,70,64,98.8,Skin Rash,Low,General Medicine
-90,Female,128,71,83,98.2,Dizziness,Low,General Medicine
-60,Male,191,76,87,98.9,Slurred Speech,High,Neurology
-42,Female,113,73,79,98.7,Cough,Low,General Medicine
-67,Female,208,75,82,98.8,Numbness,High,Neurology
-22,Male,129,71,79,98.3,Skin Rash,Low,General Medicine
-18,Male,112,83,78,98.7,Dizziness,Low,General Medicine
-37,Male,126,70,78,98.1,Cough,Low,General Medicine
-56,Female,202,77,76,98.7,Numbness,High,Neurology
-23,Male,114,73,76,98.2,Cough,Low,General Medicine
-83,Male,182,77,77,98.2,Severe Headache,High,Neurology
-38,Female,116,75,81,98.3,Cough,Low,General Medicine
-86,Female,126,71,82,98.6,Cough,Low,General Medicine
-62,Female,217,85,71,98.7,Slurred Speech,High,Neurology
-19,Male,120,72,62,98.9,Cough,Low,General Medicine
-52,Male,110,72,74,98.5,Cough,Low,General Medicine
-20,Male,118,76,76,98.9,Skin Rash,Low,General Medicine
-39,Male,172,116,151,98.6,Shortness of Breath,High,Cardiology
-73,Female,163,117,156,98.9,Shortness of Breath,High,Cardiology
-54,Male,178,73,80,98.4,Numbness,High,Neurology
-61,Male,124,72,62,98.3,Dizziness,Low,General Medicine
-54,Female,115,76,110,98.7,Difficulty Breathing,Medium,Pulmonology
-21,Female,129,75,83,98.8,Cough,Low,General Medicine
-26,Female,118,76,62,98.6,Mild Headache,Low,General Medicine
-33,Female,127,76,109,103.7,Body Pain,Medium,General Medicine
-28,Male,129,83,104,103.4,Shivering,Medium,General Medicine
-53,Female,116,77,127,102.7,High Fever,Medium,General Medicine
-89,Female,210,81,86,98.8,Slurred Speech,High,Neurology
-68,Female,194,85,69,98.5,Severe Headache,High,Neurology
-25,Female,128,83,107,98.4,Difficulty Breathing,Medium,Pulmonology
-74,Male,123,80,72,98.0,Mild Headache,Low,General Medicine
-87,Male,130,83,107,98.3,Difficulty Breathing,Medium,Pulmonology
-82,Male,121,81,64,98.3,Joint Pain,Low,General Medicine
-84,Female,115,71,85,98.8,Joint Pain,Low,General Medicine
-83,Male,198,104,124,98.3,Chest Pain,High,Cardiology
-78,Female,116,85,89,98.3,Mild Headache,Low,General Medicine
-62,Male,116,70,82,98.1,Mild Headache,Low,General Medicine
-68,Female,124,80,87,98.2,Dizziness,Low,General Medicine
-51,Female,127,70,79,98.1,Skin Rash,Low,General Medicine
-84,Female,180,78,77,99.0,Numbness,High,Neurology
-26,Male,113,84,109,98.2,Difficulty Breathing,Medium,Pulmonology
-71,Female,113,79,83,98.7,Dizziness,Low,General Medicine
-23,Male,119,71,68,98.5,Dizziness,Low,General Medicine
-69,Male,118,74,83,98.7,Mild Headache,Low,General Medicine
-37,Female,111,76,100,101.7,High Fever,Medium,General Medicine
-53,Male,206,82,85,98.1,Severe Headache,High,Neurology
-61,Male,128,83,125,102.0,Body Pain,Medium,General Medicine
-24,Male,111,75,71,98.1,Dizziness,Low,General Medicine
-50,Female,125,74,86,98.3,Skin Rash,Low,General Medicine
-64,Male,204,79,75,98.5,Slurred Speech,High,Neurology
-18,Male,196,120,153,98.2,Palpitations,High,Cardiology
-77,Female,120,71,89,98.0,Dizziness,Low,General Medicine
-61,Male,168,109,143,98.4,Palpitations,High,Cardiology
-74,Female,116,79,126,103.9,High Fever,Medium,General Medicine
-86,Male,116,72,110,98.6,Difficulty Breathing,Medium,Pulmonology
-50,Male,167,109,137,98.5,Chest Pain,High,Cardiology
-35,Female,118,72,101,98.8,Difficulty Breathing,Medium,Pulmonology
-50,Female,129,81,114,102.2,Shivering,Medium,General Medicine
-68,Female,128,75,90,98.5,Mild Headache,Low,General Medicine
-51,Female,119,76,85,98.6,Joint Pain,Low,General Medicine
-85,Female,128,73,110,98.2,Difficulty Breathing,Medium,Pulmonology
-18,Male,116,75,65,98.4,Cough,Low,General Medicine
-73,Female,117,75,90,98.3,Skin Rash,Low,General Medicine
-58,Female,185,113,149,98.9,Palpitations,High,Cardiology
-89,Male,114,82,65,98.5,Joint Pain,Low,General Medicine
-63,Male,194,107,144,98.7,Shortness of Breath,High,Cardiology
-38,Male,110,77,89,98.0,Dizziness,Low,General Medicine
-68,Female,125,78,83,98.0,Cough,Low,General Medicine
-25,Male,120,79,87,98.9,Dizziness,Low,General Medicine
-39,Female,112,70,85,98.8,Mild Headache,Low,General Medicine
-88,Male,128,71,121,104.7,High Fever,Medium,General Medicine
-24,Female,127,81,70,98.7,Cough,Low,General Medicine
-46,Female,167,115,159,98.6,Palpitations,High,Cardiology
-38,Female,123,79,78,98.9,Dizziness,Low,General Medicine
-54,Male,113,81,86,98.7,Dizziness,Low,General Medicine
-75,Female,211,77,83,98.6,Slurred Speech,High,Neurology
-84,Male,163,117,158,98.5,Palpitations,High,Cardiology
-46,Female,113,76,83,98.2,Cough,Low,General Medicine
-75,Female,197,113,146,98.7,Shortness of Breath,High,Cardiology
-36,Male,114,71,66,98.8,Skin Rash,Low,General Medicine
-33,Female,112,72,83,98.8,Mild Headache,Low,General Medicine
-75,Male,120,83,82,98.8,Mild Headache,Low,General Medicine
-51,Female,110,83,62,98.3,Mild Headache,Low,General Medicine
-42,Female,130,73,113,98.0,Difficulty Breathing,Medium,Pulmonology
-61,Male,127,71,87,98.8,Dizziness,Low,General Medicine
-81,Female,124,72,61,98.6,Cough,Low,General Medicine
-41,Female,123,78,68,98.5,Dizziness,Low,General Medicine
-23,Female,118,80,85,98.7,Skin Rash,Low,General Medicine
-73,Female,175,109,117,98.9,Shortness of Breath,High,Cardiology
-21,Male,128,82,62,98.7,Joint Pain,Low,General Medicine
-78,Female,127,77,84,98.3,Skin Rash,Low,General Medicine
-65,Female,121,72,109,98.6,Difficulty Breathing,Medium,Pulmonology
-54,Male,112,84,62,98.5,Skin Rash,Low,General Medicine
-42,Female,130,71,70,98.5,Skin Rash,Low,General Medicine
-28,Male,126,77,103,98.8,Difficulty Breathing,Medium,Pulmonology
-90,Male,117,70,70,98.6,Joint Pain,Low,General Medicine
-82,Female,118,74,125,101.9,High Fever,Medium,General Medicine
-73,Male,128,74,90,98.7,Joint Pain,Low,General Medicine
-27,Female,112,84,100,98.1,Difficulty Breathing,Medium,Pulmonology
-81,Female,110,70,124,103.7,Shivering,Medium,General Medicine
-73,Female,116,81,88,98.8,Dizziness,Low,General Medicine
-72,Male,198,80,89,98.5,Slurred Speech,High,Neurology
-68,Male,115,84,105,103.3,Body Pain,Medium,General Medicine
-72,Male,125,76,100,103.6,Shivering,Medium,General Medicine
-78,Female,128,80,69,98.8,Dizziness,Low,General Medicine
-79,Male,128,73,62,98.6,Mild Headache,Low,General Medicine
-80,Male,119,70,89,98.8,Cough,Low,General Medicine
-49,Female,118,78,125,103.0,Body Pain,Medium,General Medicine
-74,Female,112,76,62,98.4,Skin Rash,Low,General Medicine
-62,Female,193,79,86,98.0,Numbness,High,Neurology
-18,Male,127,83,66,98.9,Mild Headache,Low,General Medicine
-29,Male,113,83,109,98.5,Difficulty Breathing,Medium,Pulmonology
-31,Female,115,84,63,98.2,Mild Headache,Low,General Medicine
-86,Male,192,84,65,98.4,Numbness,High,Neurology
-46,Female,112,77,79,99.0,Mild Headache,Low,General Medicine
-64,Female,188,110,118,98.3,Shortness of Breath,High,Cardiology
-62,Female,127,78,84,98.5,Dizziness,Low,General Medicine
-84,Male,125,83,106,98.9,Difficulty Breathing,Medium,Pulmonology
-68,Male,114,80,81,98.1,Dizziness,Low,General Medicine
-82,Female,197,81,75,98.3,Slurred Speech,High,Neurology
-64,Male,118,82,65,98.9,Skin Rash,Low,General Medicine
-33,Male,115,77,123,101.6,Shivering,Medium,General Medicine
-63,Female,192,83,88,98.9,Numbness,High,Neurology
-44,Male,110,73,79,98.2,Dizziness,Low,General Medicine
-37,Male,118,76,81,99.0,Joint Pain,Low,General Medicine
-31,Female,113,83,71,98.5,Dizziness,Low,General Medicine
-25,Male,194,107,154,98.3,Palpitations,High,Cardiology
-87,Male,130,78,89,98.9,Mild Headache,Low,General Medicine
-45,Female,122,72,79,98.5,Mild Headache,Low,General Medicine
-80,Female,130,81,66,98.8,Skin Rash,Low,General Medicine
-50,Male,112,75,114,103.1,Body Pain,Medium,General Medicine
-37,Female,120,78,89,98.8,Skin Rash,Low,General Medicine
-39,Female,124,85,84,98.4,Joint Pain,Low,General Medicine
-83,Male,122,71,65,98.3,Dizziness,Low,General Medicine
-26,Male,117,71,75,99.0,Joint Pain,Low,General Medicine
-36,Male,188,104,116,99.0,Chest Pain,High,Cardiology
-63,Male,122,81,112,99.0,Difficulty Breathing,Medium,Pulmonology
-38,Female,127,85,124,101.3,Body Pain,Medium,General Medicine
-44,Male,130,81,103,98.9,Difficulty Breathing,Medium,Pulmonology
-83,Female,115,74,112,101.2,Shivering,Medium,General Medicine
-76,Female,173,118,124,98.9,Chest Pain,High,Cardiology
-35,Male,127,73,65,98.1,Joint Pain,Low,General Medicine
-20,Male,115,70,64,98.8,Cough,Low,General Medicine
-70,Male,128,74,80,98.4,Dizziness,Low,General Medicine
-50,Male,177,75,79,98.2,Slurred Speech,High,Neurology
-63,Female,121,75,69,98.9,Joint Pain,Low,General Medicine
-89,Male,191,106,154,98.9,Chest Pain,High,Cardiology
-69,Male,120,75,66,98.9,Mild Headache,Low,General Medicine
-42,Female,127,80,85,98.1,Joint Pain,Low,General Medicine
-64,Female,126,78,66,98.9,Skin Rash,Low,General Medicine
-48,Male,126,81,100,101.9,Shivering,Medium,General Medicine
-89,Male,124,83,108,104.9,High Fever,Medium,General Medicine
-54,Female,178,116,129,98.0,Shortness of Breath,High,Cardiology
-53,Female,110,83,65,98.3,Mild Headache,Low,General Medicine
-37,Male,117,73,124,103.4,Shivering,Medium,General Medicine
-35,Male,121,82,76,98.2,Joint Pain,Low,General Medicine
-63,Female,167,109,146,98.3,Palpitations,High,Cardiology
-78,Female,212,76,69,98.2,Numbness,High,Neurology
-85,Female,115,84,102,98.4,Difficulty Breathing,Medium,Pulmonology
-69,Female,120,78,82,98.0,Cough,Low,General Medicine
-70,Female,114,82,103,104.1,High Fever,Medium,General Medicine
-24,Female,119,80,76,98.4,Cough,Low,General Medicine
-85,Male,130,78,107,104.8,Body Pain,Medium,General Medicine
-44,Male,119,81,83,98.4,Mild Headache,Low,General Medicine
-80,Male,118,84,70,98.1,Cough,Low,General Medicine
-83,Male,185,113,136,98.1,Chest Pain,High,Cardiology
-28,Male,130,73,61,98.7,Skin Rash,Low,General Medicine
-89,Male,124,85,118,103.6,Body Pain,Medium,General Medicine
-35,Male,164,109,110,98.0,Palpitations,High,Cardiology
-67,Female,201,75,68,98.0,Severe Headache,High,Neurology
-56,Female,113,70,109,98.2,Difficulty Breathing,Medium,Pulmonology
-40,Male,123,77,89,98.9,Joint Pain,Low,General Medicine
-66,Female,170,119,116,98.6,Palpitations,High,Cardiology
-52,Male,118,78,78,98.3,Cough,Low,General Medicine
-86,Female,190,84,64,98.4,Numbness,High,Neurology
-89,Female,126,78,67,98.5,Joint Pain,Low,General Medicine
-72,Male,123,76,68,98.7,Dizziness,Low,General Medicine
-78,Male,129,78,81,98.0,Skin Rash,Low,General Medicine
-79,Female,111,79,70,98.9,Cough,Low,General Medicine
-86,Male,123,74,126,102.7,High Fever,Medium,General Medicine
-47,Male,125,75,76,98.1,Skin Rash,Low,General Medicine
-85,Female,125,81,79,98.5,Skin Rash,Low,General Medicine
-53,Male,111,78,115,103.0,Body Pain,Medium,General Medicine
-25,Male,127,70,90,98.5,Dizziness,Low,General Medicine
-70,Male,111,75,124,104.9,Body Pain,Medium,General Medicine
-81,Female,162,101,116,98.7,Chest Pain,High,Cardiology
-25,Female,112,77,66,98.4,Mild Headache,Low,General Medicine
-20,Male,110,74,101,98.3,Difficulty Breathing,Medium,Pulmonology
-24,Male,169,110,133,98.5,Shortness of Breath,High,Cardiology
-80,Female,118,80,71,98.3,Skin Rash,Low,General Medicine
-88,Male,127,84,113,103.1,Body Pain,Medium,General Medicine
-75,Male,201,73,63,98.9,Slurred Speech,High,Neurology
-61,Female,130,70,69,98.8,Skin Rash,Low,General Medicine
-39,Female,189,105,110,98.6,Palpitations,High,Cardiology
-27,Male,181,112,143,98.8,Palpitations,High,Cardiology
-78,Female,178,113,159,98.4,Palpitations,High,Cardiology
-67,Female,126,83,70,98.4,Skin Rash,Low,General Medicine
-87,Male,118,78,85,98.6,Cough,Low,General Medicine
-74,Male,115,70,62,98.9,Dizziness,Low,General Medicine
-62,Female,124,82,88,98.7,Mild Headache,Low,General Medicine
-70,Female,127,75,86,98.5,Cough,Low,General Medicine
-59,Female,119,76,120,104.6,Body Pain,Medium,General Medicine
-71,Male,169,106,132,98.5,Shortness of Breath,High,Cardiology
-70,Male,110,76,105,103.5,Body Pain,Medium,General Medicine
-55,Male,195,81,63,98.9,Severe Headache,High,Neurology
-30,Female,127,79,111,101.3,Shivering,Medium,General Medicine
-42,Male,118,73,69,98.7,Joint Pain,Low,General Medicine
-32,Female,122,77,68,98.3,Dizziness,Low,General Medicine
-84,Male,122,82,82,98.3,Joint Pain,Low,General Medicine
-48,Male,110,73,66,98.8,Mild Headache,Low,General Medicine
-32,Female,172,100,146,98.4,Palpitations,High,Cardiology
-64,Female,119,70,83,98.4,Mild Headache,Low,General Medicine
-77,Male,191,81,76,98.3,Severe Headache,High,Neurology
-21,Female,165,105,135,98.3,Shortness of Breath,High,Cardiology
-63,Female,207,80,81,98.5,Numbness,High,Neurology
-30,Male,118,73,104,101.4,High Fever,Medium,General Medicine
-75,Male,218,78,73,98.1,Slurred Speech,High,Neurology
-37,Male,183,101,148,98.9,Shortness of Breath,High,Cardiology
-34,Male,129,71,86,98.2,Skin Rash,Low,General Medicine
-19,Female,122,76,114,102.0,Shivering,Medium,General Medicine
-86,Female,173,107,113,98.4,Shortness of Breath,High,Cardiology
-72,Female,202,73,76,98.9,Numbness,High,Neurology
-37,Female,127,85,84,98.9,Mild Headache,Low,General Medicine
-31,Male,113,71,73,98.5,Skin Rash,Low,General Medicine
-81,Male,128,76,103,101.9,Body Pain,Medium,General Medicine
-86,Male,130,83,69,99.0,Dizziness,Low,General Medicine
-21,Female,118,75,61,98.8,Joint Pain,Low,General Medicine
-30,Female,111,71,126,101.2,High Fever,Medium,General Medicine
-48,Male,117,81,122,103.6,Shivering,Medium,General Medicine
-59,Male,124,81,118,104.7,Body Pain,Medium,General Medicine
-72,Female,114,79,102,103.2,Body Pain,Medium,General Medicine
-72,Male,130,76,114,104.2,Body Pain,Medium,General Medicine
-55,Male,199,102,116,98.8,Palpitations,High,Cardiology
-40,Male,121,73,79,98.6,Cough,Low,General Medicine
-86,Male,174,112,128,98.6,Palpitations,High,Cardiology
-36,Male,194,110,113,98.4,Chest Pain,High,Cardiology
-87,Male,168,101,125,98.7,Shortness of Breath,High,Cardiology
-21,Male,189,105,159,98.6,Chest Pain,High,Cardiology
-47,Female,124,83,86,98.5,Joint Pain,Low,General Medicine
-53,Female,114,79,87,98.3,Cough,Low,General Medicine
-26,Female,163,112,156,98.5,Palpitations,High,Cardiology
-66,Male,118,84,71,98.3,Joint Pain,Low,General Medicine
-79,Male,119,76,80,98.5,Joint Pain,Low,General Medicine
-63,Male,123,75,71,98.4,Skin Rash,Low,General Medicine
-18,Female,125,73,65,98.5,Cough,Low,General Medicine
-90,Female,116,71,96,98.6,Difficulty Breathing,Medium,Pulmonology
-35,Male,119,80,66,98.6,Joint Pain,Low,General Medicine
-52,Male,127,81,77,98.4,Cough,Low,General Medicine
-76,Male,129,70,111,104.1,High Fever,Medium,General Medicine
-72,Female,165,114,152,98.5,Palpitations,High,Cardiology
-90,Female,124,83,120,103.0,High Fever,Medium,General Medicine
-25,Male,121,72,117,102.9,Body Pain,Medium,General Medicine
-52,Female,127,77,75,98.1,Joint Pain,Low,General Medicine
-62,Male,119,75,63,98.7,Skin Rash,Low,General Medicine
-61,Female,189,76,76,98.6,Numbness,High,Neurology
-75,Female,176,104,131,98.1,Shortness of Breath,High,Cardiology
-50,Male,171,81,70,98.4,Numbness,High,Neurology
-71,Male,117,81,88,98.9,Joint Pain,Low,General Medicine
-56,Male,216,81,62,98.8,Severe Headache,High,Neurology
-37,Male,128,81,96,98.5,Difficulty Breathing,Medium,Pulmonology
-43,Male,116,78,62,98.6,Joint Pain,Low,General Medicine
-85,Female,172,104,139,99.0,Chest Pain,High,Cardiology
-39,Female,113,76,87,98.6,Joint Pain,Low,General Medicine
-59,Male,115,73,68,98.7,Cough,Low,General Medicine
-54,Male,128,76,67,99.0,Mild Headache,Low,General Medicine
-89,Female,195,113,124,98.9,Chest Pain,High,Cardiology
-65,Male,126,82,60,98.7,Dizziness,Low,General Medicine
-78,Male,112,77,106,103.7,Shivering,Medium,General Medicine
-61,Female,161,108,129,98.4,Chest Pain,High,Cardiology
-37,Female,112,81,114,102.5,Body Pain,Medium,General Medicine
-40,Female,117,75,90,99.0,Mild Headache,Low,General Medicine
-58,Female,121,81,73,98.4,Dizziness,Low,General Medicine
-66,Male,124,83,82,98.9,Mild Headache,Low,General Medicine
-72,Male,120,71,76,98.5,Cough,Low,General Medicine
-61,Male,118,74,129,104.6,Shivering,Medium,General Medicine
-75,Female,111,79,82,98.9,Mild Headache,Low,General Medicine
-35,Female,117,76,71,98.4,Skin Rash,Low,General Medicine
-73,Female,127,82,66,98.9,Dizziness,Low,General Medicine
-55,Female,121,79,73,98.5,Mild Headache,Low,General Medicine
-49,Male,130,72,75,98.9,Joint Pain,Low,General Medicine
-74,Female,125,80,101,103.7,Body Pain,Medium,General Medicine
-26,Female,124,82,106,102.6,Shivering,Medium,General Medicine
-85,Male,113,70,110,104.5,Body Pain,Medium,General Medicine
-60,Male,115,70,80,98.0,Mild Headache,Low,General Medicine
-63,Male,126,70,116,104.4,High Fever,Medium,General Medicine
-28,Female,110,84,76,98.5,Skin Rash,Low,General Medicine
-39,Female,113,78,88,98.5,Joint Pain,Low,General Medicine
-41,Female,117,72,87,98.2,Mild Headache,Low,General Medicine
-51,Male,111,84,116,103.2,Shivering,Medium,General Medicine
-28,Male,163,118,137,98.8,Palpitations,High,Cardiology
-86,Female,116,77,103,102.4,Shivering,Medium,General Medicine
-34,Female,110,75,77,98.9,Mild Headache,Low,General Medicine
-77,Female,188,105,150,98.3,Shortness of Breath,High,Cardiology
-89,Female,122,71,80,98.8,Cough,Low,General Medicine
-30,Female,119,77,90,99.0,Cough,Low,General Medicine
-36,Male,123,85,66,98.5,Mild Headache,Low,General Medicine
-46,Male,111,71,88,98.6,Cough,Low,General Medicine
-28,Male,124,70,82,98.9,Joint Pain,Low,General Medicine
-59,Male,173,104,153,98.8,Shortness of Breath,High,Cardiology
-23,Male,117,70,115,103.9,Shivering,Medium,General Medicine
-69,Female,111,83,74,98.2,Cough,Low,General Medicine
-63,Female,111,85,66,98.2,Mild Headache,Low,General Medicine
-63,Male,110,70,78,98.0,Joint Pain,Low,General Medicine
-47,Female,110,74,65,98.3,Skin Rash,Low,General Medicine
-87,Male,160,113,142,98.1,Shortness of Breath,High,Cardiology
-37,Female,118,82,90,98.2,Dizziness,Low,General Medicine
-72,Male,184,81,63,98.2,Severe Headache,High,Neurology
-86,Male,179,76,87,98.4,Slurred Speech,High,Neurology
-37,Male,111,82,82,98.1,Cough,Low,General Medicine
-88,Male,114,85,123,103.1,High Fever,Medium,General Medicine
-74,Female,213,70,73,98.8,Slurred Speech,High,Neurology
-37,Female,113,77,90,98.9,Cough,Low,General Medicine
-60,Female,124,85,62,99.0,Skin Rash,Low,General Medicine
-80,Female,114,76,87,98.0,Dizziness,Low,General Medicine
-29,Female,112,73,89,98.1,Cough,Low,General Medicine
-90,Male,128,79,76,98.8,Cough,Low,General Medicine
-77,Female,195,106,147,98.7,Chest Pain,High,Cardiology
-79,Male,199,100,151,98.4,Shortness of Breath,High,Cardiology
-33,Male,127,84,80,98.9,Joint Pain,Low,General Medicine
-84,Male,127,79,88,98.5,Cough,Low,General Medicine
-77,Female,178,113,156,99.0,Shortness of Breath,High,Cardiology
-62,Female,187,112,118,98.8,Palpitations,High,Cardiology
-63,Female,123,77,108,103.6,Body Pain,Medium,General Medicine
-36,Female,126,74,65,98.8,Mild Headache,Low,General Medicine
-89,Male,129,76,76,98.6,Mild Headache,Low,General Medicine
-79,Female,171,102,138,98.1,Chest Pain,High,Cardiology
-42,Female,112,85,105,101.2,Body Pain,Medium,General Medicine
-53,Male,197,120,135,98.3,Palpitations,High,Cardiology
-84,Female,116,77,63,99.0,Dizziness,Low,General Medicine
-42,Male,113,81,78,98.2,Joint Pain,Low,General Medicine
-77,Female,173,100,128,98.6,Palpitations,High,Cardiology
-29,Female,175,104,159,98.5,Chest Pain,High,Cardiology
-23,Male,118,73,84,98.5,Skin Rash,Low,General Medicine
-79,Male,126,84,86,98.9,Cough,Low,General Medicine
-69,Male,116,74,112,104.2,Shivering,Medium,General Medicine
-71,Female,118,74,63,98.3,Mild Headache,Low,General Medicine
-64,Male,117,85,83,98.7,Dizziness,Low,General Medicine
-58,Female,209,84,75,99.0,Numbness,High,Neurology
-40,Male,124,82,71,98.7,Joint Pain,Low,General Medicine
-50,Male,118,79,75,98.5,Dizziness,Low,General Medicine
-46,Female,121,82,114,102.8,Shivering,Medium,General Medicine
-84,Female,130,77,118,103.4,Body Pain,Medium,General Medicine
-68,Male,182,81,88,98.9,Numbness,High,Neurology
-45,Female,120,71,111,102.9,High Fever,Medium,General Medicine
-20,Male,130,73,70,98.7,Joint Pain,Low,General Medicine
-51,Male,121,72,63,98.9,Cough,Low,General Medicine
-33,Female,119,78,72,98.2,Joint Pain,Low,General Medicine
-66,Female,120,85,108,101.6,High Fever,Medium,General Medicine
-27,Female,116,74,88,98.8,Dizziness,Low,General Medicine
-34,Male,181,119,143,98.1,Shortness of Breath,High,Cardiology
-74,Male,174,78,81,98.2,Severe Headache,High,Neurology
-64,Female,127,80,69,98.8,Dizziness,Low,General Medicine
-44,Male,182,108,129,98.6,Palpitations,High,Cardiology
-28,Female,110,75,83,98.5,Cough,Low,General Medicine
-19,Male,122,70,74,98.5,Joint Pain,Low,General Medicine
-59,Female,112,71,61,98.9,Skin Rash,Low,General Medicine
-27,Female,197,116,115,98.4,Chest Pain,High,Cardiology
-19,Male,117,75,110,102.8,Body Pain,Medium,General Medicine
-47,Female,129,83,62,98.8,Skin Rash,Low,General Medicine
-32,Female,115,75,87,98.8,Joint Pain,Low,General Medicine
-80,Male,169,118,126,98.9,Palpitations,High,Cardiology
-87,Female,127,77,82,98.3,Mild Headache,Low,General Medicine
-89,Female,115,77,66,98.7,Dizziness,Low,General Medicine
-80,Male,110,76,112,98.2,Difficulty Breathing,Medium,Pulmonology
-56,Female,189,112,152,99.0,Palpitations,High,Cardiology
-67,Male,129,77,96,98.8,Difficulty Breathing,Medium,Pulmonology
-24,Female,110,75,84,98.6,Mild Headache,Low,General Medicine
-82,Female,124,73,80,98.1,Dizziness,Low,General Medicine
-81,Male,114,83,108,98.8,Difficulty Breathing,Medium,Pulmonology
-23,Male,177,101,113,98.3,Chest Pain,High,Cardiology
-89,Female,124,82,76,98.1,Mild Headache,Low,General Medicine
-41,Female,110,82,109,101.8,Body Pain,Medium,General Medicine
-34,Female,119,77,79,98.6,Joint Pain,Low,General Medicine
-50,Male,119,70,78,98.7,Skin Rash,Low,General Medicine
-77,Female,200,71,88,98.1,Numbness,High,Neurology
-68,Female,120,80,68,98.4,Cough,Low,General Medicine
-33,Male,123,71,63,98.4,Mild Headache,Low,General Medicine
-69,Female,160,107,134,98.6,Palpitations,High,Cardiology
-89,Female,188,115,138,98.2,Shortness of Breath,High,Cardiology
-67,Male,121,80,79,99.0,Mild Headache,Low,General Medicine
-22,Male,196,108,157,98.7,Palpitations,High,Cardiology
-72,Male,114,84,72,98.8,Skin Rash,Low,General Medicine
-34,Female,130,80,108,103.7,Body Pain,Medium,General Medicine
-78,Male,178,106,131,98.2,Shortness of Breath,High,Cardiology
-66,Male,120,71,108,98.6,Difficulty Breathing,Medium,Pulmonology
-54,Female,119,85,81,98.7,Cough,Low,General Medicine
-79,Male,126,82,84,98.5,Dizziness,Low,General Medicine
-18,Male,117,82,88,98.1,Dizziness,Low,General Medicine
-86,Female,118,85,95,98.2,Difficulty Breathing,Medium,Pulmonology
-36,Female,188,118,151,98.8,Palpitations,High,Cardiology
-74,Male,116,85,103,101.4,Shivering,Medium,General Medicine
-75,Female,118,77,110,98.1,Difficulty Breathing,Medium,Pulmonology
-72,Female,127,75,87,98.1,Dizziness,Low,General Medicine
-48,Female,117,84,66,98.9,Joint Pain,Low,General Medicine
-55,Female,124,75,113,103.5,High Fever,Medium,General Medicine
-62,Male,172,114,134,98.3,Chest Pain,High,Cardiology
-85,Female,179,109,122,98.3,Chest Pain,High,Cardiology
-44,Female,112,70,72,98.1,Joint Pain,Low,General Medicine
-43,Female,116,79,65,98.8,Joint Pain,Low,General Medicine
-22,Female,120,81,80,98.0,Joint Pain,Low,General Medicine
-49,Female,125,85,72,98.1,Skin Rash,Low,General Medicine
-82,Male,177,100,132,98.7,Palpitations,High,Cardiology
-40,Female,124,73,88,99.0,Cough,Low,General Medicine
-39,Female,113,84,62,98.8,Dizziness,Low,General Medicine
-37,Male,123,72,126,104.1,High Fever,Medium,General Medicine
-66,Male,199,76,77,98.7,Severe Headache,High,Neurology
-42,Male,124,79,128,103.5,Shivering,Medium,General Medicine
-63,Male,209,71,90,99.0,Severe Headache,High,Neurology
-69,Female,116,81,75,98.4,Skin Rash,Low,General Medicine
-27,Female,111,77,69,98.8,Mild Headache,Low,General Medicine
-61,Male,113,75,67,98.7,Skin Rash,Low,General Medicine
-85,Female,164,110,126,98.5,Palpitations,High,Cardiology
-88,Female,125,70,113,102.9,High Fever,Medium,General Medicine
-83,Male,120,77,118,101.8,Shivering,Medium,General Medicine
-81,Male,118,73,81,98.4,Mild Headache,Low,General Medicine
-53,Female,119,85,118,103.1,Shivering,Medium,General Medicine
-72,Female,205,76,66,98.4,Slurred Speech,High,Neurology
-38,Male,113,76,74,98.7,Cough,Low,General Medicine
-50,Male,123,76,85,98.5,Joint Pain,Low,General Medicine
-84,Female,182,113,134,98.6,Palpitations,High,Cardiology
-67,Female,128,70,112,98.8,Difficulty Breathing,Medium,Pulmonology
-23,Male,112,83,70,98.5,Mild Headache,Low,General Medicine
-31,Female,129,73,77,98.9,Joint Pain,Low,General Medicine
-48,Female,110,82,106,101.3,Shivering,Medium,General Medicine
-32,Female,193,117,147,98.6,Chest Pain,High,Cardiology
-50,Female,213,72,73,98.8,Severe Headache,High,Neurology
-72,Male,117,77,129,102.8,High Fever,Medium,General Medicine
-70,Female,124,80,69,98.6,Dizziness,Low,General Medicine
-68,Male,124,76,86,98.4,Joint Pain,Low,General Medicine
-18,Female,129,83,101,98.7,Difficulty Breathing,Medium,Pulmonology
-69,Male,212,81,62,98.4,Severe Headache,High,Neurology
-60,Female,220,77,73,98.4,Numbness,High,Neurology
-61,Male,118,70,107,98.1,Difficulty Breathing,Medium,Pulmonology
-62,Female,116,70,81,98.5,Cough,Low,General Medicine
-32,Female,114,72,71,98.9,Cough,Low,General Medicine
-83,Male,191,78,79,98.7,Severe Headache,High,Neurology
-64,Female,177,74,62,98.2,Slurred Speech,High,Neurology
-61,Male,173,116,158,98.0,Shortness of Breath,High,Cardiology
-28,Male,128,84,104,104.1,Body Pain,Medium,General Medicine
-50,Male,110,75,81,98.3,Mild Headache,Low,General Medicine
-61,Male,116,74,125,103.5,Body Pain,Medium,General Medicine
-33,Female,127,79,72,98.7,Dizziness,Low,General Medicine
-58,Male,128,83,81,98.2,Mild Headache,Low,General Medicine
-84,Female,114,85,73,98.2,Dizziness,Low,General Medicine
-73,Female,124,80,105,103.6,Body Pain,Medium,General Medicine
-26,Male,125,82,63,99.0,Cough,Low,General Medicine
-20,Female,123,85,106,104.2,High Fever,Medium,General Medicine
-32,Male,170,108,148,98.7,Chest Pain,High,Cardiology
-39,Male,174,100,139,98.8,Chest Pain,High,Cardiology
-43,Male,111,73,65,98.1,Joint Pain,Low,General Medicine
-62,Male,183,115,134,98.3,Palpitations,High,Cardiology
-79,Female,197,75,89,98.7,Severe Headache,High,Neurology
-46,Female,124,70,107,98.5,Difficulty Breathing,Medium,Pulmonology
-50,Male,125,84,90,98.2,Dizziness,Low,General Medicine
-81,Male,124,71,88,98.0,Cough,Low,General Medicine
-70,Male,202,75,62,98.9,Numbness,High,Neurology
-18,Female,113,80,71,98.3,Skin Rash,Low,General Medicine
-20,Female,115,82,90,98.9,Skin Rash,Low,General Medicine
-85,Male,111,81,87,98.4,Mild Headache,Low,General Medicine
-80,Female,171,81,90,98.4,Numbness,High,Neurology
-62,Female,162,117,148,98.8,Shortness of Breath,High,Cardiology
-60,Male,198,84,83,98.4,Severe Headache,High,Neurology
-58,Male,122,71,120,103.8,Body Pain,Medium,General Medicine
-44,Female,169,106,132,98.1,Palpitations,High,Cardiology
-89,Male,174,112,127,98.7,Chest Pain,High,Cardiology
-34,Female,110,73,86,98.2,Joint Pain,Low,General Medicine
-62,Female,127,83,111,98.3,Difficulty Breathing,Medium,Pulmonology
-82,Male,130,85,62,98.7,Mild Headache,Low,General Medicine
-31,Female,118,73,62,98.7,Mild Headache,Low,General Medicine
-70,Female,128,80,122,101.7,Body Pain,Medium,General Medicine
-30,Male,123,81,70,98.6,Dizziness,Low,General Medicine
-86,Female,173,76,88,98.9,Severe Headache,High,Neurology
-75,Female,115,72,118,103.6,Body Pain,Medium,General Medicine
-26,Male,127,78,70,98.9,Joint Pain,Low,General Medicine
-68,Male,127,79,65,98.3,Joint Pain,Low,General Medicine
-56,Male,194,102,111,98.1,Palpitations,High,Cardiology
-24,Female,117,71,68,98.4,Skin Rash,Low,General Medicine
-71,Male,116,70,70,98.2,Skin Rash,Low,General Medicine
-59,Male,120,74,95,98.6,Difficulty Breathing,Medium,Pulmonology
-32,Female,125,73,70,98.5,Mild Headache,Low,General Medicine
-21,Male,124,83,129,103.9,High Fever,Medium,General Medicine
-82,Female,112,79,61,98.1,Joint Pain,Low,General Medicine
-43,Male,160,116,144,98.0,Chest Pain,High,Cardiology
-82,Male,196,74,60,98.9,Numbness,High,Neurology
-90,Male,124,70,80,98.8,Cough,Low,General Medicine
-53,Female,126,85,122,102.2,Shivering,Medium,General Medicine
-40,Female,127,76,64,98.1,Dizziness,Low,General Medicine
-46,Male,110,77,76,98.1,Skin Rash,Low,General Medicine
-42,Male,129,76,88,98.9,Skin Rash,Low,General Medicine
-29,Female,121,72,67,98.3,Mild Headache,Low,General Medicine
-46,Male,160,108,115,98.8,Palpitations,High,Cardiology
-59,Male,112,78,78,98.7,Skin Rash,Low,General Medicine
-61,Male,119,84,75,98.3,Skin Rash,Low,General Medicine
-68,Male,200,110,126,98.6,Palpitations,High,Cardiology
-43,Male,199,101,121,98.3,Palpitations,High,Cardiology
-51,Female,206,84,86,98.5,Numbness,High,Neurology
-43,Male,128,73,87,98.4,Joint Pain,Low,General Medicine
-87,Male,176,104,122,99.0,Chest Pain,High,Cardiology
-33,Female,127,82,63,98.0,Dizziness,Low,General Medicine
-82,Female,123,79,130,101.7,Shivering,Medium,General Medicine
-66,Male,119,75,79,99.0,Cough,Low,General Medicine
-28,Female,121,82,102,99.0,Difficulty Breathing,Medium,Pulmonology
-27,Female,127,73,72,98.6,Skin Rash,Low,General Medicine
-68,Female,115,83,104,98.1,Difficulty Breathing,Medium,Pulmonology
-27,Female,115,76,127,103.6,Body Pain,Medium,General Medicine
-78,Male,125,74,70,98.9,Cough,Low,General Medicine
-23,Male,114,71,75,98.6,Cough,Low,General Medicine
-30,Male,127,83,69,98.6,Dizziness,Low,General Medicine
-89,Male,124,80,75,99.0,Skin Rash,Low,General Medicine
-60,Female,124,83,106,102.2,Body Pain,Medium,General Medicine
-60,Male,124,70,90,98.3,Skin Rash,Low,General Medicine
-81,Female,118,85,77,98.4,Dizziness,Low,General Medicine
-55,Male,124,71,78,98.5,Joint Pain,Low,General Medicine
-84,Male,180,109,124,99.0,Chest Pain,High,Cardiology
-37,Male,119,71,111,98.7,Difficulty Breathing,Medium,Pulmonology
-22,Male,126,71,101,104.8,Shivering,Medium,General Medicine
-24,Female,172,117,140,98.8,Shortness of Breath,High,Cardiology
-67,Male,127,78,81,99.0,Mild Headache,Low,General Medicine
-62,Male,166,107,135,98.9,Chest Pain,High,Cardiology
-86,Female,113,83,70,98.3,Skin Rash,Low,General Medicine
-71,Male,190,71,62,99.0,Numbness,High,Neurology
-19,Male,121,76,128,103.6,High Fever,Medium,General Medicine
-21,Female,181,118,113,98.5,Chest Pain,High,Cardiology
-84,Female,126,85,130,102.2,Body Pain,Medium,General Medicine
-74,Female,117,85,102,104.1,Shivering,Medium,General Medicine
-84,Female,125,73,97,98.5,Difficulty Breathing,Medium,Pulmonology
-64,Female,122,73,101,102.0,High Fever,Medium,General Medicine
-39,Female,199,107,117,98.3,Palpitations,High,Cardiology
-60,Male,199,107,155,98.6,Chest Pain,High,Cardiology
-63,Male,110,80,116,104.3,Shivering,Medium,General Medicine
-45,Male,116,83,67,98.6,Mild Headache,Low,General Medicine
-80,Female,130,75,125,101.2,Body Pain,Medium,General Medicine
-75,Female,112,76,108,103.5,Body Pain,Medium,General Medicine
-62,Male,116,77,73,98.5,Mild Headache,Low,General Medicine
-82,Male,193,113,118,98.7,Chest Pain,High,Cardiology
-40,Male,129,75,109,98.9,Difficulty Breathing,Medium,Pulmonology
-88,Male,110,78,128,104.0,Shivering,Medium,General Medicine
-24,Male,125,74,116,101.5,Shivering,Medium,General Medicine
-48,Male,126,70,64,98.2,Cough,Low,General Medicine
-90,Female,110,85,65,98.0,Dizziness,Low,General Medicine
-49,Female,130,82,76,98.8,Skin Rash,Low,General Medicine
-57,Female,110,70,106,98.5,Difficulty Breathing,Medium,Pulmonology
-34,Male,120,71,81,98.9,Cough,Low,General Medicine
-23,Male,128,71,63,98.5,Dizziness,Low,General Medicine
-90,Male,161,105,159,98.5,Chest Pain,High,Cardiology
-73,Male,212,70,63,98.6,Numbness,High,Neurology
-52,Female,119,77,127,102.9,Body Pain,Medium,General Medicine
-65,Female,172,105,112,98.2,Chest Pain,High,Cardiology
-69,Female,124,80,121,101.4,High Fever,Medium,General Medicine
-82,Male,128,83,65,98.2,Cough,Low,General Medicine
-52,Male,118,73,80,98.7,Skin Rash,Low,General Medicine
-68,Male,111,70,129,103.9,Body Pain,Medium,General Medicine
-73,Male,127,76,82,98.7,Skin Rash,Low,General Medicine
-40,Female,195,110,151,98.2,Palpitations,High,Cardiology
-33,Male,128,82,117,104.4,High Fever,Medium,General Medicine
-86,Male,119,70,66,98.7,Cough,Low,General Medicine
-88,Female,181,75,63,98.9,Numbness,High,Neurology
-56,Male,110,82,125,104.8,Shivering,Medium,General Medicine
-55,Female,112,82,89,98.5,Skin Rash,Low,General Medicine
-49,Male,129,81,115,104.0,Shivering,Medium,General Medicine
-45,Female,123,72,83,98.4,Joint Pain,Low,General Medicine
-25,Female,121,72,74,98.1,Cough,Low,General Medicine
-72,Female,116,73,88,98.7,Cough,Low,General Medicine
-63,Female,177,118,158,99.0,Palpitations,High,Cardiology
-78,Female,112,82,123,104.4,High Fever,Medium,General Medicine
-68,Female,125,70,63,98.3,Cough,Low,General Medicine
-81,Male,179,78,60,98.5,Severe Headache,High,Neurology
-34,Female,116,81,83,98.6,Cough,Low,General Medicine
-35,Female,178,112,117,98.5,Shortness of Breath,High,Cardiology
-44,Male,111,80,64,98.7,Joint Pain,Low,General Medicine
-53,Male,112,72,75,98.5,Dizziness,Low,General Medicine
-77,Female,127,79,106,98.3,Difficulty Breathing,Medium,Pulmonology
-90,Male,160,117,143,98.8,Shortness of Breath,High,Cardiology
-37,Male,114,85,67,98.2,Joint Pain,Low,General Medicine
-44,Male,121,74,102,103.3,High Fever,Medium,General Medicine
-57,Male,120,77,81,98.8,Dizziness,Low,General Medicine
-58,Male,112,81,69,98.5,Mild Headache,Low,General Medicine
-86,Male,122,71,78,98.9,Mild Headache,Low,General Medicine
-54,Female,208,71,73,98.8,Numbness,High,Neurology
-21,Male,120,77,71,98.9,Skin Rash,Low,General Medicine
-47,Female,127,84,70,98.9,Joint Pain,Low,General Medicine
-23,Female,114,81,84,98.1,Dizziness,Low,General Medicine
-73,Female,116,70,69,98.7,Skin Rash,Low,General Medicine
-31,Male,129,74,61,98.0,Cough,Low,General Medicine
-65,Male,169,103,148,98.6,Palpitations,High,Cardiology
-25,Female,127,85,69,98.5,Dizziness,Low,General Medicine
-72,Male,168,101,111,98.5,Chest Pain,High,Cardiology
-43,Male,118,82,62,98.3,Dizziness,Low,General Medicine
-83,Female,118,74,99,98.4,Difficulty Breathing,Medium,Pulmonology
-54,Female,111,75,85,98.1,Dizziness,Low,General Medicine
-50,Female,119,75,85,98.8,Skin Rash,Low,General Medicine
-61,Female,111,77,113,98.3,Difficulty Breathing,Medium,Pulmonology
-50,Female,110,80,106,101.1,High Fever,Medium,General Medicine
-78,Female,126,84,90,98.4,Mild Headache,Low,General Medicine
-55,Male,180,116,149,98.1,Shortness of Breath,High,Cardiology
-18,Female,165,117,129,98.1,Palpitations,High,Cardiology
-39,Female,121,70,68,98.1,Joint Pain,Low,General Medicine
-27,Male,118,76,79,98.5,Mild Headache,Low,General Medicine
-76,Female,120,83,87,98.9,Cough,Low,General Medicine
-46,Male,121,82,75,98.6,Cough,Low,General Medicine
-57,Female,111,77,116,103.7,Shivering,Medium,General Medicine
-76,Male,124,77,84,98.0,Joint Pain,Low,General Medicine
-38,Female,110,78,88,98.4,Cough,Low,General Medicine
-77,Female,123,77,122,103.1,Shivering,Medium,General Medicine
-51,Male,193,78,78,98.4,Numbness,High,Neurology
-84,Female,118,81,69,98.2,Joint Pain,Low,General Medicine
-30,Female,115,75,76,98.0,Cough,Low,General Medicine
-53,Male,120,78,66,98.5,Cough,Low,General Medicine
-63,Female,126,77,60,98.8,Cough,Low,General Medicine
-82,Female,167,115,148,98.8,Palpitations,High,Cardiology
-32,Male,121,72,63,98.0,Mild Headache,Low,General Medicine
-24,Male,120,84,81,98.1,Cough,Low,General Medicine
-73,Female,189,74,78,98.2,Severe Headache,High,Neurology
-22,Male,115,79,62,98.6,Mild Headache,Low,General Medicine
-70,Male,173,107,133,98.4,Chest Pain,High,Cardiology
-30,Male,111,75,87,98.3,Dizziness,Low,General Medicine
-29,Male,117,83,113,98.1,Difficulty Breathing,Medium,Pulmonology
-32,Female,124,78,81,99.0,Joint Pain,Low,General Medicine
-55,Female,113,85,85,98.5,Skin Rash,Low,General Medicine
-67,Male,179,82,61,98.4,Numbness,High,Neurology
-63,Male,129,78,107,98.1,Difficulty Breathing,Medium,Pulmonology
-69,Female,130,78,89,98.3,Dizziness,Low,General Medicine
-56,Male,129,75,129,103.8,Shivering,Medium,General Medicine
-54,Male,126,79,102,103.3,Shivering,Medium,General Medicine
-38,Female,121,81,68,98.5,Cough,Low,General Medicine
-42,Female,117,76,82,98.6,Joint Pain,Low,General Medicine
-65,Female,198,101,139,98.8,Shortness of Breath,High,Cardiology
-32,Male,110,71,98,98.1,Difficulty Breathing,Medium,Pulmonology
-62,Male,111,78,114,98.4,Difficulty Breathing,Medium,Pulmonology
-44,Male,110,83,87,98.1,Cough,Low,General Medicine
-78,Female,128,73,90,98.7,Cough,Low,General Medicine
-56,Female,123,84,82,98.4,Skin Rash,Low,General Medicine
-29,Female,117,81,70,98.4,Cough,Low,General Medicine
-37,Male,126,82,71,98.7,Joint Pain,Low,General Medicine
-83,Male,188,76,82,98.3,Numbness,High,Neurology
-89,Male,183,82,63,98.8,Slurred Speech,High,Neurology
-50,Male,188,80,70,98.2,Severe Headache,High,Neurology
-52,Male,113,77,62,98.1,Skin Rash,Low,General Medicine
-63,Male,220,84,72,98.1,Numbness,High,Neurology
-58,Female,127,81,70,98.0,Dizziness,Low,General Medicine
-82,Female,128,84,70,98.1,Dizziness,Low,General Medicine
-52,Male,190,115,149,98.9,Palpitations,High,Cardiology
-41,Female,117,82,81,98.4,Joint Pain,Low,General Medicine
-84,Female,119,75,88,98.9,Joint Pain,Low,General Medicine
-66,Female,174,108,110,98.4,Chest Pain,High,Cardiology
-46,Male,126,78,106,101.5,High Fever,Medium,General Medicine
-65,Female,179,79,65,98.3,Numbness,High,Neurology
-68,Female,130,78,114,98.4,Difficulty Breathing,Medium,Pulmonology
-33,Female,121,83,83,98.8,Cough,Low,General Medicine
-71,Male,118,77,117,101.1,Body Pain,Medium,General Medicine
-43,Male,197,107,126,98.6,Palpitations,High,Cardiology
-70,Male,126,76,87,98.5,Skin Rash,Low,General Medicine
-49,Female,115,79,72,98.2,Skin Rash,Low,General Medicine
-87,Male,179,104,134,98.4,Shortness of Breath,High,Cardiology
-43,Male,111,81,97,98.3,Difficulty Breathing,Medium,Pulmonology
-19,Female,167,107,149,98.9,Chest Pain,High,Cardiology
-61,Male,175,104,146,98.5,Shortness of Breath,High,Cardiology
-75,Male,123,74,80,98.0,Cough,Low,General Medicine
-90,Female,112,80,79,98.2,Mild Headache,Low,General Medicine
-73,Female,126,75,69,98.3,Skin Rash,Low,General Medicine
-78,Male,122,80,120,102.9,Body Pain,Medium,General Medicine
-74,Female,128,79,62,98.9,Mild Headache,Low,General Medicine
-23,Male,121,73,125,103.4,Body Pain,Medium,General Medicine
-45,Female,124,78,75,98.8,Skin Rash,Low,General Medicine
-42,Female,115,76,87,98.5,Joint Pain,Low,General Medicine
-53,Male,124,75,108,98.9,Difficulty Breathing,Medium,Pulmonology
-72,Male,119,70,66,98.2,Mild Headache,Low,General Medicine
-46,Female,111,83,115,98.9,Difficulty Breathing,Medium,Pulmonology
-18,Male,114,78,99,98.2,Difficulty Breathing,Medium,Pulmonology
-44,Male,111,72,87,98.9,Mild Headache,Low,General Medicine
-37,Female,112,75,107,103.4,Shivering,Medium,General Medicine
-83,Male,125,78,60,98.2,Mild Headache,Low,General Medicine
-26,Female,118,82,103,104.8,Body Pain,Medium,General Medicine
-21,Male,164,108,125,98.6,Palpitations,High,Cardiology
-22,Female,129,84,82,98.5,Cough,Low,General Medicine
-21,Male,129,73,81,98.8,Cough,Low,General Medicine
-51,Female,187,118,141,98.3,Palpitations,High,Cardiology
-20,Male,115,72,116,103.1,Body Pain,Medium,General Medicine
-85,Male,122,78,73,98.5,Mild Headache,Low,General Medicine
-30,Female,122,70,115,98.2,Difficulty Breathing,Medium,Pulmonology
-89,Male,122,73,63,98.9,Dizziness,Low,General Medicine
-68,Male,128,73,63,98.1,Skin Rash,Low,General Medicine
-47,Female,179,111,123,98.4,Chest Pain,High,Cardiology
-87,Female,115,73,128,101.6,High Fever,Medium,General Medicine
-59,Female,125,85,60,98.7,Dizziness,Low,General Medicine
-71,Male,114,74,104,98.7,Difficulty Breathing,Medium,Pulmonology
-56,Female,199,72,85,98.5,Slurred Speech,High,Neurology
-18,Male,120,79,117,102.7,Body Pain,Medium,General Medicine
-32,Female,124,82,71,98.3,Dizziness,Low,General Medicine
-86,Male,188,119,146,98.3,Chest Pain,High,Cardiology
-51,Female,193,105,157,98.0,Palpitations,High,Cardiology
-87,Female,115,79,113,98.8,Difficulty Breathing,Medium,Pulmonology
-44,Female,110,84,99,98.0,Difficulty Breathing,Medium,Pulmonology
-90,Male,170,108,140,98.2,Shortness of Breath,High,Cardiology
-52,Female,216,75,83,98.1,Slurred Speech,High,Neurology
-60,Male,202,78,89,99.0,Numbness,High,Neurology
-87,Male,130,73,100,103.8,Shivering,Medium,General Medicine
-84,Male,114,77,71,98.7,Cough,Low,General Medicine
-81,Male,195,79,81,98.1,Severe Headache,High,Neurology
-53,Male,118,76,78,98.5,Cough,Low,General Medicine
-18,Female,120,80,114,103.4,Body Pain,Medium,General Medicine
-78,Female,129,73,82,98.8,Joint Pain,Low,General Medicine
-53,Female,112,74,107,102.9,High Fever,Medium,General Medicine
-66,Male,215,78,82,98.6,Severe Headache,High,Neurology
-63,Female,128,77,78,98.6,Joint Pain,Low,General Medicine
-85,Female,125,77,62,98.9,Cough,Low,General Medicine
-44,Female,114,84,62,98.8,Cough,Low,General Medicine
-46,Female,114,83,78,98.5,Cough,Low,General Medicine
-72,Female,116,73,101,103.9,Shivering,Medium,General Medicine
-88,Female,124,71,82,98.4,Skin Rash,Low,General Medicine
-85,Male,191,106,135,98.8,Shortness of Breath,High,Cardiology
-31,Female,127,81,81,98.1,Dizziness,Low,General Medicine
-52,Male,126,79,114,98.5,Difficulty Breathing,Medium,Pulmonology
-53,Female,189,106,136,98.4,Chest Pain,High,Cardiology
-48,Female,196,105,113,98.2,Palpitations,High,Cardiology
-37,Male,130,75,89,98.9,Dizziness,Low,General Medicine
-44,Male,116,78,96,98.3,Difficulty Breathing,Medium,Pulmonology
-87,Male,183,116,159,98.8,Palpitations,High,Cardiology
-24,Female,120,73,115,98.1,Difficulty Breathing,Medium,Pulmonology
-85,Male,198,83,82,98.4,Slurred Speech,High,Neurology
-65,Female,112,81,60,98.9,Dizziness,Low,General Medicine
-40,Female,165,109,120,98.7,Chest Pain,High,Cardiology
-67,Male,183,103,130,98.6,Shortness of Breath,High,Cardiology
-61,Female,130,75,77,98.2,Joint Pain,Low,General Medicine
-88,Male,117,72,66,98.2,Dizziness,Low,General Medicine
-56,Male,115,85,73,98.1,Mild Headache,Low,General Medicine
-70,Male,129,81,68,98.3,Joint Pain,Low,General Medicine
-52,Male,209,85,83,98.6,Severe Headache,High,Neurology
-33,Female,113,73,66,98.2,Joint Pain,Low,General Medicine
-51,Male,122,80,85,98.5,Mild Headache,Low,General Medicine
-37,Male,130,75,88,98.9,Skin Rash,Low,General Medicine
-71,Male,178,112,158,98.4,Chest Pain,High,Cardiology
-54,Female,125,84,100,98.4,Difficulty Breathing,Medium,Pulmonology
-46,Male,192,103,138,98.1,Palpitations,High,Cardiology
-67,Female,123,71,97,98.0,Difficulty Breathing,Medium,Pulmonology
-89,Female,111,81,71,98.6,Dizziness,Low,General Medicine
-37,Male,110,84,63,98.7,Dizziness,Low,General Medicine
-35,Female,119,81,111,104.0,High Fever,Medium,General Medicine
-80,Female,115,79,87,98.9,Cough,Low,General Medicine
-59,Male,115,75,115,98.4,Difficulty Breathing,Medium,Pulmonology
-30,Female,185,112,130,98.6,Chest Pain,High,Cardiology
-67,Male,127,75,76,98.9,Dizziness,Low,General Medicine
-60,Male,110,76,109,98.9,Difficulty Breathing,Medium,Pulmonology
-76,Female,192,78,79,98.0,Slurred Speech,High,Neurology
-65,Female,123,82,121,104.8,High Fever,Medium,General Medicine
-39,Female,164,110,116,98.9,Shortness of Breath,High,Cardiology
-58,Male,182,71,77,98.3,Slurred Speech,High,Neurology
-59,Female,122,84,66,98.7,Joint Pain,Low,General Medicine
-51,Female,123,82,62,98.2,Cough,Low,General Medicine
-37,Male,125,71,71,98.2,Cough,Low,General Medicine
-33,Female,124,82,87,98.5,Skin Rash,Low,General Medicine
-27,Male,116,73,79,98.8,Mild Headache,Low,General Medicine
-44,Male,119,80,63,98.1,Joint Pain,Low,General Medicine
-72,Male,126,77,75,99.0,Dizziness,Low,General Medicine
-67,Female,124,78,96,98.1,Difficulty Breathing,Medium,Pulmonology
-33,Male,129,84,83,98.9,Cough,Low,General Medicine
-67,Male,123,71,74,98.8,Joint Pain,Low,General Medicine
-73,Male,123,77,107,104.0,Shivering,Medium,General Medicine
-63,Female,125,71,70,98.2,Joint Pain,Low,General Medicine
-54,Female,120,83,89,98.1,Cough,Low,General Medicine
-35,Male,122,75,71,98.2,Skin Rash,Low,General Medicine
-72,Male,119,79,124,104.9,Shivering,Medium,General Medicine
-35,Male,110,70,65,98.2,Dizziness,Low,General Medicine
-68,Male,119,75,64,98.9,Skin Rash,Low,General Medicine
-41,Male,188,107,113,98.4,Shortness of Breath,High,Cardiology
-82,Female,165,120,127,98.2,Shortness of Breath,High,Cardiology
-27,Male,117,85,110,101.2,Shivering,Medium,General Medicine
-50,Male,123,71,64,98.2,Joint Pain,Low,General Medicine
-45,Male,122,77,88,98.6,Mild Headache,Low,General Medicine
-63,Male,110,82,105,103.2,Shivering,Medium,General Medicine
-25,Male,115,77,112,104.4,Body Pain,Medium,General Medicine
-68,Female,130,70,73,98.5,Dizziness,Low,General Medicine
-62,Female,113,79,73,98.3,Mild Headache,Low,General Medicine
-49,Female,115,77,130,101.8,Body Pain,Medium,General Medicine
-35,Male,124,83,108,98.6,Difficulty Breathing,Medium,Pulmonology
-36,Female,118,79,90,98.9,Joint Pain,Low,General Medicine
-84,Male,186,105,137,98.1,Chest Pain,High,Cardiology
-32,Male,128,83,72,98.7,Joint Pain,Low,General Medicine
-48,Male,123,77,69,98.9,Cough,Low,General Medicine
-77,Male,114,85,72,98.9,Joint Pain,Low,General Medicine
-64,Female,212,80,65,98.3,Numbness,High,Neurology
-79,Female,130,73,79,98.9,Mild Headache,Low,General Medicine
-70,Female,120,73,80,98.4,Dizziness,Low,General Medicine
-26,Female,113,72,69,98.8,Mild Headache,Low,General Medicine
-50,Female,115,79,69,98.3,Skin Rash,Low,General Medicine
-78,Female,129,80,112,99.0,Difficulty Breathing,Medium,Pulmonology
-51,Female,125,82,110,101.5,Shivering,Medium,General Medicine
-83,Male,202,78,73,98.1,Numbness,High,Neurology
-80,Female,122,71,120,102.1,Body Pain,Medium,General Medicine
-79,Female,111,75,76,98.0,Mild Headache,Low,General Medicine
-82,Male,196,81,80,98.7,Numbness,High,Neurology
-51,Male,129,79,66,98.2,Joint Pain,Low,General Medicine
-88,Female,130,74,118,102.3,Shivering,Medium,General Medicine
-72,Female,115,79,114,98.2,Difficulty Breathing,Medium,Pulmonology
-28,Male,119,81,82,98.6,Mild Headache,Low,General Medicine
-38,Female,195,107,157,98.5,Palpitations,High,Cardiology
-69,Female,120,80,88,98.5,Skin Rash,Low,General Medicine
-38,Male,117,76,82,98.0,Dizziness,Low,General Medicine
-18,Female,178,100,143,98.6,Chest Pain,High,Cardiology
-30,Male,110,75,125,103.6,Body Pain,Medium,General Medicine
-63,Female,120,77,108,102.6,Shivering,Medium,General Medicine
-75,Female,187,78,80,98.9,Severe Headache,High,Neurology
-42,Male,162,114,119,98.7,Chest Pain,High,Cardiology
-87,Female,170,79,83,98.8,Severe Headache,High,Neurology
-50,Male,112,84,122,103.8,Body Pain,Medium,General Medicine
-21,Female,125,75,62,98.8,Mild Headache,Low,General Medicine
-72,Female,220,74,65,98.8,Numbness,High,Neurology
-30,Male,113,78,73,98.7,Dizziness,Low,General Medicine
-85,Female,171,114,149,98.7,Shortness of Breath,High,Cardiology
-51,Female,126,85,97,98.2,Difficulty Breathing,Medium,Pulmonology
-76,Female,162,119,143,98.4,Chest Pain,High,Cardiology
-58,Female,205,78,84,98.5,Severe Headache,High,Neurology
-58,Female,128,72,61,98.1,Joint Pain,Low,General Medicine
-76,Male,207,78,83,98.6,Numbness,High,Neurology
-86,Male,113,77,79,98.6,Skin Rash,Low,General Medicine
-85,Male,122,85,122,104.4,Body Pain,Medium,General Medicine
-49,Male,117,83,103,99.0,Difficulty Breathing,Medium,Pulmonology
-31,Male,128,85,64,98.1,Cough,Low,General Medicine
-70,Male,116,73,69,98.5,Dizziness,Low,General Medicine
-82,Male,213,72,68,98.1,Slurred Speech,High,Neurology
-66,Male,215,80,80,98.0,Severe Headache,High,Neurology
-72,Female,122,71,89,98.5,Joint Pain,Low,General Medicine
-28,Male,112,83,84,98.9,Joint Pain,Low,General Medicine
-33,Female,125,72,103,102.0,Shivering,Medium,General Medicine
-58,Male,120,70,65,98.1,Dizziness,Low,General Medicine
-22,Male,121,79,86,98.4,Dizziness,Low,General Medicine
-40,Female,111,71,73,98.5,Dizziness,Low,General Medicine
-79,Female,129,73,103,104.7,Shivering,Medium,General Medicine
-55,Female,118,79,123,101.8,Body Pain,Medium,General Medicine
-30,Female,175,111,152,98.2,Shortness of Breath,High,Cardiology
-43,Male,115,79,67,98.5,Skin Rash,Low,General Medicine
-62,Male,116,81,65,98.7,Joint Pain,Low,General Medicine
-78,Male,190,74,80,99.0,Slurred Speech,High,Neurology
-53,Male,114,80,110,101.4,Shivering,Medium,General Medicine
-82,Male,215,83,69,98.6,Numbness,High,Neurology
-73,Female,117,77,82,98.0,Mild Headache,Low,General Medicine
-63,Male,169,120,120,98.4,Shortness of Breath,High,Cardiology
-58,Male,130,72,98,98.2,Difficulty Breathing,Medium,Pulmonology
-79,Female,125,72,80,98.5,Cough,Low,General Medicine
-21,Male,173,107,142,98.6,Shortness of Breath,High,Cardiology
-40,Male,188,103,126,98.1,Palpitations,High,Cardiology
-33,Female,119,84,79,98.6,Mild Headache,Low,General Medicine
-74,Female,121,73,121,102.6,Body Pain,Medium,General Medicine
-81,Male,122,81,60,98.2,Cough,Low,General Medicine
-75,Male,128,74,113,98.6,Difficulty Breathing,Medium,Pulmonology
-37,Male,116,75,75,98.3,Skin Rash,Low,General Medicine
-33,Male,123,85,90,98.4,Mild Headache,Low,General Medicine
-51,Female,128,79,110,98.5,Difficulty Breathing,Medium,Pulmonology
-72,Female,127,72,113,98.6,Difficulty Breathing,Medium,Pulmonology
-80,Female,110,82,105,98.2,Difficulty Breathing,Medium,Pulmonology
-41,Female,120,73,124,101.8,Shivering,Medium,General Medicine
-79,Male,193,119,139,98.0,Palpitations,High,Cardiology
-89,Male,110,84,109,101.7,Body Pain,Medium,General Medicine
-68,Female,128,76,64,98.2,Joint Pain,Low,General Medicine
-55,Male,118,78,79,98.1,Skin Rash,Low,General Medicine
-31,Female,169,115,154,98.1,Chest Pain,High,Cardiology
-73,Male,187,106,154,98.4,Chest Pain,High,Cardiology
-73,Male,124,85,79,98.9,Joint Pain,Low,General Medicine
-34,Male,111,79,71,98.2,Joint Pain,Low,General Medicine
-29,Male,112,70,63,98.7,Dizziness,Low,General Medicine
-61,Female,122,73,96,98.2,Difficulty Breathing,Medium,Pulmonology
-35,Male,115,75,84,98.4,Mild Headache,Low,General Medicine
-31,Female,124,84,129,101.8,High Fever,Medium,General Medicine
-66,Female,117,77,104,101.6,Shivering,Medium,General Medicine
-33,Male,119,75,96,98.8,Difficulty Breathing,Medium,Pulmonology
-87,Male,123,77,71,98.3,Joint Pain,Low,General Medicine
-65,Male,110,72,128,104.7,Body Pain,Medium,General Medicine
-84,Male,121,84,68,98.6,Skin Rash,Low,General Medicine
-42,Male,119,76,80,98.2,Cough,Low,General Medicine
-83,Female,120,79,68,98.6,Cough,Low,General Medicine
-79,Male,194,110,141,98.8,Shortness of Breath,High,Cardiology
-54,Female,130,70,75,98.9,Mild Headache,Low,General Medicine
-36,Male,116,72,87,99.0,Cough,Low,General Medicine
-53,Male,128,85,83,98.5,Mild Headache,Low,General Medicine
-24,Male,128,75,71,98.8,Cough,Low,General Medicine
-62,Female,119,70,103,98.3,Difficulty Breathing,Medium,Pulmonology
-63,Male,170,83,81,98.1,Severe Headache,High,Neurology
-45,Male,116,83,87,98.7,Skin Rash,Low,General Medicine
-21,Male,130,78,88,98.0,Dizziness,Low,General Medicine
-42,Female,125,78,61,98.2,Dizziness,Low,General Medicine
-21,Male,195,100,150,98.3,Shortness of Breath,High,Cardiology
-68,Female,122,83,89,98.4,Mild Headache,Low,General Medicine
-87,Female,125,71,89,98.2,Joint Pain,Low,General Medicine
-36,Female,121,79,106,104.3,Shivering,Medium,General Medicine
-74,Female,119,83,90,98.4,Skin Rash,Low,General Medicine
-45,Male,115,74,82,98.6,Dizziness,Low,General Medicine
-63,Female,117,73,69,98.5,Dizziness,Low,General Medicine
-74,Female,128,85,90,98.4,Dizziness,Low,General Medicine
-47,Male,186,105,154,98.1,Chest Pain,High,Cardiology
-77,Male,187,73,85,98.2,Slurred Speech,High,Neurology
-51,Male,200,116,131,98.4,Chest Pain,High,Cardiology
-32,Female,117,74,72,98.1,Dizziness,Low,General Medicine
-72,Female,127,71,62,98.1,Mild Headache,Low,General Medicine
-48,Female,118,80,73,98.2,Cough,Low,General Medicine
-34,Female,129,82,81,98.6,Cough,Low,General Medicine
-53,Male,197,83,89,98.7,Numbness,High,Neurology
-85,Female,111,78,130,103.9,High Fever,Medium,General Medicine
-78,Male,186,79,83,98.3,Severe Headache,High,Neurology
-22,Male,120,75,89,98.9,Mild Headache,Low,General Medicine
-89,Female,121,71,82,98.4,Mild Headache,Low,General Medicine
-47,Female,123,77,85,98.6,Joint Pain,Low,General Medicine
-51,Female,185,101,146,98.3,Chest Pain,High,Cardiology
-76,Male,124,85,127,104.5,High Fever,Medium,General Medicine
-75,Male,164,108,158,98.5,Shortness of Breath,High,Cardiology
-73,Male,111,74,78,98.1,Dizziness,Low,General Medicine
-69,Male,200,105,125,98.4,Palpitations,High,Cardiology
-42,Female,169,107,125,98.1,Chest Pain,High,Cardiology
-49,Female,128,79,64,98.8,Cough,Low,General Medicine
-59,Female,168,101,159,98.3,Chest Pain,High,Cardiology
-30,Female,180,104,151,98.7,Chest Pain,High,Cardiology
-58,Female,126,71,114,98.3,Difficulty Breathing,Medium,Pulmonology
-67,Male,119,83,63,98.5,Skin Rash,Low,General Medicine
-19,Male,124,73,62,98.6,Dizziness,Low,General Medicine
-22,Female,130,78,61,98.7,Dizziness,Low,General Medicine
-21,Female,123,85,89,98.9,Dizziness,Low,General Medicine
-72,Male,128,81,101,98.6,Difficulty Breathing,Medium,Pulmonology
-50,Female,122,73,74,98.0,Dizziness,Low,General Medicine
-55,Male,122,75,113,105.0,High Fever,Medium,General Medicine
-36,Male,110,78,64,98.6,Cough,Low,General Medicine
-55,Female,172,116,124,98.6,Shortness of Breath,High,Cardiology
-38,Female,111,82,83,98.7,Joint Pain,Low,General Medicine
-86,Female,125,85,82,98.8,Dizziness,Low,General Medicine
-81,Male,174,84,74,98.6,Numbness,High,Neurology
-21,Male,113,71,68,98.9,Mild Headache,Low,General Medicine
-53,Male,111,73,99,98.7,Difficulty Breathing,Medium,Pulmonology
-52,Male,191,79,69,98.8,Numbness,High,Neurology
-41,Male,110,80,117,104.6,High Fever,Medium,General Medicine
-62,Male,128,74,90,99.0,Skin Rash,Low,General Medicine
-32,Male,111,83,103,98.3,Difficulty Breathing,Medium,Pulmonology
-89,Female,124,82,108,98.3,Difficulty Breathing,Medium,Pulmonology
-89,Female,197,109,157,98.2,Palpitations,High,Cardiology
-33,Female,163,106,119,98.3,Shortness of Breath,High,Cardiology
-60,Male,129,81,70,98.4,Cough,Low,General Medicine
-18,Female,120,78,99,98.5,Difficulty Breathing,Medium,Pulmonology
-51,Female,191,73,72,98.1,Severe Headache,High,Neurology
-89,Male,128,75,125,104.8,Shivering,Medium,General Medicine
-82,Male,115,82,82,98.7,Mild Headache,Low,General Medicine
-42,Female,121,78,70,98.1,Joint Pain,Low,General Medicine
-25,Male,128,76,74,98.8,Dizziness,Low,General Medicine
-53,Male,203,70,71,98.2,Slurred Speech,High,Neurology
-78,Female,172,114,126,98.8,Palpitations,High,Cardiology
-87,Male,112,79,86,98.1,Mild Headache,Low,General Medicine
-58,Female,119,80,79,98.3,Dizziness,Low,General Medicine
-27,Male,124,75,71,98.0,Mild Headache,Low,General Medicine
-37,Female,120,75,123,101.5,Shivering,Medium,General Medicine
-18,Female,125,71,117,104.1,Shivering,Medium,General Medicine
-88,Female,123,75,105,98.2,Difficulty Breathing,Medium,Pulmonology
-57,Female,124,84,83,98.5,Dizziness,Low,General Medicine
-56,Male,197,114,148,98.0,Chest Pain,High,Cardiology
-68,Female,124,82,124,101.9,Shivering,Medium,General Medicine
-54,Female,128,73,65,98.4,Cough,Low,General Medicine
-85,Female,117,74,127,101.7,Body Pain,Medium,General Medicine
-75,Female,120,72,67,98.1,Mild Headache,Low,General Medicine
-75,Female,110,74,121,103.0,Body Pain,Medium,General Medicine
-69,Male,172,103,135,98.4,Chest Pain,High,Cardiology
-75,Male,112,80,109,98.6,Difficulty Breathing,Medium,Pulmonology
-28,Female,111,85,78,98.8,Mild Headache,Low,General Medicine
-66,Male,216,75,81,98.5,Slurred Speech,High,Neurology
-63,Female,190,82,86,98.1,Numbness,High,Neurology
-88,Male,119,80,85,98.7,Skin Rash,Low,General Medicine
-55,Female,216,80,73,98.8,Slurred Speech,High,Neurology
-70,Female,120,81,123,104.4,Shivering,Medium,General Medicine
-29,Male,122,81,113,98.2,Difficulty Breathing,Medium,Pulmonology
-80,Male,110,77,105,104.0,Body Pain,Medium,General Medicine
-49,Male,111,81,109,98.5,Difficulty Breathing,Medium,Pulmonology
-35,Male,127,72,65,98.2,Mild Headache,Low,General Medicine
-84,Male,113,83,74,99.0,Mild Headache,Low,General Medicine
-57,Female,114,73,104,98.7,Difficulty Breathing,Medium,Pulmonology
-36,Female,124,71,83,98.0,Dizziness,Low,General Medicine
-43,Female,127,81,114,102.8,Shivering,Medium,General Medicine
-61,Female,219,85,61,98.2,Numbness,High,Neurology
-90,Female,205,70,60,98.1,Numbness,High,Neurology
-46,Female,160,115,149,98.5,Shortness of Breath,High,Cardiology
-77,Male,114,79,61,98.1,Skin Rash,Low,General Medicine
-58,Male,115,83,73,98.3,Cough,Low,General Medicine
-77,Female,209,72,71,98.5,Severe Headache,High,Neurology
-36,Male,182,110,128,98.8,Shortness of Breath,High,Cardiology
-64,Female,113,79,65,99.0,Skin Rash,Low,General Medicine
-44,Male,130,73,65,98.2,Mild Headache,Low,General Medicine
-38,Male,174,112,117,98.8,Palpitations,High,Cardiology
-22,Female,110,70,66,98.8,Joint Pain,Low,General Medicine
-81,Female,113,80,67,99.0,Skin Rash,Low,General Medicine
-41,Female,176,100,157,98.4,Palpitations,High,Cardiology
-23,Female,119,73,98,98.1,Difficulty Breathing,Medium,Pulmonology
-75,Male,119,78,103,101.5,High Fever,Medium,General Medicine
-21,Male,122,82,109,98.3,Difficulty Breathing,Medium,Pulmonology
-90,Female,204,75,75,98.6,Numbness,High,Neurology
-18,Male,120,74,124,104.4,High Fever,Medium,General Medicine
-56,Male,120,83,114,98.1,Difficulty Breathing,Medium,Pulmonology
-82,Male,129,78,83,98.8,Joint Pain,Low,General Medicine
-47,Female,119,74,96,98.7,Difficulty Breathing,Medium,Pulmonology
-39,Female,114,75,82,98.7,Cough,Low,General Medicine
-36,Female,114,85,90,98.1,Skin Rash,Low,General Medicine
-80,Male,128,70,76,98.7,Joint Pain,Low,General Medicine
-70,Female,120,72,66,98.1,Dizziness,Low,General Medicine
-82,Male,123,77,66,99.0,Dizziness,Low,General Medicine
-51,Male,114,75,105,104.9,Shivering,Medium,General Medicine
-48,Male,117,80,85,98.3,Mild Headache,Low,General Medicine
-90,Female,126,81,65,98.7,Dizziness,Low,General Medicine
-24,Male,121,81,61,98.8,Mild Headache,Low,General Medicine
-78,Male,111,76,100,98.3,Difficulty Breathing,Medium,Pulmonology
-84,Male,112,76,90,98.3,Mild Headache,Low,General Medicine
-73,Female,192,81,80,98.8,Numbness,High,Neurology
-86,Female,112,79,61,99.0,Skin Rash,Low,General Medicine
-29,Female,125,81,78,98.1,Dizziness,Low,General Medicine
-75,Male,110,77,110,98.8,Difficulty Breathing,Medium,Pulmonology
-33,Male,124,85,84,98.6,Joint Pain,Low,General Medicine
-83,Female,117,76,69,98.6,Cough,Low,General Medicine
-86,Male,170,85,65,98.3,Slurred Speech,High,Neurology
-35,Female,122,73,109,98.3,Difficulty Breathing,Medium,Pulmonology
-53,Female,120,81,82,98.2,Joint Pain,Low,General Medicine
-63,Female,117,72,80,98.4,Dizziness,Low,General Medicine
-63,Female,121,71,81,98.8,Dizziness,Low,General Medicine
-56,Female,121,72,90,98.0,Joint Pain,Low,General Medicine
-41,Male,189,119,138,98.6,Shortness of Breath,High,Cardiology
-27,Male,115,77,123,103.6,Body Pain,Medium,General Medicine
-77,Male,120,84,130,104.0,Body Pain,Medium,General Medicine
-88,Male,112,79,79,98.3,Skin Rash,Low,General Medicine
-45,Female,166,115,156,98.1,Palpitations,High,Cardiology
-59,Female,171,85,67,98.0,Slurred Speech,High,Neurology
-38,Female,118,73,60,98.6,Mild Headache,Low,General Medicine
-45,Female,125,78,78,99.0,Dizziness,Low,General Medicine
-40,Male,114,70,108,102.5,High Fever,Medium,General Medicine
-55,Female,114,70,74,98.7,Cough,Low,General Medicine
-44,Female,115,83,72,99.0,Dizziness,Low,General Medicine
-44,Female,125,78,87,99.0,Cough,Low,General Medicine
-87,Female,123,70,82,98.4,Mild Headache,Low,General Medicine
-67,Male,126,75,60,98.6,Mild Headache,Low,General Medicine
-45,Male,129,76,74,98.1,Dizziness,Low,General Medicine
-61,Female,125,85,121,101.4,High Fever,Medium,General Medicine
-30,Female,198,110,110,98.4,Chest Pain,High,Cardiology
-64,Male,125,80,83,98.6,Skin Rash,Low,General Medicine
-48,Male,127,75,117,105.0,Shivering,Medium,General Medicine
-61,Male,211,72,89,98.8,Severe Headache,High,Neurology
-31,Male,123,81,66,98.4,Joint Pain,Low,General Medicine
-87,Male,117,78,115,98.8,Difficulty Breathing,Medium,Pulmonology
-46,Female,115,84,80,98.4,Dizziness,Low,General Medicine
-74,Male,113,85,65,98.2,Mild Headache,Low,General Medicine
-70,Female,117,80,85,98.0,Joint Pain,Low,General Medicine
-32,Male,173,119,141,98.2,Shortness of Breath,High,Cardiology
-49,Female,117,81,64,98.4,Cough,Low,General Medicine
-40,Female,117,77,75,98.9,Mild Headache,Low,General Medicine
-21,Male,190,100,129,98.9,Chest Pain,High,Cardiology
-25,Male,123,76,73,98.1,Mild Headache,Low,General Medicine
-74,Female,123,77,112,104.8,Shivering,Medium,General Medicine
-67,Male,117,73,76,98.9,Joint Pain,Low,General Medicine
-89,Male,129,74,77,98.1,Mild Headache,Low,General Medicine
-38,Male,192,120,152,98.2,Palpitations,High,Cardiology
-35,Female,117,77,68,98.6,Joint Pain,Low,General Medicine
-70,Male,122,71,86,98.1,Skin Rash,Low,General Medicine
-65,Male,172,107,119,98.8,Shortness of Breath,High,Cardiology
-67,Male,121,77,73,99.0,Cough,Low,General Medicine
-61,Male,129,72,62,98.6,Mild Headache,Low,General Medicine
-46,Male,118,85,63,98.9,Skin Rash,Low,General Medicine
-78,Female,192,80,75,98.3,Slurred Speech,High,Neurology
-24,Female,125,85,108,103.2,Body Pain,Medium,General Medicine
-64,Female,197,117,140,98.1,Chest Pain,High,Cardiology
-60,Male,111,76,63,98.3,Mild Headache,Low,General Medicine
-61,Male,114,73,63,98.0,Skin Rash,Low,General Medicine
-82,Male,119,85,116,104.2,High Fever,Medium,General Medicine
-59,Female,214,73,69,98.3,Slurred Speech,High,Neurology
-66,Male,126,70,111,98.4,Difficulty Breathing,Medium,Pulmonology
-22,Female,111,78,85,98.9,Joint Pain,Low,General Medicine
-39,Female,113,78,104,98.8,Difficulty Breathing,Medium,Pulmonology
-63,Male,130,72,61,98.2,Mild Headache,Low,General Medicine
-89,Male,203,78,74,98.5,Severe Headache,High,Neurology
-71,Female,122,70,72,98.9,Skin Rash,Low,General Medicine
-47,Male,112,85,122,103.6,High Fever,Medium,General Medicine
-75,Male,123,78,72,98.8,Mild Headache,Low,General Medicine
-20,Male,115,73,124,103.9,Body Pain,Medium,General Medicine
-25,Male,113,74,61,98.1,Mild Headache,Low,General Medicine
-67,Male,176,102,155,98.7,Shortness of Breath,High,Cardiology
-79,Male,193,71,74,98.0,Severe Headache,High,Neurology
-48,Male,115,83,126,101.5,Shivering,Medium,General Medicine
-67,Female,110,83,109,101.5,Shivering,Medium,General Medicine
-53,Male,110,85,115,103.6,Shivering,Medium,General Medicine
-50,Male,110,71,101,104.0,Shivering,Medium,General Medicine
-77,Female,119,74,78,98.3,Skin Rash,Low,General Medicine
-30,Female,188,108,122,98.5,Shortness of Breath,High,Cardiology
-39,Male,111,79,112,98.2,Difficulty Breathing,Medium,Pulmonology
-36,Female,114,83,65,98.5,Dizziness,Low,General Medicine
-81,Male,115,71,77,98.2,Skin Rash,Low,General Medicine
-80,Female,120,71,73,98.8,Cough,Low,General Medicine
-45,Male,127,85,62,98.9,Joint Pain,Low,General Medicine
-75,Male,123,79,106,101.5,Body Pain,Medium,General Medicine
-79,Male,127,72,97,98.9,Difficulty Breathing,Medium,Pulmonology
-54,Male,172,112,143,98.7,Chest Pain,High,Cardiology
-56,Male,174,71,70,98.3,Numbness,High,Neurology
-54,Female,204,82,65,98.8,Severe Headache,High,Neurology
-24,Male,129,85,60,98.8,Mild Headache,Low,General Medicine
-18,Female,117,80,126,104.1,Shivering,Medium,General Medicine
-43,Male,164,106,156,99.0,Chest Pain,High,Cardiology
-86,Female,191,84,90,98.3,Numbness,High,Neurology
-45,Female,113,83,103,103.3,High Fever,Medium,General Medicine
-31,Female,114,82,110,98.8,Difficulty Breathing,Medium,Pulmonology
-64,Male,187,116,157,98.7,Chest Pain,High,Cardiology
-64,Female,175,112,144,98.7,Chest Pain,High,Cardiology
-30,Male,114,79,63,98.1,Skin Rash,Low,General Medicine
-70,Female,119,70,77,99.0,Cough,Low,General Medicine
-72,Male,122,77,69,98.7,Cough,Low,General Medicine
-72,Male,127,85,61,98.7,Dizziness,Low,General Medicine
-70,Male,167,105,157,98.9,Chest Pain,High,Cardiology
-49,Male,122,71,69,98.7,Skin Rash,Low,General Medicine
-48,Female,128,79,117,101.5,High Fever,Medium,General Medicine
-32,Female,125,76,103,98.5,Difficulty Breathing,Medium,Pulmonology
-41,Female,123,76,83,98.0,Skin Rash,Low,General Medicine
-43,Female,116,78,69,98.6,Cough,Low,General Medicine
-72,Female,118,77,61,99.0,Dizziness,Low,General Medicine
-79,Male,176,100,135,98.1,Palpitations,High,Cardiology
-55,Female,124,76,103,98.7,Difficulty Breathing,Medium,Pulmonology
-69,Female,128,79,83,98.8,Skin Rash,Low,General Medicine
-69,Male,120,81,129,101.4,Shivering,Medium,General Medicine
-51,Female,124,75,63,98.8,Cough,Low,General Medicine
-22,Female,128,77,89,98.4,Mild Headache,Low,General Medicine
-72,Male,124,84,107,103.2,High Fever,Medium,General Medicine
-42,Male,118,71,64,98.4,Mild Headache,Low,General Medicine
-79,Female,164,116,132,98.7,Shortness of Breath,High,Cardiology
-25,Male,118,79,71,98.8,Cough,Low,General Medicine
-72,Male,174,84,79,98.5,Slurred Speech,High,Neurology
-53,Male,116,72,120,104.3,Body Pain,Medium,General Medicine
-86,Male,119,78,113,101.9,Shivering,Medium,General Medicine
-51,Female,116,76,80,98.3,Joint Pain,Low,General Medicine
-60,Female,193,118,139,98.6,Chest Pain,High,Cardiology
-28,Female,121,71,65,98.4,Cough,Low,General Medicine
-73,Female,123,81,79,98.6,Joint Pain,Low,General Medicine
-30,Female,118,72,104,104.2,High Fever,Medium,General Medicine
-41,Male,128,83,90,98.4,Dizziness,Low,General Medicine
-60,Male,118,72,80,98.0,Cough,Low,General Medicine
-50,Female,123,79,114,101.9,Shivering,Medium,General Medicine
-63,Male,128,84,84,99.0,Skin Rash,Low,General Medicine
-65,Female,115,77,103,104.2,Shivering,Medium,General Medicine
-24,Female,160,107,157,98.0,Chest Pain,High,Cardiology
-75,Female,121,78,82,99.0,Mild Headache,Low,General Medicine
-75,Female,125,71,61,98.8,Cough,Low,General Medicine
-36,Male,188,119,136,98.8,Shortness of Breath,High,Cardiology
-54,Female,180,103,119,98.0,Palpitations,High,Cardiology
-79,Male,122,80,86,98.7,Mild Headache,Low,General Medicine
-56,Female,123,79,76,98.5,Skin Rash,Low,General Medicine
-56,Male,128,76,60,98.6,Mild Headache,Low,General Medicine
-41,Female,130,71,80,98.3,Mild Headache,Low,General Medicine
-87,Female,115,71,89,98.3,Mild Headache,Low,General Medicine
-59,Female,114,82,101,101.2,Shivering,Medium,General Medicine
-34,Female,120,79,103,104.1,Shivering,Medium,General Medicine
-32,Female,128,76,99,98.3,Difficulty Breathing,Medium,Pulmonology
-35,Male,111,71,78,98.3,Joint Pain,Low,General Medicine
-78,Male,122,82,106,104.9,Shivering,Medium,General Medicine
-71,Female,112,73,73,98.9,Skin Rash,Low,General Medicine
-31,Female,128,84,79,98.5,Skin Rash,Low,General Medicine
-52,Female,117,75,102,101.5,Shivering,Medium,General Medicine
-46,Male,129,70,69,98.0,Cough,Low,General Medicine
-26,Female,113,76,80,98.7,Cough,Low,General Medicine
-45,Female,111,76,101,103.5,High Fever,Medium,General Medicine
-45,Female,177,100,146,98.9,Palpitations,High,Cardiology
-22,Female,124,78,64,99.0,Dizziness,Low,General Medicine
-28,Female,126,83,66,98.9,Cough,Low,General Medicine
-26,Female,129,82,73,98.6,Skin Rash,Low,General Medicine
-84,Male,114,80,67,98.3,Dizziness,Low,General Medicine
-90,Male,120,70,112,102.8,Shivering,Medium,General Medicine
-27,Male,124,76,106,101.4,Body Pain,Medium,General Medicine
-50,Male,123,74,62,98.5,Joint Pain,Low,General Medicine
-84,Male,124,80,70,98.1,Mild Headache,Low,General Medicine
-40,Male,191,114,112,98.0,Chest Pain,High,Cardiology
-85,Female,171,116,154,98.5,Shortness of Breath,High,Cardiology
-89,Female,130,78,81,98.6,Joint Pain,Low,General Medicine
-26,Male,161,102,110,98.3,Chest Pain,High,Cardiology
-90,Male,118,73,63,98.2,Cough,Low,General Medicine
-56,Female,193,71,79,98.8,Numbness,High,Neurology
-30,Male,112,81,120,102.6,Body Pain,Medium,General Medicine
-77,Male,196,113,140,99.0,Shortness of Breath,High,Cardiology
-86,Female,128,85,86,98.0,Mild Headache,Low,General Medicine
-67,Female,174,73,68,98.4,Slurred Speech,High,Neurology
-48,Female,114,81,60,98.9,Mild Headache,Low,General Medicine
-80,Female,121,83,64,98.8,Cough,Low,General Medicine
-67,Male,113,72,61,98.9,Cough,Low,General Medicine
-86,Female,121,78,90,98.1,Mild Headache,Low,General Medicine
-53,Male,165,110,122,98.8,Chest Pain,High,Cardiology
-46,Male,194,108,117,98.6,Chest Pain,High,Cardiology
-86,Male,128,71,65,98.9,Mild Headache,Low,General Medicine
-74,Male,194,118,135,98.9,Chest Pain,High,Cardiology
-68,Female,210,70,89,98.8,Severe Headache,High,Neurology
-80,Female,125,72,115,103.0,Shivering,Medium,General Medicine
-58,Male,123,75,82,98.6,Cough,Low,General Medicine
-36,Female,114,83,60,98.7,Skin Rash,Low,General Medicine
-36,Female,121,72,86,98.2,Skin Rash,Low,General Medicine
-28,Female,110,74,74,98.5,Skin Rash,Low,General Medicine
-62,Male,121,84,63,98.6,Skin Rash,Low,General Medicine
-78,Male,122,70,96,98.9,Difficulty Breathing,Medium,Pulmonology
-83,Female,126,71,88,98.5,Cough,Low,General Medicine
-70,Male,119,82,123,103.8,Body Pain,Medium,General Medicine
-80,Male,181,72,67,98.4,Severe Headache,High,Neurology
-49,Male,176,118,152,98.6,Shortness of Breath,High,Cardiology
-83,Male,211,76,66,98.9,Numbness,High,Neurology
-72,Male,118,74,110,101.2,Shivering,Medium,General Medicine
-74,Male,192,105,125,98.7,Shortness of Breath,High,Cardiology
-53,Female,114,71,82,98.1,Skin Rash,Low,General Medicine
-88,Female,127,77,70,98.3,Joint Pain,Low,General Medicine
-37,Male,125,70,65,98.0,Cough,Low,General Medicine
-18,Male,120,83,68,98.8,Dizziness,Low,General Medicine
-80,Female,170,115,123,98.3,Shortness of Breath,High,Cardiology
-89,Female,180,85,78,98.3,Slurred Speech,High,Neurology
-30,Female,123,78,98,99.0,Difficulty Breathing,Medium,Pulmonology
-63,Female,207,71,68,98.5,Slurred Speech,High,Neurology
-70,Male,125,78,85,98.3,Cough,Low,General Medicine
-81,Female,173,73,79,98.2,Severe Headache,High,Neurology
-57,Female,113,71,68,98.6,Skin Rash,Low,General Medicine
-60,Male,114,78,84,98.3,Cough,Low,General Medicine
-46,Female,117,77,71,98.8,Mild Headache,Low,General Medicine
-63,Female,129,77,63,99.0,Cough,Low,General Medicine
-80,Male,120,83,129,103.3,High Fever,Medium,General Medicine
-87,Male,167,114,145,98.6,Palpitations,High,Cardiology
-64,Female,114,81,111,102.1,High Fever,Medium,General Medicine
-32,Male,200,108,153,98.3,Shortness of Breath,High,Cardiology
-70,Female,129,77,129,103.6,Body Pain,Medium,General Medicine
-33,Male,121,79,105,98.8,Difficulty Breathing,Medium,Pulmonology
-82,Female,193,83,78,98.2,Numbness,High,Neurology
-29,Male,172,111,112,98.7,Shortness of Breath,High,Cardiology
-84,Female,122,73,95,98.5,Difficulty Breathing,Medium,Pulmonology
-66,Male,113,74,105,98.2,Difficulty Breathing,Medium,Pulmonology
-78,Male,126,77,73,98.9,Dizziness,Low,General Medicine
-27,Female,175,116,116,99.0,Shortness of Breath,High,Cardiology
-31,Female,195,115,125,98.6,Chest Pain,High,Cardiology
-31,Male,128,76,62,98.2,Dizziness,Low,General Medicine
-30,Female,113,75,118,102.6,High Fever,Medium,General Medicine
-56,Male,113,84,62,98.9,Mild Headache,Low,General Medicine
-24,Female,112,85,66,98.5,Mild Headache,Low,General Medicine
-66,Female,120,80,119,102.9,High Fever,Medium,General Medicine
-72,Female,121,82,63,98.9,Joint Pain,Low,General Medicine
-88,Female,112,84,105,98.7,Difficulty Breathing,Medium,Pulmonology
-66,Male,126,83,89,98.3,Mild Headache,Low,General Medicine
-43,Female,118,73,101,98.5,Difficulty Breathing,Medium,Pulmonology
-79,Female,110,80,79,98.5,Dizziness,Low,General Medicine
-74,Female,193,103,118,98.8,Chest Pain,High,Cardiology
-28,Male,116,73,87,98.5,Dizziness,Low,General Medicine
-77,Female,172,83,73,98.9,Numbness,High,Neurology
-45,Male,112,73,103,98.4,Difficulty Breathing,Medium,Pulmonology
-82,Male,128,76,116,102.9,Shivering,Medium,General Medicine
-23,Male,124,74,90,98.3,Joint Pain,Low,General Medicine
-72,Female,112,81,70,98.7,Joint Pain,Low,General Medicine
-62,Female,217,71,67,98.5,Slurred Speech,High,Neurology
-70,Female,123,76,83,98.8,Cough,Low,General Medicine
-56,Female,111,78,67,98.7,Dizziness,Low,General Medicine
-63,Female,115,71,100,103.0,Body Pain,Medium,General Medicine
-88,Female,176,103,140,98.6,Chest Pain,High,Cardiology
-89,Male,115,85,105,101.5,Body Pain,Medium,General Medicine
-77,Female,113,85,75,98.9,Cough,Low,General Medicine
-57,Female,123,78,65,98.4,Cough,Low,General Medicine
-82,Female,130,76,70,98.7,Joint Pain,Low,General Medicine
-36,Male,111,74,104,102.5,Shivering,Medium,General Medicine
-40,Male,119,72,88,98.0,Mild Headache,Low,General Medicine
-78,Male,117,72,114,98.2,Difficulty Breathing,Medium,Pulmonology
-89,Female,113,82,107,98.5,Difficulty Breathing,Medium,Pulmonology
+Patient_ID,Age,Gender,Symptoms,Blood_Pressure_Systolic,Blood_Pressure_Diastolic,Heart_Rate,Temperature,Pre-Existing_Conditions,Risk_Level
+PT-10000,35,Other,"Vomiting, Dizziness",155,83,94,39.3,None,High
+PT-10001,73,Female,Muscle Ache,107,62,77,36.7,None,Low
+PT-10002,27,Other,Dizziness,144,82,111,38.3,Heart Disease,High
+PT-10003,62,Other,"Skin Rash, Muscle Ache",160,97,76,38.0,Asthma,Medium
+PT-10004,53,Female,"Fever, Joint Pain",134,65,103,38.4,None,High
+PT-10005,50,Female,"Fever, Nausea",133,72,63,38.6,Diabetes,High
+PT-10006,74,Other,Muscle Ache,159,61,115,37.4,Heart Disease,High
+PT-10007,18,Other,"Blurred Vision, Cough, Fever",131,88,89,36.9,None,Low
+PT-10008,82,Male,Fever,120,94,100,36.5,Asthma,Medium
+PT-10009,24,Other,"Abdominal Pain, Chest Pain",135,79,101,38.5,Hypertension,High
+PT-10010,42,Female,"Abdominal Pain, Muscle Ache, Vomiting",102,104,110,39.0,Diabetes,High
+PT-10011,86,Female,Cough,176,66,85,39.3,Diabetes,High
+PT-10012,38,Female,"Sore Throat, Cough",140,78,87,36.1,None,Low
+PT-10013,79,Female,"Sore Throat, Blurred Vision",162,81,106,38.9,None,High
+PT-10014,24,Other,"Blurred Vision, Chest Pain, Nausea",139,96,94,37.3,Asthma,Medium
+PT-10015,82,Female,Cough,132,70,116,36.4,Heart Disease,High
+PT-10016,34,Female,"Fatigue, Vomiting, Headache",116,69,85,38.8,None,High
+PT-10017,54,Female,"Vomiting, Cough",176,75,70,36.9,None,High
+PT-10018,87,Other,"Shortness of Breath, Dizziness, Sore Throat",164,85,100,37.2,None,High
+PT-10019,52,Other,"Sore Throat, Fatigue, Vomiting",161,86,119,37.4,Hypertension,High
+PT-10020,88,Other,"Joint Pain, Nausea",121,93,74,38.0,Diabetes,Medium
+PT-10021,23,Other,"Fever, Joint Pain, Vomiting",108,107,60,36.0,Hypertension,Low
+PT-10022,64,Male,Nausea,150,110,88,37.0,None,Medium
+PT-10023,60,Female,"Headache, Nausea, Fatigue",140,110,96,38.5,Diabetes,Medium
+PT-10024,53,Female,"Blurred Vision, Vomiting",105,60,108,37.8,None,High
+PT-10025,19,Male,"Dizziness, Headache, Shortness of Breath",142,87,74,39.2,Heart Disease,High
+PT-10026,48,Male,"Dizziness, Sore Throat",135,94,97,37.5,Heart Disease,Medium
+PT-10027,85,Male,"Nausea, Headache, Joint Pain",167,69,120,36.5,None,High
+PT-10028,31,Female,"Nausea, Vomiting",140,65,112,39.1,None,High
+PT-10029,32,Other,"Joint Pain, Dizziness, Nausea",132,70,61,37.9,Hypertension,Medium
+PT-10030,55,Other,Sore Throat,139,77,98,39.0,None,High
+PT-10031,26,Male,Shortness of Breath,104,83,118,36.9,Asthma,High
+PT-10032,42,Female,"Blurred Vision, Sore Throat",147,107,84,36.9,None,Medium
+PT-10033,86,Female,"Abdominal Pain, Fever, Sore Throat",116,102,99,38.5,None,Medium
+PT-10034,88,Male,Nausea,134,70,115,38.0,Diabetes,High
+PT-10035,51,Other,"Fever, Abdominal Pain",129,108,86,39.4,Asthma,High
+PT-10036,40,Female,"Joint Pain, Blurred Vision, Cough",155,82,71,38.9,Hypertension,High
+PT-10037,64,Female,"Joint Pain, Cough",117,90,71,39.1,None,High
+PT-10038,48,Female,"Joint Pain, Sore Throat",159,99,86,36.5,Diabetes,Medium
+PT-10039,28,Female,"Abdominal Pain, Headache, Chest Pain",179,61,64,38.7,None,High
+PT-10040,78,Other,Joint Pain,145,74,66,39.1,Asthma,High
+PT-10041,62,Female,"Nausea, Vomiting, Sore Throat",151,72,93,38.7,None,High
+PT-10042,54,Other,Skin Rash,126,105,110,37.1,None,High
+PT-10043,75,Female,Fatigue,136,60,66,36.2,None,Low
+PT-10044,51,Male,"Chest Pain, Skin Rash",134,81,101,39.2,None,High
+PT-10045,77,Male,"Shortness of Breath, Muscle Ache, Nausea",158,102,113,39.1,None,High
+PT-10046,35,Male,Dizziness,160,91,80,38.0,None,Medium
+PT-10047,50,Male,"Vomiting, Chest Pain",146,62,91,38.2,None,Medium
+PT-10048,29,Female,"Blurred Vision, Shortness of Breath",149,98,68,38.3,Heart Disease,Medium
+PT-10049,78,Other,"Nausea, Dizziness",166,68,117,38.1,Diabetes,High
+PT-10050,26,Male,"Sore Throat, Cough, Headache",121,60,84,37.8,None,Medium
+PT-10051,41,Other,"Joint Pain, Muscle Ache, Dizziness",138,93,112,36.5,Diabetes,High
+PT-10052,78,Female,Blurred Vision,155,95,110,39.3,Hypertension,High
+PT-10053,52,Male,"Fever, Skin Rash, Vomiting",106,107,99,36.7,Hypertension,Medium
+PT-10054,83,Male,"Skin Rash, Dizziness",100,88,69,37.7,Heart Disease,Medium
+PT-10055,26,Other,Joint Pain,104,97,113,39.0,Asthma,High
+PT-10056,23,Other,Sore Throat,104,66,66,38.8,Asthma,High
+PT-10057,25,Female,"Dizziness, Skin Rash, Joint Pain",170,109,79,37.7,None,High
+PT-10058,79,Male,Dizziness,105,98,106,37.9,Diabetes,High
+PT-10059,70,Female,"Skin Rash, Blurred Vision",119,72,66,37.6,Asthma,Medium
+PT-10060,70,Female,"Shortness of Breath, Fever",164,67,118,37.1,None,High
+PT-10061,26,Male,"Vomiting, Dizziness",171,73,91,39.2,None,High
+PT-10062,51,Male,Headache,158,88,101,37.8,Asthma,High
+PT-10063,22,Other,"Blurred Vision, Abdominal Pain, Joint Pain",163,88,76,39.0,Heart Disease,High
+PT-10064,75,Other,"Nausea, Fatigue, Abdominal Pain",140,63,117,37.9,Hypertension,High
+PT-10065,49,Male,Sore Throat,167,99,66,38.4,Diabetes,High
+PT-10066,67,Other,Dizziness,129,76,65,38.7,None,High
+PT-10067,78,Female,"Muscle Ache, Abdominal Pain",147,85,75,38.8,None,High
+PT-10068,83,Male,"Blurred Vision, Abdominal Pain, Cough",164,91,67,36.5,Heart Disease,High
+PT-10069,69,Male,"Fever, Nausea",150,94,96,38.2,None,Medium
+PT-10070,73,Male,"Headache, Joint Pain",154,77,83,36.1,Hypertension,Medium
+PT-10071,74,Male,"Nausea, Muscle Ache",163,107,119,37.2,None,High
+PT-10072,59,Male,Chest Pain,122,106,100,36.2,Asthma,Medium
+PT-10073,77,Other,"Vomiting, Fever",101,98,74,37.0,Heart Disease,Low
+PT-10074,73,Male,Skin Rash,172,103,69,36.4,Asthma,High
+PT-10075,21,Female,"Chest Pain, Headache",118,100,112,37.0,None,High
+PT-10076,41,Other,"Muscle Ache, Vomiting",180,78,79,36.4,Diabetes,High
+PT-10077,85,Female,Joint Pain,111,96,102,37.1,Heart Disease,High
+PT-10078,18,Female,"Abdominal Pain, Sore Throat, Cough",174,62,109,39.3,Asthma,High
+PT-10079,64,Other,"Chest Pain, Cough, Vomiting",147,88,112,36.9,Hypertension,High
+PT-10080,68,Male,"Blurred Vision, Shortness of Breath",153,63,114,36.5,Diabetes,High
+PT-10081,18,Other,Fever,148,108,85,38.0,Asthma,Medium
+PT-10082,31,Other,"Sore Throat, Shortness of Breath, Dizziness",152,101,95,37.5,None,Medium
+PT-10083,85,Male,"Fatigue, Shortness of Breath, Dizziness",120,87,62,36.1,Asthma,Low
+PT-10084,80,Female,"Sore Throat, Dizziness",176,106,67,37.1,Heart Disease,High
+PT-10085,89,Male,"Headache, Joint Pain, Fever",161,95,101,36.1,None,High
+PT-10086,79,Female,Headache,163,86,112,38.9,None,High
+PT-10087,42,Other,"Headache, Sore Throat",149,69,61,37.3,Asthma,Medium
+PT-10088,59,Male,"Skin Rash, Muscle Ache",112,108,89,36.9,Heart Disease,Low
+PT-10089,23,Female,Shortness of Breath,166,92,90,36.7,Diabetes,High
+PT-10090,79,Male,"Vomiting, Cough, Chest Pain",132,67,76,36.6,Hypertension,Low
+PT-10091,70,Other,"Muscle Ache, Vomiting, Skin Rash",177,90,98,38.8,Hypertension,High
+PT-10092,18,Female,"Vomiting, Chest Pain",112,61,102,39.2,None,High
+PT-10093,76,Female,Cough,157,102,98,37.4,None,Medium
+PT-10094,75,Female,Cough,146,76,72,36.7,Hypertension,Medium
+PT-10095,29,Male,"Fever, Dizziness, Cough",122,65,106,39.4,Heart Disease,High
+PT-10096,18,Male,"Abdominal Pain, Fatigue, Headache",154,101,80,37.4,None,Medium
+PT-10097,68,Other,Blurred Vision,140,99,74,37.7,Asthma,Medium
+PT-10098,76,Male,"Cough, Vomiting",130,92,112,39.2,Asthma,High
+PT-10099,60,Female,"Muscle Ache, Abdominal Pain, Sore Throat",152,75,70,36.7,None,Medium
+PT-10100,72,Female,"Blurred Vision, Dizziness",143,106,114,37.2,Diabetes,High
+PT-10101,37,Other,Headache,125,97,95,38.8,Diabetes,High
+PT-10102,86,Female,"Vomiting, Shortness of Breath",119,110,98,38.1,None,Medium
+PT-10103,36,Other,Blurred Vision,136,86,113,37.4,None,High
+PT-10104,58,Male,"Dizziness, Blurred Vision",119,67,64,38.6,None,High
+PT-10105,76,Male,Vomiting,125,82,93,37.1,Heart Disease,Medium
+PT-10106,78,Male,"Cough, Vomiting, Joint Pain",137,71,111,37.0,None,High
+PT-10107,71,Other,Dizziness,172,79,102,39.2,Diabetes,High
+PT-10108,35,Female,"Headache, Fatigue, Joint Pain",111,63,65,39.1,Asthma,High
+PT-10109,70,Other,"Sore Throat, Shortness of Breath, Muscle Ache",165,69,71,37.2,Diabetes,High
+PT-10110,24,Male,"Cough, Sore Throat, Vomiting",137,63,111,37.2,None,High
+PT-10111,44,Other,"Skin Rash, Cough, Vomiting",119,76,86,39.1,Diabetes,High
+PT-10112,83,Other,"Fever, Nausea, Blurred Vision",164,98,100,38.2,None,High
+PT-10113,78,Male,Dizziness,155,77,107,36.2,Diabetes,High
+PT-10114,81,Male,"Vomiting, Chest Pain",176,94,60,38.8,None,High
+PT-10115,67,Other,Nausea,141,88,77,36.3,None,Medium
+PT-10116,72,Male,"Abdominal Pain, Joint Pain, Nausea",131,74,120,38.7,Hypertension,High
+PT-10117,26,Male,"Headache, Chest Pain, Cough",112,71,117,38.8,None,High
+PT-10118,56,Other,Abdominal Pain,165,108,120,36.5,None,High
+PT-10119,74,Female,"Skin Rash, Vomiting",131,71,112,36.6,Asthma,High
+PT-10120,35,Other,Chest Pain,132,108,87,37.8,Heart Disease,Medium
+PT-10121,88,Female,"Skin Rash, Shortness of Breath",100,85,62,37.6,Heart Disease,Medium
+PT-10122,26,Female,Cough,156,85,116,38.7,Hypertension,High
+PT-10123,55,Other,Skin Rash,151,108,98,38.1,None,Medium
+PT-10124,67,Male,"Shortness of Breath, Fever, Blurred Vision",162,62,102,37.9,None,High
+PT-10125,68,Other,"Dizziness, Cough",130,85,87,38.8,Diabetes,High
+PT-10126,90,Male,"Abdominal Pain, Muscle Ache, Vomiting",104,71,74,39.5,None,High
+PT-10127,32,Other,"Muscle Ache, Dizziness",173,65,69,36.8,Asthma,High
+PT-10128,46,Other,"Abdominal Pain, Fever, Dizziness",161,71,90,39.4,Asthma,High
+PT-10129,50,Other,Joint Pain,109,87,110,37.8,Asthma,High
+PT-10130,36,Female,"Fever, Dizziness",119,85,80,36.3,None,Low
+PT-10131,40,Male,"Blurred Vision, Dizziness, Fatigue",134,108,98,37.6,None,Medium
+PT-10132,46,Female,"Sore Throat, Muscle Ache, Chest Pain",119,80,99,38.2,None,Medium
+PT-10133,52,Female,Cough,138,101,84,38.9,Asthma,High
+PT-10134,40,Female,Joint Pain,165,105,96,37.0,None,High
+PT-10135,54,Female,"Joint Pain, Muscle Ache",123,106,106,39.1,Asthma,High
+PT-10136,42,Other,"Dizziness, Vomiting, Cough",107,103,76,36.5,Asthma,Low
+PT-10137,85,Male,Headache,150,72,100,37.5,Heart Disease,Medium
+PT-10138,20,Male,"Skin Rash, Fatigue, Sore Throat",126,93,110,38.4,None,High
+PT-10139,24,Female,"Muscle Ache, Nausea, Skin Rash",131,102,99,36.8,Heart Disease,Medium
+PT-10140,47,Male,Cough,118,74,74,38.1,None,Medium
+PT-10141,46,Other,"Shortness of Breath, Cough",149,105,73,38.9,None,High
+PT-10142,31,Male,Sore Throat,175,67,63,36.5,None,High
+PT-10143,63,Other,"Blurred Vision, Cough, Sore Throat",155,80,115,36.4,None,High
+PT-10144,28,Female,"Joint Pain, Shortness of Breath",119,60,101,37.3,Heart Disease,High
+PT-10145,85,Female,"Dizziness, Abdominal Pain",178,88,110,38.7,Hypertension,High
+PT-10146,25,Female,"Nausea, Skin Rash, Blurred Vision",166,79,107,38.4,None,High
+PT-10147,22,Male,"Vomiting, Fever",166,64,93,37.7,Hypertension,High
+PT-10148,90,Female,"Vomiting, Skin Rash",164,61,61,37.9,Diabetes,High
+PT-10149,88,Female,Sore Throat,159,101,92,38.6,None,High
+PT-10150,34,Other,"Skin Rash, Vomiting",158,80,89,37.0,Diabetes,Medium
+PT-10151,70,Other,"Shortness of Breath, Chest Pain",137,91,104,37.3,None,High
+PT-10152,43,Other,Sore Throat,128,91,114,36.5,None,High
+PT-10153,66,Male,"Dizziness, Joint Pain, Abdominal Pain",168,64,68,39.2,Asthma,High
+PT-10154,78,Male,"Fever, Nausea",109,61,119,36.3,None,High
+PT-10155,54,Other,Shortness of Breath,133,72,87,38.1,Diabetes,Medium
+PT-10156,59,Other,Vomiting,130,65,84,38.3,Asthma,Medium
+PT-10157,64,Other,"Abdominal Pain, Fatigue, Dizziness",154,101,72,36.1,None,Medium
+PT-10158,51,Other,Blurred Vision,126,86,72,36.2,Asthma,Low
+PT-10159,44,Female,"Abdominal Pain, Joint Pain, Vomiting",170,64,104,36.9,Heart Disease,High
+PT-10160,85,Male,"Skin Rash, Abdominal Pain, Sore Throat",113,101,84,36.2,None,Low
+PT-10161,19,Male,"Dizziness, Abdominal Pain, Vomiting",100,71,73,38.9,None,High
+PT-10162,76,Other,"Nausea, Blurred Vision, Cough",105,84,66,36.2,Heart Disease,Low
+PT-10163,48,Female,"Shortness of Breath, Vomiting",124,70,104,37.7,Diabetes,High
+PT-10164,68,Male,Shortness of Breath,177,81,114,36.6,Asthma,High
+PT-10165,85,Other,"Nausea, Shortness of Breath, Muscle Ache",160,79,117,37.8,Diabetes,High
+PT-10166,22,Male,"Blurred Vision, Headache, Dizziness",135,67,107,37.2,Diabetes,High
+PT-10167,77,Male,Cough,105,60,67,37.5,None,Low
+PT-10168,23,Male,Nausea,152,72,90,39.1,Hypertension,High
+PT-10169,64,Female,"Cough, Sore Throat",147,85,102,39.3,Hypertension,High
+PT-10170,57,Female,"Headache, Blurred Vision, Shortness of Breath",177,78,84,38.7,Hypertension,High
+PT-10171,18,Other,"Abdominal Pain, Cough",153,92,61,36.2,None,Medium
+PT-10172,38,Other,"Abdominal Pain, Nausea, Dizziness",136,95,87,37.1,Hypertension,Low
+PT-10173,57,Male,Dizziness,169,81,103,36.9,None,High
+PT-10174,44,Other,Headache,154,99,77,38.4,Heart Disease,Medium
+PT-10175,88,Female,Sore Throat,125,68,87,38.0,None,Medium
+PT-10176,62,Other,"Fever, Muscle Ache, Dizziness",161,93,100,37.2,Diabetes,High
+PT-10177,35,Female,Cough,102,64,80,38.2,None,Medium
+PT-10178,32,Other,"Blurred Vision, Shortness of Breath",112,71,84,38.4,Diabetes,Medium
+PT-10179,69,Other,"Joint Pain, Muscle Ache, Cough",149,65,74,36.7,None,Medium
+PT-10180,48,Male,Abdominal Pain,143,81,75,38.4,Hypertension,Medium
+PT-10181,53,Male,"Muscle Ache, Fatigue",103,73,98,38.5,None,Medium
+PT-10182,85,Female,"Chest Pain, Headache, Vomiting",118,98,106,38.3,None,High
+PT-10183,60,Other,"Shortness of Breath, Cough",122,60,97,36.4,None,Medium
+PT-10184,54,Other,Fever,179,86,108,38.6,Heart Disease,High
+PT-10185,18,Male,"Nausea, Cough, Shortness of Breath",155,84,84,38.9,Heart Disease,High
+PT-10186,20,Other,Shortness of Breath,153,107,97,39.2,Asthma,High
+PT-10187,22,Male,"Abdominal Pain, Headache",170,105,119,38.0,Asthma,High
+PT-10188,80,Other,Fatigue,160,99,80,39.4,Hypertension,High
+PT-10189,47,Male,"Blurred Vision, Headache, Vomiting",122,74,88,37.4,Asthma,Low
+PT-10190,43,Male,Chest Pain,121,61,76,39.3,Diabetes,High
+PT-10191,71,Male,"Joint Pain, Skin Rash",166,81,84,39.3,None,High
+PT-10192,24,Male,"Skin Rash, Abdominal Pain",155,107,89,39.2,None,High
+PT-10193,83,Male,"Skin Rash, Chest Pain, Cough",136,63,92,38.8,None,High
+PT-10194,41,Other,"Blurred Vision, Skin Rash",151,71,64,37.8,Hypertension,Medium
+PT-10195,30,Male,"Chest Pain, Blurred Vision",110,90,90,38.0,None,Medium
+PT-10196,85,Other,"Shortness of Breath, Vomiting",120,75,65,36.9,Diabetes,Low
+PT-10197,76,Male,"Sore Throat, Abdominal Pain",167,79,74,37.8,Diabetes,High
+PT-10198,70,Other,Cough,142,98,110,38.1,None,High
+PT-10199,39,Male,Joint Pain,103,90,77,38.0,Heart Disease,Medium
+PT-10200,47,Other,Skin Rash,175,92,94,36.3,None,High
+PT-10201,25,Other,"Blurred Vision, Chest Pain",172,99,103,37.0,None,High
+PT-10202,26,Other,"Sore Throat, Vomiting",104,74,92,38.2,Heart Disease,Medium
+PT-10203,83,Female,"Fever, Fatigue, Shortness of Breath",172,81,78,37.7,None,High
+PT-10204,88,Male,"Cough, Fever, Blurred Vision",141,107,87,39.4,Hypertension,High
+PT-10205,51,Female,"Cough, Headache",102,68,116,38.5,None,High
+PT-10206,35,Female,"Muscle Ache, Cough, Sore Throat",148,108,101,37.7,None,High
+PT-10207,86,Male,"Sore Throat, Joint Pain, Chest Pain",177,66,69,36.1,Asthma,High
+PT-10208,24,Female,Headache,152,85,117,37.9,Hypertension,High
+PT-10209,32,Male,"Fatigue, Chest Pain, Skin Rash",167,87,98,36.8,None,High
+PT-10210,33,Other,Muscle Ache,108,82,120,36.5,Asthma,High
+PT-10211,51,Male,"Cough, Joint Pain",175,102,90,36.3,Heart Disease,High
+PT-10212,81,Other,"Muscle Ache, Shortness of Breath",135,99,73,39.1,Diabetes,High
+PT-10213,57,Other,Vomiting,175,106,92,37.3,None,High
+PT-10214,36,Other,"Joint Pain, Cough, Fatigue",147,69,84,39.2,Heart Disease,High
+PT-10215,77,Other,"Skin Rash, Cough, Headache",151,63,61,36.6,None,Medium
+PT-10216,26,Female,Fever,125,62,68,39.1,None,High
+PT-10217,81,Male,"Vomiting, Fatigue, Sore Throat",135,79,102,36.2,Asthma,High
+PT-10218,42,Male,"Blurred Vision, Headache, Shortness of Breath",122,76,76,38.7,Hypertension,High
+PT-10219,71,Male,"Dizziness, Joint Pain",122,86,114,38.2,None,High
+PT-10220,53,Other,"Fever, Nausea, Chest Pain",165,69,69,37.8,Heart Disease,High
+PT-10221,54,Female,"Sore Throat, Cough",162,76,100,38.9,None,High
+PT-10222,35,Male,"Headache, Joint Pain",116,105,94,36.9,Heart Disease,Medium
+PT-10223,85,Female,"Blurred Vision, Shortness of Breath",177,78,113,37.6,None,High
+PT-10224,21,Other,"Muscle Ache, Cough, Sore Throat",125,61,98,38.1,Hypertension,Medium
+PT-10225,56,Male,Shortness of Breath,168,100,63,37.4,None,High
+PT-10226,50,Female,"Fever, Skin Rash",167,96,111,38.2,Diabetes,High
+PT-10227,65,Other,"Headache, Chest Pain",180,78,118,38.9,Hypertension,High
+PT-10228,31,Male,"Cough, Joint Pain",162,109,81,37.5,Hypertension,High
+PT-10229,50,Other,Shortness of Breath,133,85,87,37.7,Hypertension,Medium
+PT-10230,83,Other,"Vomiting, Dizziness",138,107,76,36.4,Hypertension,Low
+PT-10231,18,Other,"Joint Pain, Headache",137,87,60,38.1,Heart Disease,Medium
+PT-10232,54,Other,Chest Pain,120,74,68,38.0,None,Medium
+PT-10233,77,Male,Joint Pain,120,91,112,38.4,None,High
+PT-10234,66,Other,"Skin Rash, Headache, Muscle Ache",125,102,69,39.4,Heart Disease,High
+PT-10235,67,Male,"Vomiting, Fever, Chest Pain",139,107,106,39.5,None,High
+PT-10236,79,Female,"Muscle Ache, Joint Pain, Fever",145,92,93,38.7,Heart Disease,High
+PT-10237,86,Male,"Dizziness, Vomiting",116,109,87,38.1,None,Medium
+PT-10238,47,Female,"Skin Rash, Sore Throat",123,104,70,38.9,None,High
+PT-10239,65,Other,"Chest Pain, Muscle Ache, Cough",144,67,120,38.9,Hypertension,High
+PT-10240,44,Female,"Chest Pain, Skin Rash, Dizziness",126,98,112,36.8,None,High
+PT-10241,81,Female,Vomiting,105,100,112,36.4,None,High
+PT-10242,64,Female,"Joint Pain, Chest Pain, Dizziness",140,98,111,36.3,None,High
+PT-10243,71,Female,"Blurred Vision, Fatigue, Vomiting",140,106,61,38.5,Diabetes,Medium
+PT-10244,19,Male,"Cough, Abdominal Pain, Blurred Vision",117,107,77,36.1,Heart Disease,Low
+PT-10245,83,Male,"Headache, Vomiting",151,90,63,39.0,Heart Disease,High
+PT-10246,61,Female,"Abdominal Pain, Sore Throat",164,101,106,38.0,None,High
+PT-10247,47,Female,"Blurred Vision, Nausea, Headache",118,97,109,39.4,Diabetes,High
+PT-10248,61,Female,Sore Throat,171,110,79,37.4,None,High
+PT-10249,88,Other,Abdominal Pain,175,82,78,37.1,Diabetes,High
+PT-10250,47,Female,"Dizziness, Joint Pain, Nausea",127,90,100,37.4,None,Medium
+PT-10251,75,Male,"Abdominal Pain, Shortness of Breath, Sore Throat",154,71,106,37.8,Heart Disease,High
+PT-10252,32,Other,Headache,100,74,84,37.5,None,Low
+PT-10253,57,Other,Fatigue,126,86,119,39.2,Hypertension,High
+PT-10254,42,Other,"Dizziness, Shortness of Breath, Sore Throat",149,75,78,38.6,None,High
+PT-10255,44,Other,"Joint Pain, Shortness of Breath, Muscle Ache",104,87,77,38.1,Heart Disease,Medium
+PT-10256,50,Male,"Nausea, Shortness of Breath, Fever",151,91,62,39.3,None,High
+PT-10257,26,Male,"Blurred Vision, Chest Pain, Shortness of Breath",146,86,115,36.8,Asthma,High
+PT-10258,22,Other,Chest Pain,178,109,116,37.2,None,High
+PT-10259,88,Male,"Dizziness, Abdominal Pain, Cough",152,65,106,36.5,None,High
+PT-10260,36,Male,"Shortness of Breath, Fatigue, Dizziness",106,90,76,38.3,Asthma,Medium
+PT-10261,27,Other,"Chest Pain, Joint Pain, Nausea",136,89,118,36.2,Heart Disease,High
+PT-10262,43,Male,Chest Pain,163,87,101,36.7,None,High
+PT-10263,74,Female,Vomiting,180,71,83,39.0,Hypertension,High
+PT-10264,55,Other,"Skin Rash, Shortness of Breath, Chest Pain",119,82,77,39.4,None,High
+PT-10265,53,Other,Abdominal Pain,162,61,109,38.3,Heart Disease,High
+PT-10266,84,Other,Vomiting,152,74,80,39.1,None,High
+PT-10267,65,Female,"Blurred Vision, Fatigue",114,90,99,36.3,None,Medium
+PT-10268,22,Male,"Chest Pain, Sore Throat",125,88,113,37.3,None,High
+PT-10269,53,Female,"Nausea, Shortness of Breath, Headache",180,78,61,36.1,Asthma,High
+PT-10270,68,Other,"Nausea, Chest Pain, Headache",107,104,83,37.6,None,Medium
+PT-10271,42,Other,"Cough, Headache, Skin Rash",169,94,99,39.5,Asthma,High
+PT-10272,60,Male,"Cough, Chest Pain",120,98,111,38.0,Heart Disease,High
+PT-10273,66,Other,"Blurred Vision, Joint Pain, Vomiting",144,75,89,38.8,Hypertension,High
+PT-10274,85,Other,"Muscle Ache, Headache, Skin Rash",121,72,64,38.1,None,Medium
+PT-10275,20,Other,Blurred Vision,163,93,109,38.9,Asthma,High
+PT-10276,35,Other,Abdominal Pain,107,89,102,36.6,Asthma,High
+PT-10277,89,Male,"Fever, Cough, Dizziness",126,89,79,38.3,Heart Disease,Medium
+PT-10278,54,Male,Joint Pain,136,71,104,37.4,Heart Disease,High
+PT-10279,23,Male,"Vomiting, Headache, Joint Pain",148,109,96,37.4,Diabetes,Medium
+PT-10280,55,Male,"Joint Pain, Chest Pain, Nausea",113,74,62,38.9,Heart Disease,High
+PT-10281,56,Female,Muscle Ache,177,84,72,36.8,Hypertension,High
+PT-10282,60,Other,"Vomiting, Chest Pain",109,100,72,38.9,Hypertension,High
+PT-10283,64,Male,"Joint Pain, Fatigue",179,84,84,38.8,Hypertension,High
+PT-10284,68,Male,Joint Pain,111,63,102,38.5,Hypertension,High
+PT-10285,32,Male,"Dizziness, Chest Pain, Headache",108,79,67,37.7,Hypertension,Medium
+PT-10286,74,Other,"Muscle Ache, Headache, Nausea",159,106,65,39.3,Diabetes,High
+PT-10287,44,Female,Skin Rash,101,108,61,36.5,Diabetes,Low
+PT-10288,56,Other,"Muscle Ache, Dizziness",163,77,73,36.7,None,High
+PT-10289,78,Female,"Skin Rash, Fatigue",109,108,91,37.1,Asthma,Medium
+PT-10290,59,Female,Fatigue,100,69,93,38.8,None,High
+PT-10291,57,Other,"Nausea, Chest Pain, Fatigue",122,107,87,36.8,Diabetes,Low
+PT-10292,37,Female,"Joint Pain, Fatigue, Muscle Ache",157,73,62,38.9,Hypertension,High
+PT-10293,64,Female,Fatigue,174,85,109,36.3,None,High
+PT-10294,79,Female,"Fatigue, Sore Throat, Dizziness",165,87,67,39.4,Asthma,High
+PT-10295,37,Other,"Joint Pain, Abdominal Pain",161,88,97,38.9,None,High
+PT-10296,24,Male,"Cough, Sore Throat, Chest Pain",125,80,101,38.3,Heart Disease,High
+PT-10297,74,Other,"Joint Pain, Blurred Vision, Headache",134,77,91,37.5,None,Medium
+PT-10298,83,Female,"Muscle Ache, Fever, Dizziness",172,69,87,37.0,Asthma,High
+PT-10299,45,Other,"Chest Pain, Joint Pain",109,67,89,36.7,Diabetes,Low
+PT-10300,70,Female,Blurred Vision,113,71,95,36.5,None,Medium
+PT-10301,80,Female,"Fever, Shortness of Breath, Headache",137,90,102,38.9,Diabetes,High
+PT-10302,27,Other,"Joint Pain, Vomiting, Nausea",112,97,105,38.0,Asthma,High
+PT-10303,81,Other,"Fever, Abdominal Pain, Blurred Vision",126,100,95,38.9,None,High
+PT-10304,23,Other,"Skin Rash, Cough",148,82,78,39.0,None,High
+PT-10305,78,Female,"Fatigue, Chest Pain, Fever",134,64,90,38.3,Heart Disease,Medium
+PT-10306,42,Female,Vomiting,159,108,63,36.4,None,Medium
+PT-10307,52,Female,Abdominal Pain,154,100,61,39.4,Diabetes,High
+PT-10308,46,Male,"Sore Throat, Fatigue",122,65,77,38.6,None,High
+PT-10309,36,Male,Sore Throat,133,90,119,37.1,Diabetes,High
+PT-10310,58,Female,"Cough, Blurred Vision, Muscle Ache",153,105,108,38.1,Hypertension,High
+PT-10311,46,Male,"Muscle Ache, Joint Pain",158,89,82,39.3,None,High
+PT-10312,36,Female,Dizziness,145,64,105,39.3,Heart Disease,High
+PT-10313,27,Male,Nausea,152,97,119,36.4,Diabetes,High
+PT-10314,53,Other,"Shortness of Breath, Headache, Joint Pain",126,87,83,38.0,Diabetes,Medium
+PT-10315,90,Female,"Chest Pain, Blurred Vision",168,62,78,38.5,Diabetes,High
+PT-10316,62,Female,Skin Rash,146,88,115,39.5,Hypertension,High
+PT-10317,37,Female,Abdominal Pain,105,104,114,39.3,Heart Disease,High
+PT-10318,82,Female,Skin Rash,150,101,111,36.9,None,High
+PT-10319,20,Other,"Skin Rash, Nausea, Chest Pain",170,77,80,37.5,None,High
+PT-10320,55,Male,Fatigue,112,67,101,39.0,None,High
+PT-10321,65,Other,"Blurred Vision, Abdominal Pain",137,70,70,36.1,Asthma,Low
+PT-10322,57,Other,Sore Throat,109,63,113,36.7,Asthma,High
+PT-10323,31,Other,"Chest Pain, Shortness of Breath",119,106,99,37.2,None,Medium
+PT-10324,49,Female,"Sore Throat, Dizziness, Cough",113,74,86,37.9,None,Medium
+PT-10325,62,Male,"Fever, Headache, Blurred Vision",118,96,64,37.7,Heart Disease,Medium
+PT-10326,53,Other,"Skin Rash, Sore Throat, Shortness of Breath",157,108,87,36.9,Asthma,Medium
+PT-10327,28,Male,Chest Pain,127,106,118,36.6,Diabetes,High
+PT-10328,81,Female,"Nausea, Fatigue, Chest Pain",168,93,82,36.3,Heart Disease,High
+PT-10329,54,Female,Sore Throat,143,72,90,36.1,None,Medium
+PT-10330,82,Female,Fever,120,102,117,36.5,None,High
+PT-10331,51,Other,"Joint Pain, Skin Rash, Headache",118,102,67,38.0,None,Medium
+PT-10332,79,Female,"Fever, Nausea, Sore Throat",112,92,118,37.0,Asthma,High
+PT-10333,22,Other,"Dizziness, Joint Pain, Muscle Ache",140,90,61,36.8,Hypertension,Low
+PT-10334,74,Female,Chest Pain,143,86,67,36.1,Hypertension,Medium
+PT-10335,56,Female,"Muscle Ache, Cough",165,110,63,36.4,Hypertension,High
+PT-10336,89,Male,"Sore Throat, Joint Pain, Dizziness",122,70,76,39.2,Heart Disease,High
+PT-10337,49,Male,"Cough, Headache, Fever",174,101,86,36.4,None,High
+PT-10338,78,Male,Joint Pain,163,103,88,36.6,Diabetes,High
+PT-10339,18,Male,"Sore Throat, Cough, Skin Rash",161,86,94,39.1,None,High
+PT-10340,73,Male,"Joint Pain, Chest Pain, Headache",124,103,77,38.3,Hypertension,Medium
+PT-10341,74,Male,Dizziness,169,99,91,37.6,Diabetes,High
+PT-10342,80,Other,"Cough, Muscle Ache",116,64,74,38.8,None,High
+PT-10343,64,Male,"Headache, Blurred Vision",149,71,73,38.3,None,Medium
+PT-10344,82,Female,"Joint Pain, Chest Pain",152,90,73,36.1,None,Medium
+PT-10345,67,Male,Muscle Ache,107,98,113,37.4,None,High
+PT-10346,88,Male,"Shortness of Breath, Vomiting, Joint Pain",164,61,69,37.2,Asthma,High
+PT-10347,83,Male,Dizziness,106,72,104,37.7,Asthma,High
+PT-10348,40,Male,Headache,140,61,107,37.9,None,High
+PT-10349,56,Male,"Skin Rash, Fatigue, Cough",176,90,94,38.4,Diabetes,High
+PT-10350,38,Female,Skin Rash,155,70,73,36.1,Hypertension,Medium
+PT-10351,58,Other,"Abdominal Pain, Skin Rash",168,92,89,38.4,Asthma,High
+PT-10352,60,Male,Nausea,178,98,107,39.4,Heart Disease,High
+PT-10353,26,Female,"Abdominal Pain, Cough, Headache",148,70,106,37.3,Hypertension,High
+PT-10354,33,Other,"Skin Rash, Shortness of Breath, Fever",142,77,84,36.6,Heart Disease,Medium
+PT-10355,64,Male,Blurred Vision,145,89,112,39.5,Asthma,High
+PT-10356,58,Male,Chest Pain,115,69,90,38.2,Hypertension,Medium
+PT-10357,65,Female,"Vomiting, Fatigue",114,106,120,37.5,Hypertension,High
+PT-10358,90,Female,"Dizziness, Nausea",125,61,66,39.1,None,High
+PT-10359,58,Female,"Dizziness, Skin Rash",124,106,108,37.4,None,High
+PT-10360,45,Other,Cough,146,89,93,38.9,None,High
+PT-10361,27,Male,Joint Pain,161,103,75,38.0,Hypertension,High
+PT-10362,51,Female,"Dizziness, Fatigue, Shortness of Breath",124,76,95,38.6,Asthma,High
+PT-10363,47,Male,Vomiting,116,79,106,39.4,None,High
+PT-10364,63,Male,"Headache, Cough, Blurred Vision",105,68,82,36.4,None,Low
+PT-10365,72,Male,Joint Pain,166,87,89,38.3,None,High
+PT-10366,38,Male,"Vomiting, Muscle Ache",167,87,103,36.6,Heart Disease,High
+PT-10367,89,Male,"Dizziness, Sore Throat, Muscle Ache",116,80,86,36.1,Asthma,Low
+PT-10368,73,Male,"Fever, Headache, Cough",173,68,119,38.0,Hypertension,High
+PT-10369,89,Female,Fatigue,175,83,60,37.2,None,High
+PT-10370,22,Male,Nausea,103,108,71,37.0,Hypertension,Low
+PT-10371,85,Female,Shortness of Breath,169,64,116,36.7,None,High
+PT-10372,27,Female,Chest Pain,145,89,68,38.5,None,Medium
+PT-10373,42,Female,Blurred Vision,156,77,96,39.2,Diabetes,High
+PT-10374,44,Female,Fatigue,126,107,96,36.9,None,Medium
+PT-10375,23,Other,"Blurred Vision, Abdominal Pain",106,105,79,37.1,Asthma,Low
+PT-10376,61,Female,"Joint Pain, Sore Throat",108,104,61,36.1,None,Low
+PT-10377,77,Female,"Vomiting, Joint Pain, Blurred Vision",107,94,81,36.4,Heart Disease,Low
+PT-10378,37,Female,"Dizziness, Sore Throat",115,98,80,38.2,Diabetes,Medium
+PT-10379,46,Female,"Dizziness, Sore Throat, Nausea",145,106,89,38.4,Heart Disease,Medium
+PT-10380,80,Female,"Blurred Vision, Muscle Ache",142,76,76,38.1,Hypertension,Medium
+PT-10381,24,Male,Fever,149,60,115,36.6,Heart Disease,High
+PT-10382,21,Other,"Sore Throat, Joint Pain, Fatigue",123,110,113,37.7,None,High
+PT-10383,61,Other,Abdominal Pain,164,76,94,37.0,None,High
+PT-10384,36,Other,"Fever, Dizziness",137,81,78,37.9,Diabetes,Medium
+PT-10385,88,Other,Cough,148,76,98,38.5,Asthma,Medium
+PT-10386,75,Male,"Blurred Vision, Vomiting",150,63,119,37.1,None,High
+PT-10387,80,Female,"Cough, Vomiting, Shortness of Breath",178,81,106,38.8,Heart Disease,High
+PT-10388,72,Female,"Skin Rash, Chest Pain, Fever",100,77,113,38.0,Diabetes,High
+PT-10389,68,Female,"Fever, Vomiting",141,70,100,38.2,None,Medium
+PT-10390,40,Male,"Shortness of Breath, Fatigue, Blurred Vision",143,108,116,37.0,None,High
+PT-10391,60,Male,"Muscle Ache, Cough",110,65,116,36.6,Asthma,High
+PT-10392,43,Female,"Headache, Abdominal Pain",101,63,91,36.8,None,Medium
+PT-10393,72,Female,Muscle Ache,150,103,97,36.8,None,Medium
+PT-10394,59,Other,"Skin Rash, Chest Pain, Fever",119,104,76,36.4,None,Low
+PT-10395,29,Male,"Cough, Nausea",109,75,117,37.3,Diabetes,High
+PT-10396,71,Male,"Sore Throat, Skin Rash, Vomiting",118,94,67,36.7,None,Low
+PT-10397,70,Other,Vomiting,173,108,70,36.3,Heart Disease,High
+PT-10398,18,Male,"Blurred Vision, Muscle Ache, Fever",143,72,73,37.7,None,Medium
+PT-10399,47,Male,"Skin Rash, Fever, Cough",134,79,80,37.6,Hypertension,Medium
+PT-10400,55,Other,Blurred Vision,141,107,78,38.9,None,High
+PT-10401,69,Other,"Headache, Muscle Ache",128,93,69,36.3,Diabetes,Low
+PT-10402,23,Other,"Fever, Shortness of Breath, Headache",131,73,118,38.0,None,High
+PT-10403,53,Female,"Skin Rash, Shortness of Breath, Headache",125,97,100,37.2,Asthma,Medium
+PT-10404,35,Female,Shortness of Breath,145,64,120,36.9,None,High
+PT-10405,24,Male,Skin Rash,177,95,117,36.3,Diabetes,High
+PT-10406,90,Male,"Sore Throat, Skin Rash, Dizziness",180,98,82,38.4,Heart Disease,High
+PT-10407,87,Female,Shortness of Breath,160,60,115,39.0,None,High
+PT-10408,38,Male,"Chest Pain, Fever",141,90,66,39.4,Hypertension,High
+PT-10409,75,Female,"Fever, Cough",161,64,89,36.4,Hypertension,High
+PT-10410,32,Other,"Skin Rash, Fever",166,61,72,37.2,None,High
+PT-10411,33,Female,"Skin Rash, Fatigue, Sore Throat",155,101,80,38.6,Asthma,High
+PT-10412,67,Male,"Nausea, Fever, Abdominal Pain",146,105,77,38.8,Diabetes,High
+PT-10413,23,Male,"Joint Pain, Cough",108,83,100,39.4,None,High
+PT-10414,64,Other,Fever,173,98,61,38.3,None,High
+PT-10415,84,Female,"Abdominal Pain, Sore Throat",145,109,73,36.5,Asthma,Medium
+PT-10416,33,Female,Abdominal Pain,120,84,119,38.3,Heart Disease,High
+PT-10417,79,Other,"Fever, Shortness of Breath, Dizziness",106,98,83,39.4,None,High
+PT-10418,60,Male,"Sore Throat, Joint Pain",177,69,102,38.6,Heart Disease,High
+PT-10419,64,Other,"Shortness of Breath, Joint Pain, Muscle Ache",102,103,75,36.1,None,Low
+PT-10420,56,Male,Muscle Ache,101,87,103,37.6,Hypertension,High
+PT-10421,75,Male,Dizziness,164,79,102,38.0,Asthma,High
+PT-10422,78,Male,Dizziness,138,78,113,36.9,None,High
+PT-10423,19,Male,"Dizziness, Sore Throat",146,62,66,39.5,Diabetes,High
+PT-10424,59,Other,"Sore Throat, Nausea, Blurred Vision",123,89,74,36.6,Hypertension,Low
+PT-10425,24,Female,"Muscle Ache, Fever",171,63,61,36.7,Diabetes,High
+PT-10426,39,Female,"Sore Throat, Fever",122,65,95,36.7,None,Medium
+PT-10427,61,Male,Dizziness,149,94,76,37.8,Asthma,Medium
+PT-10428,55,Female,"Muscle Ache, Headache",116,76,60,37.4,None,Low
+PT-10429,27,Other,Fatigue,134,89,90,37.3,Hypertension,Low
+PT-10430,30,Other,Chest Pain,125,69,68,36.7,Diabetes,Low
+PT-10431,25,Male,"Chest Pain, Dizziness, Joint Pain",175,80,119,36.6,None,High
+PT-10432,40,Female,Fatigue,170,76,98,36.6,Heart Disease,High
+PT-10433,82,Female,"Joint Pain, Fatigue",174,95,78,38.8,None,High
+PT-10434,38,Male,"Skin Rash, Joint Pain, Vomiting",152,99,110,36.7,Asthma,High
+PT-10435,76,Other,Nausea,120,66,84,39.1,Hypertension,High
+PT-10436,38,Female,"Abdominal Pain, Fatigue",168,80,115,38.0,None,High
+PT-10437,19,Female,"Blurred Vision, Nausea",144,75,96,37.9,Heart Disease,Medium
+PT-10438,32,Other,"Shortness of Breath, Headache, Chest Pain",118,73,101,37.3,None,High
+PT-10439,26,Male,"Headache, Abdominal Pain",114,97,78,39.5,Heart Disease,High
+PT-10440,19,Other,Sore Throat,169,103,83,37.3,None,High
+PT-10441,36,Female,"Joint Pain, Fever, Fatigue",130,79,99,36.8,None,Medium
+PT-10442,44,Female,Fatigue,166,80,103,36.8,Hypertension,High
+PT-10443,61,Other,"Headache, Blurred Vision, Shortness of Breath",176,95,110,38.8,Hypertension,High
+PT-10444,39,Other,"Fever, Skin Rash, Nausea",116,99,71,36.7,None,Low
+PT-10445,41,Female,"Sore Throat, Joint Pain",147,97,112,39.1,None,High
+PT-10446,57,Female,Sore Throat,108,103,76,37.1,None,Low
+PT-10447,57,Female,Muscle Ache,166,75,60,37.3,Asthma,High
+PT-10448,26,Other,"Muscle Ache, Sore Throat",168,97,70,36.0,Asthma,High
+PT-10449,63,Other,"Fever, Cough",145,91,116,36.8,Hypertension,High
+PT-10450,50,Other,"Muscle Ache, Blurred Vision, Dizziness",144,94,70,36.5,Asthma,Medium
+PT-10451,27,Other,Blurred Vision,127,65,107,36.6,Hypertension,High
+PT-10452,54,Male,Chest Pain,114,97,89,37.7,None,Medium
+PT-10453,28,Female,"Abdominal Pain, Vomiting, Blurred Vision",176,84,96,38.9,Heart Disease,High
+PT-10454,21,Female,Abdominal Pain,127,62,114,36.1,None,High
+PT-10455,60,Male,"Skin Rash, Sore Throat",164,64,118,37.5,None,High
+PT-10456,61,Other,Vomiting,117,64,81,38.9,None,High
+PT-10457,68,Male,"Shortness of Breath, Abdominal Pain",104,103,98,37.4,Heart Disease,Medium
+PT-10458,40,Male,Cough,162,100,101,38.1,None,High
+PT-10459,65,Other,Abdominal Pain,123,102,99,39.2,Diabetes,High
+PT-10460,84,Female,"Joint Pain, Fever, Cough",128,79,68,37.6,Diabetes,Medium
+PT-10461,20,Male,"Chest Pain, Fatigue, Nausea",113,85,106,38.7,Heart Disease,High
+PT-10462,51,Other,Fatigue,106,62,118,39.4,None,High
+PT-10463,54,Other,"Dizziness, Shortness of Breath",170,66,86,38.3,None,High
+PT-10464,46,Other,"Blurred Vision, Shortness of Breath, Fever",155,109,68,36.7,None,Medium
+PT-10465,62,Male,"Cough, Muscle Ache",127,92,91,38.0,None,Medium
+PT-10466,35,Other,"Vomiting, Nausea",166,65,104,36.7,Hypertension,High
+PT-10467,53,Male,"Headache, Nausea, Blurred Vision",156,85,104,37.9,None,High
+PT-10468,58,Female,Blurred Vision,133,92,75,38.0,None,Medium
+PT-10469,88,Male,Abdominal Pain,170,91,105,37.4,None,High
+PT-10470,86,Other,"Shortness of Breath, Cough",113,76,72,37.9,None,Medium
+PT-10471,29,Male,"Blurred Vision, Chest Pain, Shortness of Breath",137,93,119,36.6,Heart Disease,High
+PT-10472,35,Male,Abdominal Pain,110,64,113,36.1,None,High
+PT-10473,85,Other,Headache,127,67,106,37.3,Asthma,High
+PT-10474,27,Male,"Skin Rash, Joint Pain, Fever",116,76,92,38.3,None,Medium
+PT-10475,21,Other,Headache,165,104,116,38.1,None,High
+PT-10476,74,Other,"Blurred Vision, Skin Rash",104,89,69,36.1,None,Low
+PT-10477,56,Other,Fever,164,83,97,36.8,None,High
+PT-10478,85,Female,Vomiting,144,105,106,37.4,None,High
+PT-10479,82,Female,"Abdominal Pain, Joint Pain",179,64,94,37.3,Hypertension,High
+PT-10480,27,Female,"Headache, Nausea, Shortness of Breath",175,78,91,37.2,None,High
+PT-10481,68,Female,Fever,133,101,98,37.0,None,Medium
+PT-10482,76,Female,"Fatigue, Headache",167,62,115,39.0,Diabetes,High
+PT-10483,43,Female,"Dizziness, Fatigue",121,64,105,37.3,Heart Disease,High
+PT-10484,34,Female,"Shortness of Breath, Vomiting",174,101,74,36.6,Asthma,High
+PT-10485,28,Male,Shortness of Breath,166,95,87,39.5,Heart Disease,High
+PT-10486,59,Male,"Shortness of Breath, Blurred Vision",147,91,75,37.6,Asthma,Medium
+PT-10487,38,Male,"Headache, Dizziness",119,90,109,36.9,Heart Disease,High
+PT-10488,42,Other,"Abdominal Pain, Cough",152,84,98,36.6,None,Medium
+PT-10489,84,Male,Cough,126,74,66,37.8,None,Medium
+PT-10490,47,Male,Cough,177,100,117,37.0,Asthma,High
+PT-10491,72,Male,"Blurred Vision, Dizziness, Skin Rash",168,75,60,39.0,Diabetes,High
+PT-10492,75,Female,"Fatigue, Sore Throat",116,81,60,38.4,Asthma,Medium
+PT-10493,26,Other,"Headache, Dizziness",124,75,67,36.7,Asthma,Low
+PT-10494,69,Other,"Nausea, Headache, Cough",132,87,118,39.4,Asthma,High
+PT-10495,19,Male,"Vomiting, Headache",161,76,64,38.1,Hypertension,High
+PT-10496,90,Male,Skin Rash,158,80,95,38.3,None,Medium
+PT-10497,86,Male,"Sore Throat, Abdominal Pain, Blurred Vision",166,96,112,38.1,Diabetes,High
+PT-10498,53,Other,"Nausea, Vomiting, Blurred Vision",105,61,108,38.2,None,High
+PT-10499,75,Other,"Sore Throat, Muscle Ache",170,81,91,38.6,None,High
+PT-10500,23,Other,"Vomiting, Shortness of Breath, Sore Throat",147,64,66,39.4,Asthma,High
+PT-10501,80,Other,"Headache, Skin Rash, Abdominal Pain",114,74,96,36.4,Heart Disease,Medium
+PT-10502,44,Other,Sore Throat,141,70,102,38.6,Asthma,High
+PT-10503,61,Male,Chest Pain,100,100,81,37.4,Heart Disease,Low
+PT-10504,52,Other,"Vomiting, Fever",127,82,65,37.9,None,Medium
+PT-10505,44,Other,"Shortness of Breath, Fever, Nausea",166,85,91,37.9,None,High
+PT-10506,86,Male,"Dizziness, Skin Rash, Shortness of Breath",131,73,69,39.3,None,High
+PT-10507,44,Male,"Fever, Chest Pain, Cough",124,65,99,36.5,None,Medium
+PT-10508,85,Male,"Cough, Joint Pain",155,96,81,37.5,Heart Disease,Medium
+PT-10509,59,Female,Vomiting,118,63,111,37.2,None,High
+PT-10510,33,Female,Fever,140,60,92,36.7,Asthma,Medium
+PT-10511,56,Female,"Chest Pain, Abdominal Pain, Skin Rash",103,90,76,38.0,None,Medium
+PT-10512,81,Female,"Skin Rash, Sore Throat",125,74,93,36.0,Diabetes,Medium
+PT-10513,68,Female,"Muscle Ache, Fever, Vomiting",152,100,115,36.1,Heart Disease,High
+PT-10514,56,Female,"Sore Throat, Headache",161,79,85,36.0,None,High
+PT-10515,59,Female,"Headache, Abdominal Pain, Sore Throat",168,87,78,36.8,None,High
+PT-10516,22,Female,Vomiting,155,73,62,36.2,None,Medium
+PT-10517,35,Other,"Sore Throat, Abdominal Pain, Headache",166,75,75,36.3,Hypertension,High
+PT-10518,18,Female,Blurred Vision,140,79,90,38.8,Diabetes,High
+PT-10519,81,Other,"Shortness of Breath, Fatigue, Joint Pain",126,67,102,38.2,None,High
+PT-10520,58,Other,Blurred Vision,165,103,66,37.2,Hypertension,High
+PT-10521,86,Other,"Nausea, Shortness of Breath",130,74,106,39.5,Asthma,High
+PT-10522,74,Male,"Abdominal Pain, Chest Pain",119,98,80,37.8,Hypertension,Medium
+PT-10523,45,Female,"Headache, Muscle Ache",100,72,60,39.1,Asthma,High
+PT-10524,56,Other,"Headache, Abdominal Pain, Fatigue",179,84,113,38.4,Hypertension,High
+PT-10525,88,Male,"Abdominal Pain, Chest Pain, Fatigue",123,101,85,36.7,None,Low
+PT-10526,35,Male,Fever,117,107,66,39.0,None,High
+PT-10527,63,Male,"Shortness of Breath, Skin Rash",147,78,110,39.2,Asthma,High
+PT-10528,18,Female,Chest Pain,109,82,65,38.7,None,High
+PT-10529,49,Other,"Fatigue, Vomiting, Nausea",175,99,119,37.0,Hypertension,High
+PT-10530,59,Male,Abdominal Pain,155,76,113,38.7,None,High
+PT-10531,20,Other,Cough,176,110,111,38.7,None,High
+PT-10532,84,Female,Joint Pain,123,83,82,38.3,Asthma,Medium
+PT-10533,48,Other,Dizziness,177,109,105,36.2,Diabetes,High
+PT-10534,51,Other,"Vomiting, Fever, Cough",129,78,77,36.3,None,Low
+PT-10535,27,Male,"Sore Throat, Chest Pain, Cough",141,88,97,36.7,Asthma,Medium
+PT-10536,77,Other,"Chest Pain, Muscle Ache",173,108,101,39.0,None,High
+PT-10537,35,Male,"Shortness of Breath, Vomiting, Joint Pain",154,93,99,38.2,Hypertension,Medium
+PT-10538,87,Female,Fever,142,99,102,37.4,None,High
+PT-10539,48,Other,Cough,105,84,92,36.5,None,Medium
+PT-10540,53,Female,Shortness of Breath,163,97,61,39.3,None,High
+PT-10541,41,Female,"Cough, Nausea, Headache",180,72,105,39.3,None,High
+PT-10542,50,Other,Dizziness,143,88,73,38.9,Heart Disease,High
+PT-10543,19,Female,"Joint Pain, Vomiting",159,78,103,36.2,Diabetes,High
+PT-10544,56,Other,"Fatigue, Sore Throat",114,90,107,39.4,Hypertension,High
+PT-10545,58,Male,"Chest Pain, Nausea",140,89,92,38.7,Asthma,High
+PT-10546,50,Female,"Cough, Joint Pain",118,74,115,36.4,None,High
+PT-10547,28,Female,Vomiting,119,64,66,38.7,Diabetes,High
+PT-10548,60,Other,"Muscle Ache, Sore Throat",128,101,108,36.7,Diabetes,High
+PT-10549,20,Female,"Nausea, Shortness of Breath",129,88,85,37.2,Hypertension,Low
+PT-10550,39,Male,"Abdominal Pain, Chest Pain, Cough",165,107,67,38.8,Hypertension,High
+PT-10551,55,Male,Dizziness,142,85,118,38.5,None,High
+PT-10552,18,Male,Headache,176,80,71,37.1,Heart Disease,High
+PT-10553,79,Female,Dizziness,176,77,109,38.0,Asthma,High
+PT-10554,54,Other,"Abdominal Pain, Nausea, Skin Rash",124,64,64,38.3,Asthma,Medium
+PT-10555,37,Other,Nausea,137,85,120,38.8,Asthma,High
+PT-10556,49,Male,"Vomiting, Sore Throat, Dizziness",147,109,64,38.0,Hypertension,Medium
+PT-10557,73,Female,"Joint Pain, Cough",142,97,69,37.3,Asthma,Medium
+PT-10558,22,Male,Nausea,152,64,80,38.7,None,High
+PT-10559,36,Female,"Chest Pain, Headache",102,104,111,38.5,Asthma,High
+PT-10560,79,Other,"Muscle Ache, Headache",102,61,107,39.4,Heart Disease,High
+PT-10561,34,Male,Abdominal Pain,156,65,91,36.4,Asthma,Medium
+PT-10562,29,Female,Nausea,128,77,115,36.4,None,High
+PT-10563,87,Other,"Shortness of Breath, Fever",107,69,102,38.0,None,High
+PT-10564,73,Male,"Fatigue, Chest Pain, Skin Rash",165,60,108,38.6,None,High
+PT-10565,60,Other,"Headache, Vomiting",125,65,93,37.5,None,Medium
+PT-10566,26,Other,Blurred Vision,127,71,102,36.6,Heart Disease,High
+PT-10567,45,Male,Joint Pain,145,89,94,37.0,Heart Disease,Medium
+PT-10568,53,Male,Fever,125,65,118,36.5,Diabetes,High
+PT-10569,57,Female,Headache,177,97,79,37.9,Heart Disease,High
+PT-10570,71,Other,"Cough, Joint Pain",160,91,100,38.0,None,Medium
+PT-10571,78,Female,Abdominal Pain,164,80,65,38.0,Diabetes,High
+PT-10572,23,Male,"Joint Pain, Dizziness",169,90,95,37.8,None,High
+PT-10573,72,Other,"Chest Pain, Headache",146,89,100,37.8,Hypertension,Medium
+PT-10574,19,Female,"Vomiting, Skin Rash, Headache",129,87,106,37.9,Heart Disease,High
+PT-10575,36,Other,Chest Pain,132,72,104,38.3,Heart Disease,High
+PT-10576,35,Female,Headache,141,71,81,38.6,Diabetes,High
+PT-10577,86,Other,"Muscle Ache, Dizziness",108,106,113,39.5,Heart Disease,High
+PT-10578,49,Male,"Sore Throat, Cough",155,74,92,38.7,None,High
+PT-10579,31,Male,"Muscle Ache, Cough, Skin Rash",175,78,106,37.9,None,High
+PT-10580,23,Other,Headache,110,86,83,36.9,None,Low
+PT-10581,59,Female,Joint Pain,173,60,101,37.3,None,High
+PT-10582,65,Female,"Chest Pain, Abdominal Pain, Skin Rash",127,82,100,36.4,Hypertension,Medium
+PT-10583,77,Female,"Chest Pain, Blurred Vision, Joint Pain",101,60,73,37.9,Hypertension,Medium
+PT-10584,63,Female,"Nausea, Muscle Ache",156,105,116,37.1,Asthma,High
+PT-10585,54,Male,"Abdominal Pain, Joint Pain",156,93,93,36.4,None,Medium
+PT-10586,89,Female,"Abdominal Pain, Blurred Vision, Fever",112,95,111,37.9,Hypertension,High
+PT-10587,66,Other,"Nausea, Chest Pain",177,87,117,37.5,Asthma,High
+PT-10588,18,Other,Vomiting,104,86,64,37.6,Heart Disease,Medium
+PT-10589,44,Male,Muscle Ache,152,97,65,38.3,None,Medium
+PT-10590,36,Other,"Fever, Dizziness",179,86,88,39.1,Diabetes,High
+PT-10591,60,Other,"Vomiting, Headache",124,87,61,37.8,Diabetes,Medium
+PT-10592,54,Female,Fever,173,65,104,37.1,Heart Disease,High
+PT-10593,23,Male,Sore Throat,135,98,78,39.1,None,High
+PT-10594,76,Other,"Chest Pain, Vomiting",101,108,92,38.4,Diabetes,Medium
+PT-10595,21,Female,Skin Rash,152,93,110,37.8,Hypertension,High
+PT-10596,87,Other,"Nausea, Abdominal Pain",155,78,75,37.2,Asthma,Medium
+PT-10597,71,Female,"Sore Throat, Muscle Ache, Nausea",115,94,112,36.1,Hypertension,High
+PT-10598,38,Female,Abdominal Pain,168,92,119,39.1,None,High
+PT-10599,78,Female,Abdominal Pain,135,93,95,39.3,None,High
+PT-10600,78,Female,"Sore Throat, Chest Pain",102,101,82,36.1,Diabetes,Low
+PT-10601,71,Male,"Shortness of Breath, Fatigue",155,83,108,38.8,Asthma,High
+PT-10602,30,Female,"Cough, Chest Pain",137,103,88,37.1,None,Low
+PT-10603,48,Other,"Skin Rash, Abdominal Pain, Blurred Vision",171,64,94,38.7,Heart Disease,High
+PT-10604,66,Female,"Nausea, Fatigue, Chest Pain",131,108,61,37.9,Asthma,Medium
+PT-10605,83,Other,"Sore Throat, Joint Pain",109,81,110,39.5,None,High
+PT-10606,36,Other,"Cough, Nausea, Skin Rash",135,83,80,37.8,None,Medium
+PT-10607,68,Male,"Dizziness, Abdominal Pain",179,79,74,37.1,Hypertension,High
+PT-10608,45,Male,"Muscle Ache, Abdominal Pain, Vomiting",180,69,118,38.8,None,High
+PT-10609,20,Other,"Fever, Vomiting",112,98,85,38.0,None,Medium
+PT-10610,70,Female,"Blurred Vision, Muscle Ache, Headache",137,98,77,37.3,None,Low
+PT-10611,35,Male,"Joint Pain, Cough",146,98,111,38.0,Diabetes,High
+PT-10612,18,Female,"Dizziness, Vomiting, Headache",170,86,90,39.5,None,High
+PT-10613,56,Male,"Chest Pain, Blurred Vision",143,69,86,37.9,None,Medium
+PT-10614,39,Male,"Shortness of Breath, Abdominal Pain, Fatigue",154,78,81,36.1,Diabetes,Medium
+PT-10615,73,Male,"Dizziness, Blurred Vision, Skin Rash",133,83,89,38.5,Diabetes,Medium
+PT-10616,66,Other,Headache,156,95,90,37.0,None,Medium
+PT-10617,20,Other,"Abdominal Pain, Blurred Vision, Shortness of Breath",101,70,82,39.0,None,High
+PT-10618,84,Other,"Dizziness, Sore Throat",159,88,87,39.0,Asthma,High
+PT-10619,33,Other,Abdominal Pain,117,108,73,37.3,Asthma,Low
+PT-10620,45,Male,"Headache, Abdominal Pain, Fever",139,94,98,36.3,Asthma,Medium
+PT-10621,55,Female,Nausea,163,65,98,37.8,None,High
+PT-10622,37,Other,"Shortness of Breath, Sore Throat",124,106,76,36.6,Diabetes,Low
+PT-10623,35,Male,"Muscle Ache, Skin Rash, Blurred Vision",135,93,79,37.7,Diabetes,Medium
+PT-10624,77,Female,"Joint Pain, Blurred Vision, Abdominal Pain",104,83,100,37.0,Asthma,Medium
+PT-10625,37,Female,"Dizziness, Sore Throat, Muscle Ache",146,61,94,39.1,None,High
+PT-10626,79,Other,"Sore Throat, Vomiting, Dizziness",161,89,106,38.3,Heart Disease,High
+PT-10627,23,Male,"Abdominal Pain, Dizziness",145,69,90,36.5,None,Medium
+PT-10628,25,Male,Shortness of Breath,113,61,113,36.2,None,High
+PT-10629,31,Female,Muscle Ache,125,95,74,36.9,None,Low
+PT-10630,28,Other,"Blurred Vision, Vomiting, Headache",162,98,82,38.6,None,High
+PT-10631,22,Male,Blurred Vision,153,88,78,37.0,Heart Disease,Medium
+PT-10632,42,Other,"Skin Rash, Fever, Sore Throat",105,100,107,36.3,Hypertension,High
+PT-10633,47,Female,Abdominal Pain,150,108,84,36.0,None,Medium
+PT-10634,46,Male,Chest Pain,138,69,78,38.0,None,Medium
+PT-10635,42,Other,Shortness of Breath,180,82,87,38.8,Diabetes,High
+PT-10636,63,Female,"Fever, Joint Pain",102,77,97,36.1,Heart Disease,Medium
+PT-10637,79,Other,"Chest Pain, Fatigue, Blurred Vision",139,61,69,38.9,Diabetes,High
+PT-10638,60,Male,Chest Pain,147,105,88,39.1,None,High
+PT-10639,32,Male,"Muscle Ache, Chest Pain, Shortness of Breath",179,100,73,36.5,Hypertension,High
+PT-10640,88,Other,"Sore Throat, Joint Pain",121,81,70,38.4,Hypertension,Medium
+PT-10641,76,Female,Fever,113,72,112,37.5,None,High
+PT-10642,71,Male,"Joint Pain, Fatigue",142,62,70,38.6,None,High
+PT-10643,70,Male,"Sore Throat, Chest Pain, Abdominal Pain",152,102,97,39.0,None,High
+PT-10644,41,Male,"Vomiting, Nausea",125,108,84,39.2,Heart Disease,High
+PT-10645,67,Other,"Abdominal Pain, Sore Throat, Vomiting",118,101,98,36.2,None,Medium
+PT-10646,80,Other,Joint Pain,141,64,106,37.7,Diabetes,High
+PT-10647,32,Male,"Joint Pain, Fever, Fatigue",171,104,120,39.0,None,High
+PT-10648,21,Male,"Dizziness, Abdominal Pain",170,64,108,38.1,Diabetes,High
+PT-10649,43,Other,"Blurred Vision, Sore Throat",108,95,77,38.1,None,Medium
+PT-10650,75,Male,"Nausea, Dizziness",121,68,90,37.8,None,Medium
+PT-10651,70,Female,"Chest Pain, Headache, Dizziness",132,101,118,36.2,Hypertension,High
+PT-10652,48,Other,"Chest Pain, Nausea, Fever",172,102,92,38.3,Asthma,High
+PT-10653,67,Male,Cough,108,96,92,39.2,None,High
+PT-10654,86,Female,"Sore Throat, Muscle Ache, Nausea",107,105,70,38.4,Heart Disease,Medium
+PT-10655,23,Male,"Vomiting, Dizziness",125,70,73,39.3,Diabetes,High
+PT-10656,32,Male,"Joint Pain, Shortness of Breath",110,60,104,36.5,None,High
+PT-10657,44,Female,Headache,139,96,79,37.8,Heart Disease,Medium
+PT-10658,67,Other,Fatigue,133,103,75,37.1,Heart Disease,Low
+PT-10659,18,Other,Shortness of Breath,152,83,88,37.3,Diabetes,Medium
+PT-10660,33,Female,Dizziness,102,102,79,36.3,None,Low
+PT-10661,27,Other,"Chest Pain, Fever",175,108,98,38.3,None,High
+PT-10662,59,Male,"Chest Pain, Joint Pain, Skin Rash",176,105,115,38.2,Asthma,High
+PT-10663,84,Female,"Shortness of Breath, Joint Pain, Sore Throat",104,95,107,37.5,Asthma,High
+PT-10664,35,Female,"Fatigue, Nausea, Chest Pain",112,107,111,37.5,Heart Disease,High
+PT-10665,19,Female,Nausea,123,85,89,38.5,Diabetes,Medium
+PT-10666,34,Male,"Vomiting, Skin Rash",143,83,108,38.3,Diabetes,High
+PT-10667,58,Other,"Dizziness, Nausea, Muscle Ache",132,109,70,37.3,None,Low
+PT-10668,25,Male,"Dizziness, Fever",148,101,116,36.0,None,High
+PT-10669,47,Other,"Joint Pain, Headache",125,102,118,38.5,Diabetes,High
+PT-10670,47,Female,"Cough, Fever",110,75,95,39.2,None,High
+PT-10671,85,Other,"Cough, Abdominal Pain, Fatigue",168,90,89,38.4,Hypertension,High
+PT-10672,21,Other,Nausea,138,99,80,37.4,Hypertension,Low
+PT-10673,68,Female,"Blurred Vision, Nausea",156,105,67,37.3,Diabetes,Medium
+PT-10674,86,Female,Blurred Vision,161,93,96,39.3,Diabetes,High
+PT-10675,87,Male,"Dizziness, Blurred Vision",104,68,89,39.5,Diabetes,High
+PT-10676,34,Female,Joint Pain,103,98,109,39.2,Asthma,High
+PT-10677,89,Male,"Blurred Vision, Fatigue",158,63,118,37.4,Diabetes,High
+PT-10678,57,Male,Skin Rash,105,85,83,38.7,Heart Disease,High
+PT-10679,65,Female,"Nausea, Skin Rash, Fatigue",138,79,116,38.1,Asthma,High
+PT-10680,50,Male,"Nausea, Skin Rash, Headache",125,83,63,37.3,Diabetes,Low
+PT-10681,33,Other,"Dizziness, Cough, Chest Pain",161,81,98,37.2,None,High
+PT-10682,53,Other,"Dizziness, Abdominal Pain",137,79,79,37.2,None,Low
+PT-10683,57,Other,"Cough, Headache, Shortness of Breath",154,84,98,37.7,None,Medium
+PT-10684,81,Other,Cough,111,64,67,37.0,Diabetes,Low
+PT-10685,57,Female,"Fatigue, Cough, Shortness of Breath",141,86,102,38.5,None,High
+PT-10686,48,Other,"Sore Throat, Muscle Ache, Abdominal Pain",142,79,81,39.3,None,High
+PT-10687,52,Female,Sore Throat,153,90,69,39.0,None,High
+PT-10688,64,Male,Vomiting,122,97,86,36.3,None,Low
+PT-10689,45,Female,Skin Rash,146,64,94,36.5,None,Medium
+PT-10690,48,Male,"Skin Rash, Muscle Ache",144,102,67,38.5,None,Medium
+PT-10691,45,Male,Chest Pain,167,96,104,36.4,None,High
+PT-10692,31,Other,Skin Rash,126,101,94,38.2,Asthma,Medium
+PT-10693,47,Male,"Nausea, Muscle Ache",130,61,76,37.3,Heart Disease,Low
+PT-10694,63,Other,"Muscle Ache, Blurred Vision, Skin Rash",117,85,73,37.4,Asthma,Low
+PT-10695,23,Male,Vomiting,151,85,120,37.0,None,High
+PT-10696,65,Female,Chest Pain,140,108,115,36.4,None,High
+PT-10697,37,Male,"Sore Throat, Shortness of Breath",138,87,109,36.9,None,High
+PT-10698,44,Other,Muscle Ache,118,75,78,39.4,None,High
+PT-10699,46,Other,"Dizziness, Fever, Joint Pain",165,70,62,38.4,Asthma,High
+PT-10700,59,Female,Skin Rash,124,90,82,37.7,Diabetes,Medium
+PT-10701,78,Female,"Vomiting, Chest Pain, Headache",122,101,71,36.9,Hypertension,Low
+PT-10702,89,Other,"Chest Pain, Joint Pain, Fatigue",149,98,70,36.2,None,Medium
+PT-10703,47,Female,"Shortness of Breath, Skin Rash, Sore Throat",120,68,86,37.3,None,Low
+PT-10704,35,Other,"Blurred Vision, Dizziness",107,95,117,38.5,Diabetes,High
+PT-10705,74,Male,Shortness of Breath,140,87,88,37.5,None,Low
+PT-10706,86,Other,"Fever, Dizziness, Skin Rash",168,92,75,37.4,None,High
+PT-10707,82,Other,"Vomiting, Skin Rash, Shortness of Breath",156,109,115,37.5,Hypertension,High
+PT-10708,30,Female,Chest Pain,108,81,72,38.0,None,Medium
+PT-10709,78,Male,"Chest Pain, Muscle Ache",118,70,84,39.4,Heart Disease,High
+PT-10710,58,Other,"Headache, Fever",164,86,88,36.0,Asthma,High
+PT-10711,40,Male,"Fatigue, Shortness of Breath, Fever",156,71,62,38.9,None,High
+PT-10712,83,Male,"Skin Rash, Fever, Cough",158,65,81,38.3,None,Medium
+PT-10713,67,Male,Joint Pain,120,89,85,39.5,Asthma,High
+PT-10714,32,Female,Fever,160,92,60,37.7,None,Medium
+PT-10715,72,Other,"Dizziness, Shortness of Breath",140,84,80,39.1,None,High
+PT-10716,30,Male,"Cough, Fever, Muscle Ache",127,110,106,36.7,None,High
+PT-10717,78,Other,"Cough, Muscle Ache",103,106,97,38.1,None,Medium
+PT-10718,39,Other,"Fatigue, Joint Pain, Skin Rash",121,85,73,37.4,None,Low
+PT-10719,70,Other,"Sore Throat, Muscle Ache, Cough",140,70,104,38.6,Heart Disease,High
+PT-10720,37,Other,Cough,165,62,99,37.4,Heart Disease,High
+PT-10721,60,Other,Shortness of Breath,165,78,97,38.4,Heart Disease,High
+PT-10722,60,Female,"Abdominal Pain, Muscle Ache, Dizziness",153,95,109,38.9,None,High
+PT-10723,30,Female,"Sore Throat, Fever, Shortness of Breath",125,106,78,36.3,Diabetes,Low
+PT-10724,58,Female,Muscle Ache,152,97,99,37.8,Hypertension,Medium
+PT-10725,52,Other,"Vomiting, Dizziness, Headache",105,77,113,36.8,Diabetes,High
+PT-10726,19,Other,"Muscle Ache, Dizziness, Fever",116,61,61,37.7,Asthma,Medium
+PT-10727,65,Other,"Abdominal Pain, Cough",131,104,68,37.8,Heart Disease,Medium
+PT-10728,39,Female,"Chest Pain, Shortness of Breath",146,98,75,36.2,Hypertension,Medium
+PT-10729,19,Female,"Sore Throat, Fever",164,75,66,36.6,None,High
+PT-10730,44,Other,"Fatigue, Nausea, Headache",177,80,88,38.9,None,High
+PT-10731,85,Female,Vomiting,172,64,73,37.9,None,High
+PT-10732,57,Female,"Dizziness, Sore Throat",106,101,102,36.4,None,High
+PT-10733,48,Female,Dizziness,158,79,106,38.8,Heart Disease,High
+PT-10734,61,Other,Sore Throat,177,99,72,37.5,Heart Disease,High
+PT-10735,34,Male,Joint Pain,146,62,76,36.4,Hypertension,Medium
+PT-10736,86,Other,Nausea,147,75,94,37.9,Asthma,Medium
+PT-10737,33,Female,"Nausea, Chest Pain, Sore Throat",174,94,89,36.8,None,High
+PT-10738,75,Other,"Abdominal Pain, Joint Pain, Nausea",101,69,89,39.0,Asthma,High
+PT-10739,60,Male,"Blurred Vision, Sore Throat, Fever",130,89,115,36.8,Heart Disease,High
+PT-10740,20,Female,Blurred Vision,119,90,118,39.1,None,High
+PT-10741,78,Male,Fatigue,110,65,93,36.2,None,Medium
+PT-10742,42,Other,Fatigue,155,71,117,36.2,Hypertension,High
+PT-10743,22,Other,Skin Rash,157,79,96,36.4,Asthma,Medium
+PT-10744,88,Male,Shortness of Breath,142,104,86,39.2,None,High
+PT-10745,52,Male,"Joint Pain, Cough",138,85,82,37.7,Asthma,Medium
+PT-10746,63,Female,"Shortness of Breath, Headache",149,68,89,36.8,Hypertension,Medium
+PT-10747,81,Male,"Dizziness, Nausea, Muscle Ache",115,79,93,37.6,Diabetes,Medium
+PT-10748,48,Male,"Sore Throat, Fatigue",141,103,89,38.2,Hypertension,Medium
+PT-10749,58,Other,Sore Throat,107,105,113,36.4,None,High
+PT-10750,48,Female,Dizziness,149,94,96,36.2,None,Medium
+PT-10751,71,Other,"Headache, Skin Rash, Shortness of Breath",111,82,97,36.2,None,Medium
+PT-10752,50,Other,Sore Throat,124,100,80,37.7,Asthma,Medium
+PT-10753,59,Other,"Vomiting, Blurred Vision, Dizziness",128,105,60,38.2,Asthma,Medium
+PT-10754,25,Male,Nausea,110,71,114,36.6,Hypertension,High
+PT-10755,53,Other,"Fever, Dizziness",179,74,108,38.8,Hypertension,High
+PT-10756,83,Female,"Joint Pain, Dizziness",120,72,108,38.9,Heart Disease,High
+PT-10757,52,Other,"Chest Pain, Muscle Ache",153,64,78,37.4,None,Medium
+PT-10758,72,Male,Fatigue,166,80,73,37.5,Asthma,High
+PT-10759,67,Female,Blurred Vision,138,66,102,38.7,Asthma,High
+PT-10760,27,Male,"Blurred Vision, Sore Throat",168,92,110,39.2,None,High
+PT-10761,51,Other,"Sore Throat, Headache, Joint Pain",140,60,96,36.7,None,Medium
+PT-10762,22,Male,Fever,156,68,70,37.9,Diabetes,Medium
+PT-10763,88,Male,"Skin Rash, Shortness of Breath",114,84,115,37.4,Asthma,High
+PT-10764,45,Male,"Cough, Fatigue",138,101,100,38.0,Heart Disease,Medium
+PT-10765,41,Other,"Vomiting, Joint Pain",125,63,76,36.0,Heart Disease,Low
+PT-10766,37,Other,"Shortness of Breath, Cough",161,102,98,39.1,Diabetes,High
+PT-10767,27,Other,Vomiting,113,84,77,39.4,Hypertension,High
+PT-10768,88,Male,Joint Pain,119,66,89,38.7,None,High
+PT-10769,66,Other,"Fever, Joint Pain",180,107,103,38.2,Asthma,High
+PT-10770,90,Male,"Abdominal Pain, Nausea",114,104,110,39.2,Hypertension,High
+PT-10771,50,Other,"Sore Throat, Fever",126,106,64,38.9,Asthma,High
+PT-10772,20,Male,"Nausea, Skin Rash",159,109,66,37.1,None,Medium
+PT-10773,74,Other,Cough,114,108,104,39.4,None,High
+PT-10774,78,Male,"Sore Throat, Chest Pain",144,71,94,39.3,Hypertension,High
+PT-10775,37,Male,"Dizziness, Joint Pain, Skin Rash",148,79,108,38.1,None,High
+PT-10776,90,Female,"Joint Pain, Blurred Vision",125,108,78,37.3,Diabetes,Low
+PT-10777,36,Other,Abdominal Pain,116,90,94,36.6,Asthma,Medium
+PT-10778,86,Other,"Shortness of Breath, Fever, Headache",147,87,81,36.9,None,Medium
+PT-10779,58,Female,"Abdominal Pain, Dizziness, Cough",169,79,95,37.3,Heart Disease,High
+PT-10780,32,Male,Nausea,179,109,116,39.1,None,High
+PT-10781,42,Female,Nausea,156,87,77,37.4,None,Medium
+PT-10782,83,Other,"Nausea, Chest Pain",164,86,87,38.3,Diabetes,High
+PT-10783,22,Other,Muscle Ache,114,73,67,37.1,None,Low
+PT-10784,53,Male,Headache,169,102,119,36.6,None,High
+PT-10785,54,Female,"Cough, Joint Pain",155,110,104,37.7,Heart Disease,High
+PT-10786,48,Male,"Cough, Dizziness",161,65,72,37.2,None,High
+PT-10787,58,Other,Skin Rash,137,84,101,38.0,None,High
+PT-10788,32,Female,"Headache, Blurred Vision, Fatigue",119,80,62,37.6,Asthma,Medium
+PT-10789,37,Female,"Vomiting, Joint Pain, Blurred Vision",112,102,70,38.8,Diabetes,High
+PT-10790,76,Female,Muscle Ache,162,94,60,38.7,Heart Disease,High
+PT-10791,36,Male,"Muscle Ache, Headache",155,81,66,36.5,None,Medium
+PT-10792,53,Male,"Cough, Skin Rash",138,108,89,37.3,Hypertension,Low
+PT-10793,64,Other,"Sore Throat, Joint Pain",139,101,92,38.5,None,Medium
+PT-10794,57,Other,Headache,153,107,102,39.4,Diabetes,High
+PT-10795,86,Male,Cough,109,86,107,36.8,None,High
+PT-10796,59,Other,"Sore Throat, Skin Rash",143,69,70,36.3,None,Medium
+PT-10797,42,Female,Joint Pain,136,109,91,37.6,Asthma,Medium
+PT-10798,65,Female,"Headache, Abdominal Pain",105,82,84,36.8,Heart Disease,Low
+PT-10799,51,Male,"Abdominal Pain, Vomiting, Dizziness",126,63,107,36.5,Diabetes,High
+PT-10800,73,Other,"Vomiting, Cough, Nausea",168,79,75,39.4,Asthma,High
+PT-10801,72,Male,Muscle Ache,126,65,79,39.4,Diabetes,High
+PT-10802,60,Male,Headache,175,65,114,36.2,None,High
+PT-10803,73,Female,"Nausea, Fatigue",166,92,92,37.7,Hypertension,High
+PT-10804,39,Male,"Dizziness, Fatigue, Joint Pain",130,67,93,37.6,Heart Disease,Medium
+PT-10805,19,Other,Fever,168,102,109,37.4,None,High
+PT-10806,69,Other,"Dizziness, Joint Pain",129,75,106,36.8,Hypertension,High
+PT-10807,77,Male,"Sore Throat, Abdominal Pain",131,82,79,36.8,Asthma,Low
+PT-10808,51,Other,Blurred Vision,112,64,63,37.5,None,Low
+PT-10809,79,Other,Nausea,176,88,86,38.8,None,High
+PT-10810,21,Other,Chest Pain,107,83,64,37.6,None,Medium
+PT-10811,65,Male,"Vomiting, Chest Pain",116,103,68,37.4,Asthma,Low
+PT-10812,86,Male,"Chest Pain, Vomiting, Nausea",177,102,78,38.1,None,High
+PT-10813,36,Female,Cough,156,109,120,36.1,Heart Disease,High
+PT-10814,44,Female,"Nausea, Dizziness",179,83,108,37.4,None,High
+PT-10815,57,Female,"Fatigue, Headache, Skin Rash",110,82,79,38.3,None,Medium
+PT-10816,24,Male,"Headache, Fatigue, Sore Throat",161,76,94,37.1,Diabetes,High
+PT-10817,47,Female,"Fever, Blurred Vision, Chest Pain",164,82,100,36.7,Hypertension,High
+PT-10818,20,Female,Skin Rash,134,94,110,38.4,None,High
+PT-10819,39,Other,Cough,179,65,66,36.0,None,High
+PT-10820,79,Other,"Nausea, Shortness of Breath",129,84,87,36.4,None,Low
+PT-10821,60,Male,Sore Throat,111,101,64,38.7,Diabetes,High
+PT-10822,69,Other,Fever,103,88,75,36.5,Diabetes,Low
+PT-10823,57,Other,"Chest Pain, Sore Throat, Dizziness",133,72,73,37.9,Asthma,Medium
+PT-10824,60,Male,Dizziness,161,97,114,39.2,Asthma,High
+PT-10825,20,Male,Skin Rash,131,108,66,36.2,None,Low
+PT-10826,73,Female,"Dizziness, Headache",177,79,73,37.0,Hypertension,High
+PT-10827,50,Male,"Dizziness, Blurred Vision",120,90,114,36.5,None,High
+PT-10828,23,Male,"Headache, Muscle Ache",110,92,74,36.2,Asthma,Low
+PT-10829,89,Male,"Vomiting, Cough, Shortness of Breath",177,61,74,36.1,None,High
+PT-10830,42,Female,Dizziness,150,74,110,39.2,None,High
+PT-10831,56,Male,Joint Pain,107,98,100,39.0,Hypertension,High
+PT-10832,80,Other,"Skin Rash, Muscle Ache, Dizziness",142,90,79,36.2,Heart Disease,Medium
+PT-10833,21,Other,Abdominal Pain,128,85,111,38.6,Diabetes,High
+PT-10834,52,Other,Headache,127,65,118,37.1,None,High
+PT-10835,44,Female,"Skin Rash, Joint Pain, Chest Pain",175,88,89,39.1,Asthma,High
+PT-10836,29,Other,"Chest Pain, Cough, Dizziness",177,61,102,36.2,Asthma,High
+PT-10837,75,Female,"Dizziness, Shortness of Breath, Blurred Vision",156,72,61,38.0,None,Medium
+PT-10838,89,Other,Headache,119,90,102,37.1,Heart Disease,High
+PT-10839,43,Other,Cough,152,97,91,37.3,None,Medium
+PT-10840,50,Male,Fever,140,92,86,38.0,Asthma,Medium
+PT-10841,43,Other,"Cough, Chest Pain",123,84,72,37.9,Diabetes,Medium
+PT-10842,37,Female,Skin Rash,104,102,118,38.4,None,High
+PT-10843,68,Female,"Headache, Nausea, Fatigue",139,85,102,38.5,Heart Disease,High
+PT-10844,53,Female,"Joint Pain, Headache",122,60,101,38.5,Asthma,High
+PT-10845,61,Male,Fatigue,123,87,115,37.9,None,High
+PT-10846,56,Other,"Vomiting, Fever, Skin Rash",164,67,111,36.8,None,High
+PT-10847,55,Male,"Vomiting, Joint Pain",108,68,66,38.7,None,High
+PT-10848,69,Other,Fatigue,177,91,72,38.3,Heart Disease,High
+PT-10849,41,Male,"Sore Throat, Vomiting, Joint Pain",106,68,117,37.3,None,High
+PT-10850,25,Male,Dizziness,120,102,63,38.4,Asthma,Medium
+PT-10851,33,Male,"Dizziness, Joint Pain, Sore Throat",140,60,64,38.3,None,Medium
+PT-10852,33,Male,"Fatigue, Shortness of Breath, Chest Pain",141,82,85,38.7,Hypertension,High
+PT-10853,62,Female,"Cough, Vomiting, Shortness of Breath",175,92,69,36.6,None,High
+PT-10854,65,Male,Joint Pain,177,76,99,36.5,Asthma,High
+PT-10855,63,Other,Fever,102,108,83,36.1,Asthma,Low
+PT-10856,53,Male,"Chest Pain, Muscle Ache, Fatigue",160,87,78,39.5,None,High
+PT-10857,45,Female,"Blurred Vision, Headache",133,80,104,38.7,None,High
+PT-10858,73,Female,"Dizziness, Vomiting, Sore Throat",104,98,99,39.4,Diabetes,High
+PT-10859,82,Female,"Sore Throat, Nausea, Joint Pain",112,63,83,39.3,Heart Disease,High
+PT-10860,58,Female,Cough,119,74,73,37.9,None,Medium
+PT-10861,59,Female,"Muscle Ache, Fever",138,84,81,38.6,None,High
+PT-10862,79,Female,Muscle Ache,150,94,78,36.2,Asthma,Medium
+PT-10863,24,Other,"Shortness of Breath, Joint Pain",170,60,114,39.3,None,High
+PT-10864,37,Female,Fever,157,90,110,36.4,None,High
+PT-10865,82,Male,"Chest Pain, Headache, Cough",104,87,100,37.8,Heart Disease,Medium
+PT-10866,28,Other,"Fever, Chest Pain, Nausea",116,95,108,39.4,None,High
+PT-10867,42,Female,"Joint Pain, Chest Pain, Headache",178,103,115,39.2,None,High
+PT-10868,42,Female,"Skin Rash, Cough",169,96,65,36.7,Hypertension,High
+PT-10869,79,Male,"Dizziness, Skin Rash",172,85,110,38.5,Heart Disease,High
+PT-10870,77,Female,"Muscle Ache, Vomiting",113,90,79,36.2,None,Low
+PT-10871,60,Other,"Sore Throat, Chest Pain",154,110,72,36.8,Hypertension,Medium
+PT-10872,51,Other,"Skin Rash, Abdominal Pain, Vomiting",115,62,100,38.4,Hypertension,Medium
+PT-10873,72,Male,Skin Rash,157,72,70,38.9,Hypertension,High
+PT-10874,72,Male,Nausea,106,108,92,39.0,Hypertension,High
+PT-10875,57,Other,"Joint Pain, Shortness of Breath, Muscle Ache",108,87,101,38.7,Heart Disease,High
+PT-10876,87,Male,Dizziness,104,87,86,37.0,Asthma,Low
+PT-10877,72,Male,"Shortness of Breath, Sore Throat",132,103,66,36.3,Hypertension,Low
+PT-10878,35,Female,Skin Rash,168,90,90,36.5,None,High
+PT-10879,86,Other,Abdominal Pain,140,69,82,39.0,Diabetes,High
+PT-10880,34,Female,"Fatigue, Sore Throat",137,77,60,36.1,None,Low
+PT-10881,62,Other,"Blurred Vision, Nausea, Sore Throat",140,95,105,36.6,Hypertension,High
+PT-10882,28,Other,"Chest Pain, Abdominal Pain, Fever",108,73,94,38.8,None,High
+PT-10883,67,Female,Sore Throat,171,91,64,38.8,None,High
+PT-10884,77,Female,"Headache, Abdominal Pain",112,108,103,39.5,None,High
+PT-10885,69,Other,"Joint Pain, Sore Throat, Fatigue",100,61,84,36.2,Hypertension,Low
+PT-10886,77,Female,"Muscle Ache, Blurred Vision",111,79,97,36.2,Heart Disease,Medium
+PT-10887,78,Male,Sore Throat,168,72,72,38.8,Diabetes,High
+PT-10888,90,Male,Abdominal Pain,116,60,77,37.2,None,Low
+PT-10889,36,Female,"Headache, Cough",173,88,91,38.6,None,High
+PT-10890,24,Other,Vomiting,108,73,73,37.7,None,Medium
+PT-10891,20,Female,"Dizziness, Joint Pain",159,109,77,36.9,None,Medium
+PT-10892,38,Female,Muscle Ache,126,101,117,39.1,Hypertension,High
+PT-10893,32,Other,"Vomiting, Cough",173,89,104,36.9,None,High
+PT-10894,53,Female,"Joint Pain, Vomiting, Cough",117,100,99,37.0,None,Medium
+PT-10895,29,Other,"Chest Pain, Abdominal Pain, Fever",121,61,109,39.4,None,High
+PT-10896,68,Female,"Muscle Ache, Abdominal Pain, Shortness of Breath",128,83,104,38.5,Asthma,High
+PT-10897,66,Male,"Vomiting, Abdominal Pain, Fever",175,70,77,38.6,Heart Disease,High
+PT-10898,79,Female,Chest Pain,163,104,106,39.3,Asthma,High
+PT-10899,19,Male,"Dizziness, Joint Pain",156,105,94,37.7,Diabetes,Medium
+PT-10900,54,Other,"Joint Pain, Muscle Ache, Chest Pain",166,85,117,38.2,Asthma,High
+PT-10901,25,Female,"Headache, Fatigue, Cough",179,67,81,36.2,None,High
+PT-10902,70,Female,Chest Pain,174,108,119,39.2,Asthma,High
+PT-10903,28,Female,"Joint Pain, Abdominal Pain, Headache",150,68,103,38.5,None,High
+PT-10904,81,Female,Chest Pain,148,71,108,39.1,None,High
+PT-10905,76,Male,"Sore Throat, Fatigue, Abdominal Pain",172,105,75,38.2,Asthma,High
+PT-10906,25,Other,"Nausea, Chest Pain",120,70,102,36.7,None,High
+PT-10907,18,Female,Fever,108,76,65,36.5,Heart Disease,Low
+PT-10908,33,Other,Nausea,133,84,75,37.8,None,Medium
+PT-10909,67,Male,"Blurred Vision, Nausea",109,67,71,39.2,None,High
+PT-10910,26,Male,"Headache, Joint Pain",146,64,93,36.3,Asthma,Medium
+PT-10911,68,Female,"Dizziness, Fever, Vomiting",147,88,94,38.7,None,High
+PT-10912,82,Other,Sore Throat,167,68,81,39.2,Heart Disease,High
+PT-10913,53,Other,"Chest Pain, Sore Throat, Headache",125,66,78,36.5,None,Low
+PT-10914,26,Male,"Vomiting, Chest Pain",102,60,84,37.6,Asthma,Medium
+PT-10915,71,Male,"Chest Pain, Cough",109,108,81,39.0,Asthma,High
+PT-10916,71,Other,"Sore Throat, Dizziness",168,103,108,39.1,Hypertension,High
+PT-10917,70,Female,"Sore Throat, Nausea",179,99,87,38.5,None,High
+PT-10918,61,Other,"Cough, Muscle Ache",114,105,65,38.5,Diabetes,Medium
+PT-10919,66,Other,Fever,155,103,118,38.5,Asthma,High
+PT-10920,73,Female,Fever,106,66,72,36.6,None,Low
+PT-10921,28,Other,Skin Rash,176,91,79,36.1,Diabetes,High
+PT-10922,26,Male,Cough,174,70,114,36.0,Heart Disease,High
+PT-10923,70,Female,"Blurred Vision, Muscle Ache, Vomiting",131,66,63,37.0,Heart Disease,Low
+PT-10924,90,Male,Headache,174,65,85,37.4,None,High
+PT-10925,50,Other,Chest Pain,115,84,70,39.5,Diabetes,High
+PT-10926,54,Female,Blurred Vision,125,67,76,36.9,None,Low
+PT-10927,22,Male,"Abdominal Pain, Chest Pain, Fever",119,92,117,38.4,Heart Disease,High
+PT-10928,23,Other,Sore Throat,113,105,91,36.1,None,Medium
+PT-10929,63,Other,Joint Pain,131,90,83,36.7,None,Low
+PT-10930,46,Other,Headache,106,101,89,38.6,Hypertension,High
+PT-10931,31,Other,"Chest Pain, Joint Pain",103,83,92,36.6,Heart Disease,Medium
+PT-10932,22,Female,Joint Pain,130,90,76,38.7,None,High
+PT-10933,29,Other,Shortness of Breath,169,93,90,38.4,Asthma,High
+PT-10934,21,Male,"Skin Rash, Abdominal Pain",107,69,73,38.6,None,High
+PT-10935,65,Other,"Headache, Abdominal Pain",108,91,109,38.7,Hypertension,High
+PT-10936,27,Female,Joint Pain,167,84,60,36.9,Asthma,High
+PT-10937,86,Other,"Fever, Nausea",124,61,100,37.2,Heart Disease,Medium
+PT-10938,64,Other,"Sore Throat, Fatigue",168,81,86,36.9,None,High
+PT-10939,73,Male,"Skin Rash, Vomiting, Abdominal Pain",136,76,96,36.5,None,Medium
+PT-10940,41,Male,Blurred Vision,173,96,93,39.4,None,High
+PT-10941,21,Female,Joint Pain,171,81,102,38.3,None,High
+PT-10942,44,Female,Headache,175,60,102,37.1,None,High
+PT-10943,48,Male,"Skin Rash, Fever, Chest Pain",112,88,81,37.7,Asthma,Medium
+PT-10944,29,Female,"Joint Pain, Fatigue",176,87,111,38.5,Hypertension,High
+PT-10945,20,Female,"Chest Pain, Cough, Shortness of Breath",161,102,70,36.9,None,High
+PT-10946,54,Other,Blurred Vision,131,72,106,36.0,None,High
+PT-10947,32,Male,"Fatigue, Skin Rash",101,78,68,36.3,None,Low
+PT-10948,32,Other,"Nausea, Shortness of Breath, Cough",153,97,61,37.8,None,Medium
+PT-10949,23,Other,Chest Pain,107,102,109,36.7,None,High
+PT-10950,53,Other,Sore Throat,152,109,118,38.2,Diabetes,High
+PT-10951,74,Other,Dizziness,149,77,114,39.3,None,High
+PT-10952,65,Other,"Nausea, Fatigue",166,92,78,38.4,Heart Disease,High
+PT-10953,89,Male,"Fatigue, Fever, Headache",122,87,63,39.5,Hypertension,High
+PT-10954,70,Male,"Vomiting, Cough, Blurred Vision",107,96,119,37.7,Heart Disease,High
+PT-10955,81,Male,"Cough, Vomiting, Blurred Vision",157,65,63,38.1,Asthma,Medium
+PT-10956,45,Female,"Dizziness, Vomiting",107,90,78,39.3,Hypertension,High
+PT-10957,37,Male,Nausea,116,90,90,37.3,Heart Disease,Low
+PT-10958,46,Female,Skin Rash,130,109,72,37.7,None,Medium
+PT-10959,55,Other,"Dizziness, Chest Pain",165,85,109,36.7,Heart Disease,High
+PT-10960,55,Male,"Vomiting, Blurred Vision, Muscle Ache",133,72,99,37.6,Diabetes,Medium
+PT-10961,19,Female,"Abdominal Pain, Muscle Ache",110,93,86,39.3,Diabetes,High
+PT-10962,80,Female,"Joint Pain, Vomiting, Blurred Vision",100,92,112,37.4,Diabetes,High
+PT-10963,82,Other,"Muscle Ache, Fever, Chest Pain",180,78,107,36.8,None,High
+PT-10964,28,Other,"Joint Pain, Chest Pain",112,81,73,39.2,Hypertension,High
+PT-10965,26,Female,"Abdominal Pain, Muscle Ache, Shortness of Breath",147,75,96,37.8,Heart Disease,Medium
+PT-10966,46,Female,"Vomiting, Fatigue",171,96,76,38.9,Diabetes,High
+PT-10967,62,Other,"Joint Pain, Abdominal Pain, Vomiting",114,84,118,38.8,Asthma,High
+PT-10968,53,Male,"Sore Throat, Chest Pain, Vomiting",104,110,69,36.9,Asthma,Low
+PT-10969,26,Female,Blurred Vision,148,77,99,36.2,Hypertension,Medium
+PT-10970,41,Other,Vomiting,122,74,92,39.1,None,High
+PT-10971,65,Female,"Skin Rash, Blurred Vision, Vomiting",121,65,69,37.4,None,Low
+PT-10972,83,Female,Dizziness,120,101,117,36.1,Diabetes,High
+PT-10973,41,Male,Sore Throat,155,91,72,38.1,Heart Disease,Medium
+PT-10974,74,Other,"Muscle Ache, Blurred Vision",146,77,73,36.0,Heart Disease,Medium
+PT-10975,19,Female,"Blurred Vision, Fatigue",110,67,79,39.1,Heart Disease,High
+PT-10976,84,Male,"Fever, Abdominal Pain",151,74,87,38.7,Heart Disease,High
+PT-10977,81,Male,"Vomiting, Nausea, Fever",175,70,82,39.0,None,High
+PT-10978,77,Female,Fatigue,134,72,111,36.5,None,High
+PT-10979,19,Male,"Skin Rash, Fever, Abdominal Pain",164,90,61,37.6,Diabetes,High
+PT-10980,64,Female,Sore Throat,168,78,96,36.8,None,High
+PT-10981,74,Other,"Abdominal Pain, Nausea, Skin Rash",134,98,113,37.1,None,High
+PT-10982,44,Female,"Shortness of Breath, Fever",166,96,73,36.2,None,High
+PT-10983,22,Male,"Sore Throat, Nausea",120,106,114,37.1,None,High
+PT-10984,83,Male,"Skin Rash, Chest Pain, Headache",128,67,115,36.4,Asthma,High
+PT-10985,34,Male,"Chest Pain, Sore Throat",173,92,85,38.4,Heart Disease,High
+PT-10986,27,Female,"Nausea, Muscle Ache",133,93,72,37.6,None,Medium
+PT-10987,41,Female,"Headache, Joint Pain, Fever",162,64,112,38.8,None,High
+PT-10988,80,Other,"Fatigue, Vomiting",150,83,86,36.3,Asthma,Medium
+PT-10989,40,Other,Blurred Vision,167,106,113,37.9,None,High
+PT-10990,56,Female,"Vomiting, Blurred Vision, Abdominal Pain",171,97,64,36.7,None,High
+PT-10991,75,Female,Shortness of Breath,180,82,73,36.6,None,High
+PT-10992,77,Male,"Fever, Joint Pain",174,80,116,38.6,None,High
+PT-10993,64,Other,"Joint Pain, Blurred Vision",159,89,103,37.4,None,High
+PT-10994,77,Female,Joint Pain,170,75,110,36.6,Diabetes,High
+PT-10995,65,Male,"Skin Rash, Abdominal Pain",172,79,113,37.3,None,High
+PT-10996,45,Other,"Sore Throat, Blurred Vision, Fever",121,107,103,36.9,Diabetes,High
+PT-10997,75,Other,Fatigue,177,67,112,38.9,Heart Disease,High
+PT-10998,58,Female,"Skin Rash, Cough",105,76,80,36.1,Hypertension,Low
+PT-10999,88,Female,Fatigue,148,79,60,37.7,Diabetes,Medium

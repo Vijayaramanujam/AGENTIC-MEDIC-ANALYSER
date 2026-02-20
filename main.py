@@ -1,36 +1,49 @@
 import os
 import math
 import requests
-import google.generativeai as genai
 from dotenv import load_dotenv
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
+from huggingface_hub import InferenceClient
 
-# -------------------------------
-# Initialize App
-# -------------------------------
+# ================================
+# Load Environment Variables
+# ================================
+
+load_dotenv()
+api_key = os.getenv("HF_API_KEY")
+
+print("HF_API_KEY loaded:", api_key)   # ✅ DEBUG CHECK
+
+if not api_key:
+    raise ValueError("HF_API_KEY is missing. Check your .env file.")
+
+# ================================
+# Initialize Hugging Face Client
+# ================================
+
+client = InferenceClient(
+    model="meta-llama/Meta-Llama-3-8B-Instruct",
+    token=api_key
+)
+
+# ================================
+# Initialize FastAPI App
+# ================================
 
 app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # Dev only
+    allow_origins=["*"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
-# -------------------------------
-# Load Gemini
-# -------------------------------
-
-load_dotenv()
-genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
-model = genai.GenerativeModel("gemini-2.5-flash")
-
-# -------------------------------
+# ================================
 # Schemas
-# -------------------------------
+# ================================
 
 class LocationRequest(BaseModel):
     latitude: float
@@ -42,13 +55,12 @@ class ChatRequest(BaseModel):
 class ChatResponse(BaseModel):
     response: str
 
-# -------------------------------
-# Utility: Haversine Distance
-# -------------------------------
+# ================================
+# Utility Function
+# ================================
 
 def haversine(lat1, lon1, lat2, lon2):
-    R = 6371  # Earth radius in km
-
+    R = 6371
     dLat = math.radians(lat2 - lat1)
     dLon = math.radians(lon2 - lon1)
 
@@ -62,9 +74,9 @@ def haversine(lat1, lon1, lat2, lon2):
     c = 2 * math.atan2(math.sqrt(a), math.sqrt(1 - a))
     return R * c
 
-# -------------------------------
+# ================================
 # Nearest Hospital Endpoint
-# -------------------------------
+# ================================
 
 @app.post("/nearest-hospital")
 def nearest_hospital(location: LocationRequest):
@@ -108,27 +120,23 @@ def nearest_hospital(location: LocationRequest):
         "maps_url": f"https://www.google.com/maps/dir/?api=1&destination={nearest['lat']},{nearest['lon']}&travelmode=driving"
     }
 
-# -------------------------------
-# Gemini Chat Endpoint
-# -------------------------------
+# ===========
 
 @app.post("/chat", response_model=ChatResponse)
 async def chat(request: ChatRequest):
 
-    prompt = f"""
-    Answer using:
+    try:
+        response = client.chat_completion(
+            messages=[
+                {"role": "system", "content": "You are a medical triage assistant. Reply in short bullet points only."},
+                {"role": "user", "content": request.message}
+            ],
+            max_tokens=100
+        )
 
-    - Very short bullet points
-    - Maximum 5 points
-    - Each point 1 sentence only
-    - No paragraphs
-    - No introduction or conclusion
-    - Direct answer only
+        return {
+            "response": response.choices[0].message.content.strip()
+        }
 
-    Question:
-    {request.message}
-    """
-
-    response = model.generate_content(prompt)
-
-    return {"response": response.text}
+    except Exception as e:
+        return {"response": f"AI Error: {str(e)}"}

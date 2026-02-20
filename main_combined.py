@@ -431,35 +431,43 @@ async def chat(request: ChatRequest):
 
 @app.post("/nearest-hospital")
 def nearest_hospital(location: LocationRequest):
+    # Search radius sequence: 10km, 25km, 50km
+    radii = [10000, 25000, 50000]
     overpass_url = "https://overpass-api.de/api/interpreter"
-    query = f"""
-    [out:json];
-    node["amenity"="hospital"](around:10000,{location.latitude},{location.longitude});
-    out;
-    """
-    try:
-        response = requests.post(overpass_url, data=query, timeout=15)
-        data = response.json()
-        if not data.get("elements"):
-            return {"name": "No hospital found nearby", "distance": 0}
-        
-        nearest = None
-        min_dist = float("inf")
-        for h in data["elements"]:
-            d = haversine(location.latitude, location.longitude, h["lat"], h["lon"])
-            if d < min_dist:
-                min_dist = d
-                nearest = h
-        
-        return {
-            "name": nearest.get("tags", {}).get("name", "Unnamed Hospital"),
-            "distance_km": round(min_dist, 2),
-            "latitude": nearest["lat"],
-            "longitude": nearest["lon"],
-            "maps_url": f"https://www.google.com/maps/dir/?api=1&destination={nearest['lat']},{nearest['lon']}"
-        }
-    except Exception as e:
-        return {"name": f"Error fetching hospitals: {str(e)}", "distance": 0}
+    
+    for radius in radii:
+        query = f"""
+        [out:json];
+        node["amenity"="hospital"](around:{radius},{location.latitude},{location.longitude});
+        out;
+        """
+        try:
+            print(f"DEBUG: Searching for hospitals within {radius}m of ({location.latitude}, {location.longitude})...")
+            response = requests.post(overpass_url, data=query, timeout=15)
+            data = response.json()
+            
+            if data.get("elements"):
+                nearest = None
+                min_dist = float("inf")
+                for h in data["elements"]:
+                    d = haversine(location.latitude, location.longitude, h["lat"], h["lon"])
+                    if d < min_dist:
+                        min_dist = d
+                        nearest = h
+                
+                if nearest:
+                    return {
+                        "name": nearest.get("tags", {}).get("name", "Unnamed Hospital"),
+                        "distance_km": round(min_dist, 2),
+                        "latitude": nearest["lat"],
+                        "longitude": nearest["lon"],
+                        "maps_url": f"https://www.google.com/maps/dir/?api=1&destination={nearest['lat']},{nearest['lon']}"
+                    }
+        except Exception as e:
+            print(f"DEBUG: Overpass attempt failed at {radius}m: {e}")
+            continue # Try next radius if request failed
+
+    return {"name": "No hospital found within 50km", "distance": 0}
 
 if __name__ == "__main__":
     import uvicorn

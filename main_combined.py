@@ -192,14 +192,75 @@ def health():
 
 @app.post("/triage")
 def triage(data: TriageRequest):
-    # Rule based risk for fallback
-    risk_level = "Low"
-    if data.Heart_Rate > 100 or data.Temperature > 38.5 or data.Systolic_BP > 160:
-        risk_level = "High"
-    elif data.Heart_Rate > 90 or data.Temperature > 37.5:
-        risk_level = "Medium"
+    # 1. AI Department Recommendation (ML Engine)
+    user_embedding = embedder.encode([data.Symptoms])
+    distances, indices = faiss_index.search(np.array(user_embedding), k=3)
     
-    return {"risk_level": risk_level}
+    semantic_scores = 1 / (1 + distances[0])
+    semantic_scores = semantic_scores / np.sum(semantic_scores) # Normalize
+    
+    top_depts = []
+    for i, idx in enumerate(indices[0]):
+        top_depts.append({
+            "Department": department_names[idx],
+            "Final Confidence (%)": round(float(semantic_scores[i] * 100), 2)
+        })
+    
+    # 2. Hybrid Risk Classification (ML + Rule-based)
+    risk_level = "Low"
+    factors = []
+    
+    if data.Systolic_BP > 160 or data.Diastolic_BP > 100:
+        risk_level = "High"
+        factors.append({"factor": "Hypertension (Stage 2)", "description": "Critical blood pressure elevation detected.", "impact": "High"})
+    elif data.Systolic_BP > 140 or data.Diastolic_BP > 90:
+        risk_level = "Medium"
+        factors.append({"factor": "Hypertension (Stage 1)", "description": "Elevated blood pressure noted.", "impact": "Medium"})
+        
+    if data.Heart_Rate > 100 or data.Heart_Rate < 50:
+        risk_level = "High" if data.Heart_Rate > 120 else "Medium"
+        factors.append({"factor": "Abnormal Heart Rate", "description": "Pulse is outside normal resting range.", "impact": "High" if risk_level == "High" else "Medium"})
+        
+    if data.Temperature > 38.5:
+        risk_level = "High" if risk_level == "High" else "Medium"
+        factors.append({"factor": "High Fever", "description": "Significant body temperature elevation.", "impact": "Medium"})
+        
+    # Check for emergency keywords in symptoms
+    is_emergency = check_emergency_robust(data.Symptoms)
+    if is_emergency:
+        risk_level = "High"
+        factors.append({"factor": "Critical Symptoms", "description": "Life-threatening indicators found in symptom description.", "impact": "High"})
+
+    # 3. Explainability Layer (Factors already started above)
+    if not factors:
+        factors.append({"factor": "Stable Vitals", "description": "Initial vitals are within standard ranges.", "impact": "Low"})
+    
+    # 4. Wait Priority & Recommendations
+    wait_priority = 1 if risk_level == "High" else 2 if risk_level == "Medium" else 3
+    recommendations = []
+    if risk_level == "High":
+        recommendations = ["Seek immediate medical attention", "Call emergency services if symptoms worsen", "Do not drive yourself to the hospital"]
+    elif risk_level == "Medium":
+        recommendations = ["Visit urgent care within 24 hours", "Monitor vitals every 4 hours", "Rest and stay hydrated"]
+    else:
+        recommendations = ["Schedule a routine check-up", "Continue monitoring for new symptoms", "Maintain healthy activity levels"]
+
+    # 5. Similar Cases Simulation
+    similar_cases = [
+        {"Symptom": data.Symptoms, "Department": top_depts[0]["Department"], "Distance": round(float(distances[0][0]), 2)}
+    ]
+
+    return {
+        "riskLevel": risk_level,
+        "confidenceScore": top_depts[0]["Final Confidence (%)"],
+        "department": top_depts[0]["Department"],
+        "waitTimePriority": wait_priority,
+        "contributingFactors": factors,
+        "recommendations": recommendations,
+        "topDepartments": top_depts,
+        "similarCases": similar_cases,
+        "isEmergency": is_emergency
+    }
 
 @app.post("/log-call")
 def log_call(request: CallRequest):

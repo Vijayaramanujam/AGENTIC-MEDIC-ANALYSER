@@ -36,44 +36,29 @@ export default function IntakePage() {
     const symptomsStr = data.symptoms.join(", ");
 
     try {
-      // Call backend for risk level and department prediction
-      const [triageRes, predictRes] = await Promise.all([
-        apiTriage({
-          Name: data.name,
-          Age: data.age,
-          Gender: data.gender,
-          Systolic_BP: data.bloodPressureSystolic,
-          Diastolic_BP: data.bloodPressureDiastolic,
-          Heart_Rate: data.heartRate,
-          Temperature: data.temperature,
-          Symptoms: symptomsStr,
-        }),
-        apiPredict(symptomsStr),
-      ]);
-
-      // Use backend risk; fallback to local classifyPatient for full structure
-      const localResult = classifyPatient(data);
-      const backendRisk = triageRes.risk_level;
-      const riskLevel = (["Low", "Medium", "High"].includes(backendRisk)
-        ? backendRisk
-        : localResult.riskLevel) as TriageResult["riskLevel"];
-
-      const topDept = predictRes["Top 3 Recommendations"]?.[0]?.Department;
-      const department = topDept ? mapDepartment(topDept) : localResult.department;
-      const confidenceScore = topDept
-        ? predictRes["Top 3 Recommendations"][0]["Final Confidence (%)"] ?? localResult.confidenceScore
-        : localResult.confidenceScore;
+      // Call consolidated backend for risk level, department prediction, and explainability
+      const triageRes = await apiTriage({
+        Name: data.name,
+        Age: data.age,
+        Gender: data.gender,
+        Systolic_BP: data.bloodPressureSystolic,
+        Diastolic_BP: data.bloodPressureDiastolic,
+        Heart_Rate: data.heartRate,
+        Temperature: data.temperature,
+        Symptoms: symptomsStr,
+        // @ts-ignore - backend schema might need update but we'll include it
+        PreExistingConditions: data.preExistingConditions
+      });
 
       const result: TriageResult = {
-        ...localResult,
-        riskLevel,
-        department,
-        confidenceScore,
-        topDepartments: predictRes["Top 3 Recommendations"] ?? [],
-        similarCases: predictRes["Similar Past Cases"] ?? [],
-        recommendations: predictRes.Emergency
-          ? [predictRes.Message || "Seek immediate care", ...localResult.recommendations]
-          : localResult.recommendations,
+        riskLevel: triageRes.riskLevel as TriageResult["riskLevel"],
+        department: mapDepartment(triageRes.department),
+        confidenceScore: triageRes.confidenceScore,
+        contributingFactors: triageRes.contributingFactors as any,
+        recommendations: triageRes.recommendations,
+        waitTimePriority: triageRes.waitTimePriority,
+        topDepartments: triageRes.topDepartments,
+        similarCases: triageRes.similarCases,
       };
 
       sessionStorage.setItem("triageResult", JSON.stringify(result));
@@ -86,8 +71,8 @@ export default function IntakePage() {
       );
       navigate("/results");
     } catch (err) {
-      console.error("Backend unavailable, using local triage:", err);
-      setError(`Backend reachable? No. (${err instanceof Error ? err.message : 'Unknown error'}). Using local AI assessment fallback.`);
+      console.error("Backend triage failed, using local fallback:", err);
+      setError(`Backend error: ${err instanceof Error ? err.message : 'Unknown error'}. Using local AI assessment fallback.`);
       const result = classifyPatient(data);
       sessionStorage.setItem("triageResult", JSON.stringify(result));
       sessionStorage.setItem(

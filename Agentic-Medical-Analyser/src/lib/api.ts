@@ -19,7 +19,17 @@ export async function triage(params: {
   Heart_Rate?: number;
   Temperature?: number;
   Symptoms: string;
-}): Promise<{ risk_level: string }> {
+}): Promise<{
+  riskLevel: string;
+  confidenceScore: number;
+  department: string;
+  waitTimePriority: number;
+  contributingFactors: Array<{ factor: string; description: string; impact: string }>;
+  recommendations: string[];
+  topDepartments: Array<{ Department: string; "Final Confidence (%)": number }>;
+  similarCases: Array<{ Symptom: string; Department: string; Distance: number }>;
+  isEmergency: boolean;
+}> {
   const res = await fetch(`${API_BASE}/triage`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
